@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:09-06:00",
+ "updated": "2026-11-30T18:02-06:00",
  "problems": [
   "hy-oas: skipped (no FRED key)"
  ],
@@ -17,10 +17,6 @@
    "source": "New York Fed",
    "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "history": [
-    [
-     "2025-11-24",
-     3.88
-    ],
     [
      "2025-11-25",
      3.88
@@ -1028,10 +1024,14 @@
     [
      "2026-11-25",
      3.88
+    ],
+    [
+     "2026-11-27",
+     3.88
     ]
    ],
    "value": 3.88,
-   "asOf": "2026-11-25",
+   "asOf": "2026-11-27",
    "change": 0.0,
    "stale": false
   },
@@ -1048,10 +1048,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-11-24",
-     3.46
-    ],
     [
      "2025-11-25",
      3.43
@@ -2059,11 +2055,15 @@
     [
      "2026-11-27",
      4.69
+    ],
+    [
+     "2026-11-30",
+     4.74
     ]
    ],
-   "value": 4.69,
-   "asOf": "2026-11-27",
-   "change": 0.08,
+   "value": 4.74,
+   "asOf": "2026-11-30",
+   "change": 0.05,
    "stale": false
   },
   {
@@ -2079,10 +2079,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-11-24",
-     4.04
-    ],
     [
      "2025-11-25",
      4.01
@@ -3090,11 +3086,15 @@
     [
      "2026-11-27",
      4.94
+    ],
+    [
+     "2026-11-30",
+     4.93
     ]
    ],
-   "value": 4.94,
-   "asOf": "2026-11-27",
-   "change": 0.09,
+   "value": 4.93,
+   "asOf": "2026-11-30",
+   "change": -0.01,
    "stale": false
   },
   {

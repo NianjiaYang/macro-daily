@@ -235,6 +235,8 @@ function renderBrief() {
       </div>
     </article>` : ""}
 
+    ${b.ipos ? renderIpos(b.ipos) : ""}
+
     <div class="watch">
       <div class="eyebrow">What to watch · ${esc(b.watch.when)}</div>
       <h2 class="section" style="margin:4px 0 8px;font-family:var(--serif);font-size:22px">${esc(b.watch.title)}</h2>
@@ -251,6 +253,49 @@ function renderBrief() {
       <strong>Sources</strong>
       <ul>${b.sources.map((s) => `<li>${esc(s.name)}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>
     </div>`;
+}
+
+const IPO_VS_RANGE = {
+  above: "Above range", top: "Top of range", within: "Within range",
+  bottom: "Bottom of range", below: "Below range", none: "No range",
+};
+
+function renderIpos(p) {
+  return `
+    <article class="section">
+      <div class="eyebrow">New listings</div>
+      <h2>IPO watch</h2>
+      <p>${rich(p.intro)}</p>
+      <div class="ipo-list">
+        ${p.items.map((d) => `
+          <div class="ipo">
+            <div class="ipo-head">
+              <div>
+                <h3>${esc(d.company)} <span class="ipo-ticker">${esc(d.exchange)}: ${esc(d.ticker)}</span></h3>
+                <div class="ipo-meta">Priced ${esc(fmtDate(d.priced, { month: "short", day: "numeric", year: "numeric" }))}${d.raised ? ` · raised ${esc(d.raised)}` : ""}</div>
+              </div>
+              <div class="ipo-price">
+                <div class="ipo-price-num">${esc(d.price)}</div>
+                <div class="ipo-range">${d.vsRange === "none" ? "" : "range "}${esc(d.range)}</div>
+                <span class="ipo-tag ${esc(d.vsRange)}">${esc(IPO_VS_RANGE[d.vsRange] || d.vsRange)}</span>
+              </div>
+            </div>
+            <dl>
+              <div><dt>The company</dt><dd>${rich(d.about)}</dd></div>
+              <div><dt>Pricing</dt><dd>${rich(d.pricing)}</dd></div>
+              <div><dt>Why it listed and where the money goes</dt><dd>${rich(d.proceeds)}</dd></div>
+              <div><dt>How it has traded</dt><dd>${rich(d.performance)}</dd></div>
+              <div class="ipo-take"><dt>Our take</dt><dd>${rich(d.take)}</dd></div>
+            </dl>
+          </div>`).join("")}
+      </div>
+      ${p.pipeline && p.pipeline.length ? `
+        <div class="ipo-pipeline">
+          <div class="eyebrow">Filed, not yet priced</div>
+          <ul class="headlines">${p.pipeline.map((x) => `<li>${rich(x)}</li>`).join("")}</ul>
+        </div>` : ""}
+      <p class="ipo-note">“Our take” is analysis written for learning, not investment advice.</p>
+    </article>`;
 }
 
 /* ---------- Dashboard ---------- */

@@ -1,0 +1,430 @@
+{
+ "date": "2026-11-30",
+ "weekday": "Monday",
+ "title": "AI and memory stocks lift the Nasdaq, but November ends as the worst since 2008",
+ "oneLiner": "Stocks rose on the last day of November, led by technology: the Nasdaq gained 1.45%, the S&P 500 0.65% and the Dow 0.10%. Memory-chip makers, Alphabet and cybersecurity stocks jumped, and Anthropic rose 15.9% to $106.45, its first close above $100 since its {{ipo|IPO}}. It was not enough to rescue the month: the S&P 500 and the Nasdaq had their worst November since the 2008 financial crisis. A strong Chicago factory survey pushed the {{two-year-yield|2-year yield}} up 5 basis points to 4.74%, and a December {{rate-hike|rate hike}} is still widely expected.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+0.10%",
+   "note": "50,823.73; −1.5% for November",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.65%",
+   "note": "7,344.73; about −3% for November",
+   "dir": "up",
+   "term": "cap-weighting"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+1.45%",
+   "note": "24,479.21; −3.7% for November",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "≈ flat",
+   "note": "2,751.26, +0.04%; small companies lagged",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Alphabet",
+   "value": "≈ +6.4% to +7.4%",
+   "note": "biggest lift to the S&P 500",
+   "dir": "up"
+  },
+  {
+   "label": "Anthropic (ANT)",
+   "value": "+15.9%",
+   "note": "$106.45; 28% above its $83 IPO price",
+   "dir": "up",
+   "term": "index-inclusion"
+  },
+  {
+   "label": "Summit Therapeutics",
+   "value": "+92%",
+   "note": "lung-cancer drug beat Keytruda in a trial",
+   "dir": "up"
+  },
+  {
+   "label": "Palo Alto Networks",
+   "value": "+10.14%",
+   "note": "cybersecurity rally",
+   "dir": "up"
+  },
+  {
+   "label": "Nvidia",
+   "value": "≈ +0.3% to +1.4%",
+   "note": "small gain after an early fall",
+   "dir": "up"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.93%",
+   "note": "−1 bp",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.74%",
+   "note": "+5 bp",
+   "dir": "up",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "Chicago PMI (Nov.)",
+   "value": "57.4",
+   "note": "forecast 55.0; prior 55.3",
+   "dir": "up",
+   "term": "pmi"
+  },
+  {
+   "label": "WTI crude",
+   "value": "≈ $82.6–82.8",
+   "note": "down 0.3% to 0.6%; OPEC+ put off its decision",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,650",
+   "note": "down about 0.2% to 0.5%",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Dollar index",
+   "value": "≈ 104.19",
+   "note": "+0.14%; highest in 20 months",
+   "dir": "up",
+   "term": "dollar-index"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $58,500–59,400",
+   "note": "down about 1.2% to 1.5%",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "≈ 21.7–22.0",
+   "note": "down from about 23.8 on Friday",
+   "dir": "down",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A tech-led finish to a bad month",
+   "paragraphs": [
+    "Stocks added to last week's rebound. The S&P 500 rose 0.65% to 7,344.73, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10% to 50,823.73, the Motley Fool and Stock Market Watch said. The Motley Fool credited renewed buying of AI and technology stocks and called the Dow's small gain a sign of a more modest recovery outside technology. The Russell 2000 index of {{small-cap|small-cap}} stocks was almost flat, up 0.04% at 2,751.26, Stock Market Watch said.",
+    "The gains were narrow. Industrials led the sectors and consumer staples lagged, the Motley Fool said. Stock Market Watch listed grocery and clothing retailers among the day's worst groups, down 3.48% and 3.13%, and said money rotated back into fast-growing tech as investors weighed early Black Friday figures. Walmart fell 2.7%, The Weekend Spread said, and Nike 2.81% after reports of weak foot traffic, the Motley Fool said. When only a few large groups carry the market, {{market-breadth|market breadth}} is weak, which is why The Weekend Spread called the rally \"narrow and unrepaired\".",
+    "The month was still bad. The S&P 500 and the Nasdaq had their worst November since the 2008 financial crisis, the Motley Fool said. The Weekend Spread put November's losses at 3.0% for the S&P 500, 3.7% for the Nasdaq and 1.5% for the Dow, and said every major index is still below its 20-, 50- and 200-day {{moving-average|moving averages}}. StockTitan said the Nasdaq-100 fund QQQ ended about 13.4% below its October 6 record close, in {{market-correction|correction}} territory. The {{vix|VIX}} fell to about 22, from about 23.8 on Friday: Stock Market Watch had it at 21.96 and Vista Partners at 21.72."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Memory, Alphabet and cybersecurity lead; Nvidia stays quiet",
+   "paragraphs": [
+    "Memory and storage makers led again. Western Digital rose about 10% (10.1% at StockTitan, 10.18% to $321.83 at The Weekend Spread), Seagate about 10% and Micron about 8% (7.7% at The Weekend Spread, 8.1% at Stock Market Watch, which credited strong demand for memory). Broadcom rose 4.7%, The Weekend Spread and Stock Market Watch said. Alphabet jumped between 6.4% and 7.4% (The Weekend Spread had 6.42% to $292.60, the Motley Fool 7.35%), giving the S&P 500 its biggest lift, The Weekend Spread said; the Motley Fool tied the move to Alphabet's plans for AI-driven search improvements. Because the S&P 500 is {{cap-weighting|cap-weighted}}, a 7% move in a company that size moves the whole index.",
+    "Cybersecurity stocks rallied. Palo Alto Networks rose 10.14% and Cloudflare 11.8%, StockTitan said, and Vista Partners put CrowdStrike up about 7%. Vista Partners linked the rally to talk that advanced AI could threaten common encryption, a claim it called unproven; the Motley Fool spoke of a sector-wide rebound in infrastructure stocks. Software makers went the other way: Vista Partners said Salesforce, ServiceNow, Adobe, Atlassian, Workday and Intuit fell after Anthropic's chief executive, Dario Amodei, said the company plans to replace many outside software tools with tools it builds itself.",
+    "Nvidia barely moved. It was down about 2.5% before the open, StockTitan said, and more than 2% early in the session, The Weekend Spread said, but finished with a small gain: The Weekend Spread had it up 0.3%, Stock Market Watch 0.8% and StockTitan 1.4%. Before the open Nvidia said it was expanding its national-security and {{export-controls|export-control}} compliance programs, creating a chief compliance officer who reports to the chief executive and the board, and requiring some cloud providers outside the US to use a tool that confirms where its chips are, StockTitan said. Vista Partners said Morgan Stanley swapped Nvidia for Broadcom as its top chip pick. Jensen Huang appears before House committees behind closed doors on Tuesday and before the Senate Banking Committee on Thursday.",
+    "Tesla rose about 3.4% (3.43% at StockTitan) on reports, from CNBC citing The Wall Street Journal, that it is nearing an {{all-stock-deal|all-stock merger}} with SpaceX; StockTitan said neither company had announced a deal by the close."
+   ]
+  },
+  {
+   "kicker": "Anthropic & biotech",
+   "title": "Anthropic jumps 16%, and a cancer trial nearly doubles Summit",
+   "paragraphs": [
+    "Anthropic rose 15.86% to $106.45, Stock Analysis said, its first close above $100 since its November 19 debut, Vista Partners said, and 28% above its $83 {{ipo|IPO}} price. The sources give different reasons. The Weekend Spread said MSCI is adding Anthropic to its large-cap indexes, forcing index funds to buy into a {{public-float|float}} of just 8.4% of the shares. That is {{index-inclusion|index inclusion}}: funds that copy an index must buy whatever joins it, and with few shares trading freely the price has to rise to find sellers. Vista Partners pointed to an essay by Amodei setting out five principles for AI laws, and Stock Market Watch to reports of a breakthrough in encryption that resists quantum computers.",
+    "Summit Therapeutics rose 92.00%, the Motley Fool and StockTitan said. At 7:00 a.m. ET it reported that its drug ivonescimab, given with chemotherapy, cut the risk of the cancer worsening or death by 30% against Merck's Keytruda (pembrolizumab) with chemotherapy in advanced squamous lung cancer, and gave patients 4.0 months longer, on the median, before the disease progressed, StockTitan said. An early look at survival showed only a favorable trend, and the drug is not approved in the US or Europe. This is {{idiosyncratic-risk|idiosyncratic}} news, about one company's drug rather than the market, which is why one stock can nearly double on a day the S&P 500 rose less than 1%."
+   ]
+  },
+  {
+   "kicker": "Economic data & the Fed",
+   "title": "Factories in Chicago run hot as the jobs report nears",
+   "paragraphs": [
+    "The Chicago purchasing managers' index rose to 57.4 in November, above the 55.0 {{consensus-forecast|forecast}} and October's 55.3, The Weekend Spread said. Like other {{pmi|PMIs}}, a reading above 50 means more businesses reported growth than decline. Texas factories cooled: the Dallas Fed's production index fell 11 points to 4.4, still above zero, StockTitan said. Abroad, China's official manufacturing PMI was 49.4, a second month of contraction, Vista Partners said.",
+    "Strong US data feeds the case for more rate increases. Stock Market Watch said a quarter-point {{rate-hike|rate hike}} is widely expected at the Fed's December 8–9 meeting, and Vista Partners said markets price that hike and up to three more moves in this cycle. The Fed is in its {{fed-blackout|blackout period}}, so officials are not giving speeches. Not everyone agrees on how far it goes: Morgan Stanley's Michael Wilson argued the Fed will tighten less than markets fear, Vista Partners said.",
+    "Friday's November {{jobs-report|jobs report}} is the week's big number. Vista Partners said economists polled by Dow Jones expect about 80,000 new jobs, below the 90,000 BigGo Finance gave in Friday's brief, and that stronger data could let the Fed raise rates on December 9 and possibly again in 2027."
+   ]
+  },
+  {
+   "kicker": "Rates, currencies & commodities",
+   "title": "Short-term yields rise, the dollar hits a 20-month high and OPEC+ waits",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} rose 5 {{basis-point|basis points}} to 4.74% and the 10-year {{treasury-yield|Treasury yield}} slipped 1 basis point to 4.93%. The Weekend Spread said yields rose mid-session on the Chicago survey and then settled. The 2-year yield moves most with expected Fed rates, so a strong data point lifts it more than the 10-year. Over November the 2-year rose 15 basis points while the 10-year slipped slightly, The Weekend Spread said, a flatter {{yield-curve|yield curve}}.",
+    "The {{dollar-index|dollar index}} rose 0.14% to 104.19, its highest in 20 months, The Weekend Spread said. The yen weakened 0.10% to 159.68 per dollar, just under 160; Friday's brief noted that Japanese officials have warned about its weakness. Vista Partners said Japan's central bank governor expects core inflation there could pass 3% by early 2027, fed by the weak yen and high oil prices.",
+    "Oil edged lower. {{wti|WTI}} crude ended at about $82.60 to $82.80, down 0.3% to 0.6% (Stock Market Watch $82.60, Vista Partners $82.73, The Weekend Spread $82.80), and The Weekend Spread said oil had its first monthly fall since June. OPEC+ put off its production decision until June 2027, Vista Partners said. It added that Reuters reported Iraq is weighing a pause in its membership or an exit, and that Saudi Arabia's energy minister said the group is not breaking up and tied the delay to security risks in the Strait of Hormuz and the Bab el-Mandeb.",
+    "Gold slipped to about $3,650, down about 0.2% to 0.5% (the Motley Fool had −0.48% to $3,651, Vista Partners −0.23% to $3,660.20). Vista Partners said it bounced from a 15-month low during the day but closed lower, and that high borrowing costs weigh on gold. Bitcoin fell about 1.2% to 1.5% (Vista Partners had $58,536.53, Yahoo Finance $59,387.16) and is headed for its worst month since June 2022, Vista Partners said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "The Chicago {{pmi|PMI}} came in at 57.4, well above the 55.0 forecast",
+    "asset": "The 2-year Treasury yield",
+    "expected": "Rise. Strong activity makes more Fed {{rate-hike|rate hikes}} likely, and the 2-year yield tracks expected Fed rates.",
+    "actual": "The 2-year yield rose 5 basis points to 4.74%; the 10-year slipped 1 basis point to 4.93%.",
+    "why": "The textbook link held. The Weekend Spread said yields rose mid-session after the report and then settled; the move was in short-term rates, where Fed expectations matter most.",
+    "puzzle": false
+   },
+   {
+    "driver": "Strong US data with a December rate hike widely expected",
+    "asset": "The dollar",
+    "expected": "Rise. Higher expected US rates make dollar deposits and bonds pay more, so investors buy dollars.",
+    "actual": "The dollar index rose 0.14% to 104.19, its highest in 20 months, and the yen weakened to 159.68 per dollar.",
+    "why": "The textbook link held, according to The Weekend Spread's figures, the only source read that gave the dollar index today.",
+    "puzzle": false
+   },
+   {
+    "driver": "High borrowing costs and a firm dollar",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher rates make holding it costlier, and a stronger dollar makes it dearer for foreign buyers.",
+    "actual": "Gold slipped about 0.2% to 0.5%, to about $3,650.",
+    "why": "The link held. Vista Partners said high borrowing costs weigh on gold, which bounced from a 15-month low during the day but closed lower.",
+    "puzzle": false
+   },
+   {
+    "driver": "The 2-year yield rose 5 basis points",
+    "asset": "Growth and tech stocks",
+    "expected": "Fall. Higher rates make far-off profits worth less today, which hits fast-growing companies hardest.",
+    "actual": "The Nasdaq rose 1.45%, with memory makers, Alphabet and cybersecurity stocks up about 6% to 12%.",
+    "why": "Company news outweighed rates. Stock Market Watch credited strong demand for memory and the Motley Fool Alphabet's AI search plans. The 10-year yield, which matters more for long-lived growth stocks, slipped 1 basis point, and Vista Partners said Morgan Stanley's Wilson argued the Fed will tighten less than markets fear.",
+    "puzzle": true
+   },
+   {
+    "driver": "Stocks rose and the {{vix|VIX}} fell about 8%",
+    "asset": "Bitcoin",
+    "expected": "Rise. Bitcoin has tended to trade like a risky asset, rising when investors are confident.",
+    "actual": "Bitcoin fell about 1.2% to 1.5% and is headed for its worst month since June 2022.",
+    "why": "The sources read do not explain this. It is the second trading day in a row that bitcoin fell while stocks rose.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US {{ipo|IPO}} has priced since Anthropic on November 18, and Stock Analysis's calendar shows none scheduled for this week or next. Six companies that are not blank-check SPACs listed between October 30 and November 19, Stock Analysis's list shows. This first IPO watch takes one deal from each priority sector: Anthropic (technology), Windward Bio (healthcare) and Modern Mining, which recycles electronic waste (industrials). Aspen Neuroscience, Bambusa Therapeutics and vVARDIS rotate in later.",
+  "items": [
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "$81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. Stock Analysis's figures show revenue of $4.59 billion in 2025, up from $386 million the year before, and a loss of $41.97 billion in 2025. Its Class A shares trade on the Nasdaq Global Select Market.",
+    "pricing": "It sold 980 million shares at $83, $5 above the top of the $70 to $78 {{ipo-price-range|price range}}, the company and Massive said. Pricing above the range means investors put in far more orders than there were shares, so the company could ask more; pricing below it would have meant weak demand. Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders. The banks also had an {{underwriters-option|underwriters' option}} to buy up to 147 million more, and Massive's record of the closing filing shows 1,127,000,000 shares sold in all, which means they bought every extra share. Neither source read gives a valuation at the IPO price.",
+    "proceeds": "Anthropic's release says it receives the money from its 956 million new shares but none from the 23.6 million shares sold by existing holders, which goes to them. The final prospectus, which sets out the {{use-of-proceeds|use of proceeds}}, was too large to open in this run, so this brief does not repeat the plan; Monday's news that Anthropic will delay pretraining its next model until January, reported by Vista Partners, is a reminder that most of an AI company's spending goes on computing power.",
+    "performance": "The first trade was at $111.50, 34.3% above the IPO price, and the stock closed its first day at $96.86, up 16.7%, Massive said: a strong {{ipo-pop|IPO pop}}. It slid below $83 last Tuesday and Wednesday, as this site's briefs reported, recovered to $91.88 on Friday and jumped 15.86% on Monday to $106.45, 28.3% above the IPO price, Stock Analysis said. The Weekend Spread tied Monday's jump to MSCI index inclusion and a small float of 8.4%.",
+    "take": "The deal was priced well for the company: raising the price above the range still left a first-day pop and a stock that is now well above $83, so Anthropic raised $81.34 billion without leaving a huge gap between its price and what buyers would pay. The small float is the key risk. With only about 8% of shares trading, forced buying by index funds can push the price up fast, and new supply can push it down just as fast: The Weekend Spread said 303 million shares unlock on December 15, a day after Russell index inclusion on December 14, and Massive estimates the main {{lock-up|lock-up}} ends around May 17, 2027. Watch how the stock trades through mid-December."
+   },
+   {
+    "company": "Windward Bio Group AG",
+    "ticker": "WWB",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-12",
+    "price": "$17.00",
+    "range": "$16.00–$18.00",
+    "vsRange": "within",
+    "raised": "about $175 million; $251.2 million with the underwriters' option and Sanofi's purchase",
+    "about": "Windward Bio is a biotech company based in Basel, Switzerland, developing ultra-long-acting antibody drugs for asthma, COPD (a chronic lung disease) and atopic dermatitis (eczema). It has not generated any revenue. Its lead drug, WIN378, is in a Phase 2/3 trial in severe uncontrolled asthma and is designed to be given twice a year; it binds the same site as the approved drug Tezspire, which Renaissance Capital said is given every four weeks. It lost $42.6 million in the first half of 2026, its prospectus says.",
+    "pricing": "It sold 10,294,117 shares at $17, the midpoint of its $16 to $18 {{ipo-price-range|range}}, raising about $175 million, the prospectus and Renaissance Capital said. The drug maker Sanofi bought another $50.0 million of stock at the same price in a private sale. A midpoint price means steady but not overwhelming demand: enough orders to sell every share at the expected price, but not enough to push it higher. The underwriters later bought all 1,544,117 extra shares under their {{underwriters-option|option}}, taking gross proceeds, including Sanofi's purchase, to about $251.2 million, the company said on November 16.",
+    "proceeds": "All the shares were sold by Windward, so all the money goes to the company. The prospectus's {{use-of-proceeds|use of proceeds}} is mainly clinical trials: about $217.5 million to $227.5 million for WIN378's asthma and COPD trials, about $80 million to $85 million for Phase 2 trials of its second drug, WIN027, and about $5 million to $10 million for earlier programs. The rest goes to working capital and general corporate purposes.",
+    "performance": "The first trade was at $18.35, 7.9% above the IPO price; the stock rose as high as $33.99 and closed its first day at $29.51, up 73.6%, Massive said. It closed Friday at $25.92 and jumped 15.3% on Monday to $29.89, 75.8% above the IPO price, Stock Analysis said. The sources read do not explain Monday's jump.",
+    "take": "This deal was priced cautiously and buyers were rewarded: a midpoint price followed by a 74% first-day jump suggests the company could have charged more, which means it left money on the table. Sanofi's $50 million purchase is a vote of confidence from a large drug maker. The risk is all-or-nothing: the stock rests on trial results, and the next readout, Phase 2 asthma data, is not due until the first half of 2027, the prospectus says. Until then it will move with sentiment toward biotech."
+   },
+   {
+    "company": "Modern Mining Technology Corp.",
+    "ticker": "MDRN",
+    "exchange": "NYSE American",
+    "priced": "2026-11-12",
+    "price": "$4.25",
+    "range": "fixed price",
+    "vsRange": "none",
+    "raised": "$39,999,997 (about $40 million)",
+    "about": "Modern Mining recovers gold, palladium, silver and copper from electronic waste using a water-based chemical process, its press release says. Its head office is in Vancouver, it runs a leased pilot plant in Greenville, North Carolina, and it plans a commercial plant in the Raleigh or Greenville area at a site not yet chosen, its offering circular says. It has 3 employees, Massive and Stock Analysis said, and reported no revenue in the periods its offering circular covers, which also warns of a {{going-concern|going-concern}} risk.",
+    "pricing": "This was a {{regulation-a|Regulation A+}} offering, a lighter route to the public market for small companies, sold at a single $4.25 price set in its offering circular instead of a marketed range, on a best-efforts basis, meaning the selling agent did not promise to sell any set amount. It sold 9,411,764 shares and raised $39,999,997, the company said: 8,894,117 shares in the US and 517,647 in Canada. That was more than the $30 million maximum in its March offering circular; the sources read do not say when the offering was enlarged.",
+    "proceeds": "The money from the share sale goes to the company. The March offering circular, written for a raise of up to $30 million, splits the {{use-of-proceeds|net proceeds}} into capital spending (45%), working capital and general purposes, which may include repaying promissory notes (35%), marketing (15%) and research (5%). It lists $1,796,923 of interest-bearing promissory notes that are due on demand.",
+    "performance": "The first trade was at $6.00, 41.2% above the offering price, and the stock touched $6.25 but closed its first day at $4.10, 3.5% below the IPO price, Massive said. It closed Friday at $2.97 and Monday at $3.07, up 3.4% on the day but 27.8% below the IPO price, Stock Analysis said. The sources read do not explain the fall.",
+    "take": "The first day shows the risk of very small IPOs: few shares trade, so prices swing hard, and buyers at the $6.00 opening print have lost about half their money. The business idea is appealing, but this is a company with no revenue yet and a going-concern warning, and part of the money may go to repaying notes rather than to growth. The thing to watch is whether the North Carolina operation starts producing revenue; until it does, the stock trades on hope."
+   }
+  ],
+  "pipeline": [
+   "Microchip Technology plans to separate its data center business as PMC Solutions, to run on its own from April 1, 2027, with an IPO in 12 to 18 months, StockTitan said."
+  ]
+ },
+ "headlines": [
+  "OPEC+ postponed its production decision until June 2027, and Reuters reported that Iraq is weighing a pause in its membership or an exit, Vista Partners said.",
+  "Clariant agreed to buy Ashland for $74 a share in cash, about $4.7 billion including debt, and Advance agreed to buy Lindblad for $41 a share, a 26% {{takeover-premium|premium}} to Friday's close, StockTitan said.",
+  "Targa agreed to buy Kinetik for $26.25 in cash plus 0.1042 Targa shares for each Kinetik share; Kinetik fell 5.66%, StockTitan said.",
+  "Rubrik fell about 13% to 16% in {{after-hours-trading|after-hours trading}} even though it raised its full-year forecast, Stock Market Watch and StockTitan said.",
+  "Sol-Gel Technologies jumped about 250% after its gel for Gorlin syndrome met its main goal in a trial, with 53% fewer new facial skin cancers, StockTitan and Stock Market Watch said."
+ ],
+ "watch": {
+  "when": "Tue, Dec. 1 to Fri, Dec. 4",
+  "title": "ISM, Huang in Congress and the jobs report",
+  "text": "On Tuesday come the ISM manufacturing index, construction spending and October job openings (JOLTS), Jensen Huang's closed-door House appearances, and earnings from Marvell, Okta, NetApp and MongoDB after the close, The Weekend Spread said. ADP's private payrolls follow on Wednesday, and ISM services, {{jobless-claims|jobless claims}} and Huang's Senate Banking Committee hearing on Thursday. The November {{jobs-report|jobs report}} comes out at 8:30 a.m. ET on Friday; Vista Partners said economists expect about 80,000 jobs. It is the last big number before the Fed's December 8–9 meeting, where a quarter-point hike is widely expected."
+ },
+ "sources": [
+  {
+   "name": "The Motley Fool",
+   "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html"
+  },
+  {
+   "name": "The Weekend Spread",
+   "title": "The Close: Monday, November 30, 2026",
+   "url": "https://theweekendspread.substack.com/p/the-close-monday-november-30-2026"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Stocks Rally Into Month End – November 30, 2026: Nasdaq Jumps 1.45% as AI Trade Rebounds",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Monday, November 30, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-11-30"
+  },
+  {
+   "name": "StockTitan",
+   "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+  },
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) stock price",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Windward Bio Group AG final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Swiss biotech Windward Bio Group prices US IPO at $17, the midpoint of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122699/swiss-biotech-windward-bio-group-prices-us-ipo-at-17-the-midpoint"
+  },
+  {
+   "name": "Stock Analysis (GlobeNewswire release)",
+   "title": "Windward Bio Announces Closing of $251.2 Million Initial Public Offering and Concurrent Private Placement",
+   "url": "https://stockanalysis.com/news/pr/3760-windward-bio-announces-closing-of-251-2-million-initial-public-offering-and-concurrent-private-placement-including-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+  },
+  {
+   "name": "Massive",
+   "title": "Windward Bio Group IPO (WWB): price, date and first-day trading",
+   "url": "https://massive.com/quote/wwb/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Windward Bio Group AG (WWB) stock price",
+   "url": "https://stockanalysis.com/stocks/wwb/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining news release: pricing of US$40 million Reg A IPO (6-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001898722/000121390026121834/ea031280901ex99-1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining preliminary offering circular (1-A/A), March 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026022118/ea0274087-1aa2_modern.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Modern Mining Technology IPO (MDRN): price, date and first-day trading",
+   "url": "https://massive.com/quote/mdrn/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) stock price and company profile",
+   "url": "https://stockanalysis.com/stocks/mdrn/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The Chicago PMI came in at 57.4 against a 55.0 forecast, and the 2-year Treasury yield rose 5 basis points. What best explains the rise in the yield?",
+   "options": [
+    "A weak reading raised recession fears and cut the odds of a hike",
+    "A strong reading supported the case for more Fed rate hikes",
+    "The survey pushed oil prices up, which lifted inflation forecasts",
+    "Investors sold bonds to raise cash for the Anthropic share sale"
+   ],
+   "answer": 1,
+   "explain": "A {{pmi|PMI}} above 50, and above the forecast, signals strong activity. That makes more Fed {{rate-hike|rate hikes}} likely, and the {{two-year-yield|2-year yield}} tracks expected Fed rates. Oil actually fell, and the reading was strong, not weak."
+  },
+  {
+   "q": "The Weekend Spread tied Anthropic's 15.9% jump to MSCI index inclusion and a float of 8.4%. Why can inclusion push a stock with a small float up sharply?",
+   "options": [
+    "Inclusion lets the company sell new shares at a higher price",
+    "Inclusion lowers the company's borrowing costs straight away",
+    "Index funds must buy, and few shares trade freely to sell them",
+    "Index providers guarantee a minimum price for their members"
+   ],
+   "answer": 2,
+   "explain": "Funds that copy an index must buy every stock that joins it ({{index-inclusion|index inclusion}}). When the {{public-float|float}}, the shares that trade freely, is small, the price has to rise to find enough sellers. The company itself sells nothing and gets no price guarantee."
+  },
+  {
+   "q": "Windward Bio priced its IPO at $17, the midpoint of its $16 to $18 range, then closed its first day 73.6% higher. What does that pattern suggest?",
+   "options": [
+    "Demand was weak, so the banks had to support the price",
+    "Demand beat the price, so the company left money on the table",
+    "The company raised its range twice because orders were so strong",
+    "Selling shareholders took most of the money from the share sale"
+   ],
+   "answer": 1,
+   "explain": "A midpoint price in the {{ipo-price-range|price range}} signals steady demand, but a 74% {{ipo-pop|first-day jump}} shows buyers valued the shares far above $17, so the company could have charged more. The range was not changed, and all the shares were sold by Windward."
+  },
+  {
+   "type": "short",
+   "q": "The 2-year Treasury yield rose 5 basis points, yet the Nasdaq rose 1.45%. Higher rates usually hurt growth stocks, so what explains the rally?",
+   "model": "Company news outweighed rates: memory makers rose on strong demand for memory, Alphabet jumped on its AI search plans, and cybersecurity stocks rallied. The rise in rates was in short-term yields; the 10-year {{treasury-yield|Treasury yield}}, which matters more for long-lived growth stocks, slipped 1 basis point, and Morgan Stanley's Wilson argued the Fed will tighten less than markets fear.",
+   "points": [
+    "Company news (memory demand, Alphabet's AI search, cybersecurity) drove the gains",
+    "The 10-year yield slipped even as the 2-year rose",
+    "Some strategists expect less Fed tightening than markets fear"
+   ]
+  }
+ ]
+}

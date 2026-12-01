@@ -216,6 +216,29 @@ main { padding-top: 28px; padding-bottom: 80px; }
 .conn dd { margin: 0; font-size: 15px; line-height: 1.5; }
 @media (max-width: 520px) { .conn dl { grid-template-columns: 1fr; } }
 
+/* IPO watch */
+.ipo-list { display: grid; gap: 12px; }
+.ipo { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.ipo-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.ipo h3 { margin: 0; font-family: var(--serif); font-size: 20px; letter-spacing: -.01em; }
+.ipo-ticker { font-family: var(--sans); font-size: 12px; font-weight: 600; color: var(--ink-3); letter-spacing: .04em; margin-left: 4px; white-space: nowrap; }
+.ipo-meta { font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.ipo-price { text-align: right; flex-shrink: 0; }
+.ipo-price-num { font-size: 22px; font-weight: 650; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.ipo-range { font-size: 12px; color: var(--ink-2); margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.ipo-tag { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; padding: 2px 8px; border-radius: 99px; color: var(--ink-2); background: var(--surface-2); }
+.ipo-tag.above, .ipo-tag.top { color: var(--up); }
+.ipo-tag.below, .ipo-tag.bottom { color: var(--down); }
+.ipo dl { margin: 0; display: grid; gap: 10px; }
+.ipo dt { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); margin-bottom: 2px; }
+.ipo dd { margin: 0; font-size: 15px; line-height: 1.55; }
+.ipo .ipo-take { border-top: 1px solid var(--line); padding-top: 10px; }
+.ipo .ipo-take dt { color: var(--accent); }
+.ipo-pipeline { margin-top: 16px; }
+.ipo-pipeline .headlines li { font-size: 16px; }
+.ipo-note { font-family: var(--sans) !important; font-size: 13px !important; color: var(--ink-3); margin: 12px 0 0 !important; }
+@media (max-width: 520px) { .ipo-head { flex-direction: column; gap: 8px; } .ipo-price { text-align: left; } }
+
 /* Corrections */
 .correction { font-size: 14px; color: var(--ink-2); background: var(--surface-2); border-left: 3px solid var(--ink-3); border-radius: 0 8px 8px 0; padding: 10px 14px; margin: 0 0 20px; }
 
