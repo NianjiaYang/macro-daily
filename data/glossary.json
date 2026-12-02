@@ -1690,6 +1690,94 @@
         "ipo",
         "going-concern"
       ]
+    },
+    "jolts": {
+      "term": "JOLTS (job openings report)",
+      "category": "Economic data",
+      "firstSeen": "2026-12-01",
+      "definition": "The Job Openings and Labor Turnover Survey, a monthly Labor Department report on how many jobs employers are trying to fill, and how many people were hired, quit or were laid off.",
+      "why": "October job openings rose to about 7.74 million, above the 7.45 million forecast and the most since May 2024, and Treasury yields rose as traders kept a December rate hike fully priced.",
+      "chain": [
+        "Many open jobs mean employers are competing for workers.",
+        "Competition for workers can push wages up.",
+        "Higher wages can feed inflation, so the Fed is more likely to raise rates.",
+        "Expectations of higher Fed rates lift short-term Treasury yields."
+      ],
+      "related": [
+        "jobs-report",
+        "rate-hike",
+        "two-year-yield"
+      ]
+    },
+    "prices-paid-index": {
+      "term": "Prices-paid index",
+      "category": "Economic data",
+      "firstSeen": "2026-12-01",
+      "definition": "A part of a purchasing managers' survey, such as ISM's, that asks companies whether the prices they pay for materials went up or down. Above 50 means more companies paid more than paid less.",
+      "why": "ISM's prices-paid index fell to 70.2 in November from 75.2, below the 72.0 forecast: factories were still paying more, but fewer of them reported higher costs than in October.",
+      "chain": [
+        "Factories report what they pay for inputs.",
+        "Rising input costs are often passed on to customers later.",
+        "So the index is an early signal of goods inflation.",
+        "A falling reading eases inflation worries a little, even while it stays above 50."
+      ],
+      "related": [
+        "pmi",
+        "ppi",
+        "inflation-expectations"
+      ]
+    },
+    "gdpnow": {
+      "term": "GDPNow",
+      "category": "Economic data",
+      "firstSeen": "2026-12-01",
+      "definition": "A running estimate of the current quarter's economic growth from the Federal Reserve Bank of Atlanta, updated as each new data release comes out. It is a model, not an official forecast.",
+      "why": "N Globe News said GDPNow's estimate of fourth-quarter growth rose to 3.1% from 1.9% on Tuesday, a day of strong factory and job-openings data.",
+      "chain": [
+        "Each data release, such as construction spending, feeds the model.",
+        "Strong releases raise the estimate of growth this quarter.",
+        "Faster growth makes Fed rate hikes more likely.",
+        "Traders watch it to see how the quarter is shaping up before the official GDP report."
+      ],
+      "related": [
+        "gdp",
+        "rate-hike"
+      ]
+    },
+    "dual-class-shares": {
+      "term": "Dual-class shares",
+      "category": "Market structure",
+      "firstSeen": "2026-12-01",
+      "definition": "A share structure with two or more classes of stock carrying different voting rights, so founders can sell part of the company while keeping control of the votes.",
+      "why": "vVARDIS's founders, Haley and Goly Abivardi, hold Class B voting shares that give them 86.9% of the votes after the IPO, while public buyers own Class A shares.",
+      "chain": [
+        "Founders keep shares with extra votes.",
+        "Public investors buy shares with fewer votes.",
+        "The founders can run the company without outside shareholders' approval.",
+        "Investors may pay less for shares that carry little say."
+      ],
+      "related": [
+        "ipo",
+        "public-float"
+      ]
+    },
+    "upsized-offering": {
+      "term": "Upsized offering",
+      "category": "Market structure",
+      "firstSeen": "2026-12-01",
+      "definition": "A share sale in which the company sells more shares than it first planned. It is usually a sign of strong demand, but a company can also sell more shares at a lower price to raise the money it wanted.",
+      "why": "vVARDIS cut its IPO price to $18, below its $21 to $24 range, but sold 9,722,223 shares instead of the 8,333,334 it had planned.",
+      "chain": [
+        "Banks gather orders at different prices.",
+        "If there are many orders, the company can sell more shares.",
+        "Selling more shares at a lower price raises cash but gives away more of the company.",
+        "More shares sold also means more supply when trading starts."
+      ],
+      "related": [
+        "ipo",
+        "ipo-price-range",
+        "underwriters-option"
+      ]
     }
   }
 }

@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-01",
+ "weekday": "Tuesday",
+ "title": "Strong data push the 10-year yield back above 5%, but chip stocks keep climbing",
+ "oneLiner": "Stocks rose for a third straight day: the Nasdaq gained 1.31%, the S&P 500 0.81% and the Dow 0.22%, led by chip stocks and AI deals. Two strong reports, a 55.4 reading on the ISM factory survey and the most {{jolts|job openings}} since May 2024, pushed the 10-year {{treasury-yield|Treasury yield}} up 13 {{basis-point|basis points}} to 5.06% and the {{two-year-yield|2-year yield}} up 10 to 4.84%, keeping a December {{rate-hike|rate hike}} fully priced. Oil jumped almost 5% after tankers hit mines near the Strait of Hormuz. After the close, Berkshire Hathaway said Warren Buffett had died at 96.",
+ "scoreboard": [
+  { "label": "Dow Jones", "value": "+0.22%", "note": "50,935.33", "dir": "up" },
+  { "label": "S&P 500", "value": "+0.81%", "note": "7,404.20; third straight gain", "dir": "up" },
+  { "label": "Nasdaq", "value": "+1.31%", "note": "24,800.05", "dir": "up" },
+  { "label": "Russell 2000", "value": "+0.54%", "note": "2,766.06", "dir": "up", "term": "small-cap" },
+  { "label": "Chip fund SMH", "value": "≈ +4.0%", "note": "Nvidia +2.7%, AMD +8.4%", "dir": "up", "term": "semiconductor-etf" },
+  { "label": "Bloom Energy", "value": "+18.1%", "note": "fuel cells for a SpaceX data center", "dir": "up" },
+  { "label": "Anthropic (ANT)", "value": "+4.05%", "note": "$110.76; about 33% above its $83 IPO price", "dir": "up", "term": "ipo" },
+  { "label": "Microsoft", "value": "−2.4%", "note": "a laggard among big tech", "dir": "down" },
+  { "label": "10Y Treasury", "value": "5.06%", "note": "+13 bp; back above 5%", "dir": "up", "term": "treasury-yield" },
+  { "label": "2Y Treasury", "value": "4.84%", "note": "+10 bp", "dir": "up", "term": "two-year-yield" },
+  { "label": "ISM manufacturing (Nov.)", "value": "55.4", "note": "forecast 55.0; October 55.5", "dir": "up", "term": "pmi" },
+  { "label": "Job openings (Oct.)", "value": "7.74 million", "note": "forecast 7.45 million; most since May 2024", "dir": "up", "term": "jolts" },
+  { "label": "WTI crude", "value": "≈ $86.3–86.4", "note": "up about 4.7% to 4.9%; tankers hit mines near Hormuz", "dir": "up", "term": "wti" },
+  { "label": "Gold", "value": "≈ $3,628–3,636", "note": "down about 0.8% to 1.0%", "dir": "down", "term": "safe-haven" },
+  { "label": "Dollar", "value": "≈ +0.4%", "note": "fourth straight gain; yen past 160 per dollar", "dir": "up", "term": "dollar-index" },
+  { "label": "VIX", "value": "19.26", "note": "−12.3%", "dir": "down", "term": "vix" }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A third day of gains, led again by chips",
+   "paragraphs": [
+    "Stocks opened December where November's last week left off. The S&P 500 rose 0.81% to 7,404.20, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33, Stock Market Watch, Yahoo Finance and Alain Guillot's recap said, a third straight daily gain. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 0.54% to 2,766.06, Stock Market Watch and Investrade said. Stock Market Watch called it a risk-on rally driven by a rebound in AI stocks; Yahoo Finance noted that the technology sector fund XLK lost nearly 10% in November, so some of the buying is a bounce from a deep fall.",
+    "Technology, industrials and energy led: Investrade had the sector funds for tech up 2.3%, industrials 1.8% and energy 1.4%. Health care lagged, with the XLV fund down 1.37%, Stock Market Watch said, and Cardinal Health fell 5.53%, the Motley Fool said. Microsoft fell 2.4% and Walmart 2%, N Globe News said; the sources read do not say why. Investrade said stocks were helped late in the day by news that the House voted to advance an energy infrastructure permitting bill, which lifted construction and infrastructure stocks.",
+    "Fear eased. The {{vix|VIX}} fell 12.3% to 19.26, Stock Market Watch and Yahoo Finance said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Nvidia deals, Huang on Capitol Hill and an 18% jump for Bloom",
+   "paragraphs": [
+    "Chip stocks led again. The {{semiconductor-etf|chip fund}} SMH rose about 4.0% (StockTitan 4.0%, Stock Market Watch 3.99%), and Nvidia closed up 2.7%, StockTitan and N Globe News said. Before the open Nvidia unveiled Kyber Galaxy, AI computing hardware for data centers in orbit that it said it designed with SpaceX, StockTitan said; the release gave no launch date, price or order size. Cerebras rose 17.29% after a multiyear deal to pair Nvidia racks with its own systems, StockTitan said. AMD rose 8.4% on a self-driving deal with Waymo, Stock Market Watch said.",
+    "Jensen Huang, recently reinstated as Nvidia's chief executive, answered questions behind closed doors from the House Foreign Affairs Committee, Yahoo Finance said, about national security and chip exports. He told lawmakers his affair with a former Megaspeed executive did not compromise national security. The committee's chair, Brian Mast, said he wanted \"a damage assessment across the board\" and did not say directly whether Huang should stay on. A public hearing follows on Thursday. Investrade said Semafor reported that the White House is weighing a government stake in Nvidia.",
+    "AI spending lifted power and server stocks. Bloom Energy rose about 18.1% on reports that SpaceX plans to use its fuel cells for an AI data center in Texas, the Motley Fool, Stock Market Watch and Investrade said; Investrade put the project at about 4.3 gigawatts, run on natural gas. Dell rose about 7.5% on enthusiasm for AI investment, the Motley Fool said, and Hut 8 rose 15.21% on an 18-year, $7.2 billion AI data center lease, StockTitan said.",
+    "Software results after the close were mixed, with times and figures varying by source. In {{after-hours-trading|after-hours trading}} GitLab jumped about 15% to 28% after it raised its full-year revenue outlook again, StockTitan and Stock Market Watch said. Marvell fell 5.30% even though third-quarter revenue rose 52% to a record $3.155 billion, StockTitan said. Okta fell about 8% to 10% and MongoDB about 7% to 10%, even though MongoDB's revenue beat the top of its own range and it raised its {{earnings-guidance|guidance}}."
+   ]
+  },
+  {
+   "kicker": "Economic data & the Fed",
+   "title": "Factories hum, job openings jump and a hike stays fully priced",
+   "paragraphs": [
+    "The ISM manufacturing index was 55.4 in November, above the 55.0 {{consensus-forecast|forecast}}, CNBC said, and a touch below October's 55.5, Investrade said. Like other {{pmi|PMIs}}, a reading above 50 means more purchasing managers reported growth than decline. Inside the survey, new orders rose to 56.9 and the employment index to 54.2, while the {{prices-paid-index|prices-paid index}} fell to 70.2 from 75.2, below the 72.0 forecast, Investrade said. That last figure is a small piece of good news on inflation: factories are still paying more, but fewer of them are.",
+    "Job openings in the {{jolts|JOLTS}} report rose by 214,000 to 7.739 million in October, above the 7.45 million forecast and the most since May 2024, Investrade said; CNBC and the Motley Fool gave about 7.7 million. Hiring slipped by 104,000 to 5.365 million, Investrade said. Construction spending rose 1.7% in October against a 0.7% forecast, Investrade said. N Globe News said the Atlanta Fed's {{gdpnow|GDPNow}} estimate of fourth-quarter growth rose to 3.1% from 1.9%.",
+    "Strong numbers keep the Fed on course to raise rates. Investrade said CME {{fedwatch|FedWatch}} data show traders fully pricing a quarter-point {{rate-hike|hike}} at next week's meeting, which ends on Wednesday, December 9, and a 65% chance of another in January. ING's Francesco Pesole told CNBC that markets price 42 basis points of tightening by January and 75 by June, and that \"as equities recover, markets are rebuilding confidence in the prospect of multiple Fed hikes.\" Friday's {{jobs-report|jobs report}} is next: CNBC gave a consensus of 86,000 new jobs, Investrade 90,000, both with unemployment at 4.1%."
+   ]
+  },
+  {
+   "kicker": "Rates, currencies & commodities",
+   "title": "Yields jump, oil spikes and gold slips",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the 10-year {{treasury-yield|Treasury yield}} rose 13 {{basis-point|basis points}} to 5.06%, back above 5% for the first time in nearly two weeks, Yahoo Finance said. The {{two-year-yield|2-year yield}} rose 10 basis points to 4.84% and the 30-year yield ended at 5.41%, up about 11 basis points, CNBC said. CNBC said yields climbed as investors moved into riskier assets: money that leaves bonds for stocks pushes bond prices down and yields up. Because the 10-year rose more than the 2-year, the {{yield-curve|yield curve}} steepened a little, the reverse of the flattening over November that Monday's brief described.",
+    "The dollar rose for a fourth day, up 0.4%, N Globe News said, and the yen weakened past 160 per dollar to about 160.82, Investrade said. ING's Pesole told CNBC the dollar was already pricing in a lot of good news at the start of what is usually its weakest month of the year.",
+    "Oil had its best day in nearly three months, N Globe News said. {{wti|WTI}} crude settled up $4.01, or 4.87%, at $86.41 a barrel, Investrade said (Stock Market Watch had 4.72% to $86.29). Investrade said Iran's Revolutionary Guards navy reported that three tankers struck mines while leaving the Strait of Hormuz, and cited an AP report that Israel's prime minister sought US approval for a new strike on Iran, which the Trump administration discouraged. Stock Market Watch also cited Houthi strikes, and Yahoo Finance spoke of worries about a renewed US-Iran war.",
+    "Gold fell about 0.8% to 1.0%, to about $3,628 to $3,636 (Investrade settlement $3,627.70, down $38.10; Stock Market Watch −0.94%; the Motley Fool −0.82%). Investrade blamed the stronger dollar and expectations that rates will stay high for longer. A {{safe-haven|safe haven}} usually gains when war risk rises, so gold's fall on a day of tanker attacks shows how much rates and the dollar are weighing on it."
+   ]
+  },
+  {
+   "kicker": "Warren Buffett",
+   "title": "Berkshire Hathaway says Warren Buffett has died at 96",
+   "paragraphs": [
+    "At 6:01 p.m. ET, after the market closed, Berkshire Hathaway announced that Warren Buffett, its chairman emeritus, had died peacefully at age 96, StockTitan and Yahoo Finance said. His successor as chief executive, Greg Abel, said in a tribute that \"history will record Warren as the greatest investor of all time,\" Yahoo Finance reported. StockTitan said Buffett had retired as chairman in September 2026 and that Berkshire will honor him at its next annual meeting. Because the news came after the close, any market reaction will show up from Wednesday."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "The ISM survey (55.4) and {{jolts|job openings}} (7.74 million) both beat forecasts",
+    "asset": "The 2-year Treasury yield",
+    "expected": "Rise. Strong growth and a tight job market make more Fed {{rate-hike|rate hikes}} likely, and the 2-year yield tracks expected Fed rates.",
+    "actual": "The 2-year yield rose 10 basis points to 4.84%.",
+    "why": "The textbook link held. Investrade said stronger data keep Fed hikes on the table, with a December hike fully priced and a 65% chance of another in January.",
+    "puzzle": false
+   },
+   {
+    "driver": "Higher US yields and a December hike fully priced",
+    "asset": "The dollar",
+    "expected": "Rise. Higher expected US rates make dollar bonds and deposits pay more, so investors buy dollars.",
+    "actual": "The dollar rose 0.4%, its fourth straight gain, and the yen weakened past 160 per dollar.",
+    "why": "The link held, according to N Globe News and Investrade.",
+    "puzzle": false
+   },
+   {
+    "driver": "Tankers struck mines near the Strait of Hormuz",
+    "asset": "Energy stocks",
+    "expected": "Rise. A threat to oil supply lifts the oil price, and producers earn more on each barrel.",
+    "actual": "WTI rose about 4.7% to 4.9% and the energy sector fund rose 1.4%.",
+    "why": "The link held. Investrade tied the oil jump to the tanker attacks and listed energy among the leading sectors.",
+    "puzzle": false
+   },
+   {
+    "driver": "War risk in the Middle East rose",
+    "asset": "Gold",
+    "expected": "Rise. Gold is a {{safe-haven|safe haven}} that investors buy when geopolitical risk climbs.",
+    "actual": "Gold fell about 0.8% to 1.0%.",
+    "why": "Rates and the dollar outweighed fear. Investrade said a stronger dollar and expectations that rates stay high for longer pushed gold down; gold pays no interest, so higher yields make it costlier to hold.",
+    "puzzle": true
+   },
+   {
+    "driver": "The 10-year yield rose 13 basis points, back above 5%",
+    "asset": "Growth and tech stocks",
+    "expected": "Fall. Higher long-term rates make far-off profits worth less today, which hits fast-growing companies hardest.",
+    "actual": "The Nasdaq rose 1.31% and the chip fund SMH about 4%.",
+    "why": "The causes ran the other way. CNBC said yields rose because investors sold bonds to buy riskier assets, and ING's Pesole said recovering stocks were rebuilding confidence in more Fed hikes. Company news also helped: Nvidia's deals with Cerebras and SpaceX, and AMD's with Waymo.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "Still no new US {{ipo|IPO}} since Anthropic on November 18, and Stock Analysis's calendar shows none scheduled for this week or next. Today's IPO watch updates Anthropic and rotates in two healthcare deals not covered before: vVARDIS, which priced below its range, and Aspen Neuroscience, which priced at the bottom of its range. Of yesterday's other deals, Windward Bio closed at $31.73 and Modern Mining at $3.10, Stock Analysis said.",
+  "items": [
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "$81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. Its Class A shares trade on the Nasdaq Global Select Market under the symbol ANT, its pricing release says, and Stock Analysis put its stock market value at about $1.52 trillion at Tuesday's close.",
+    "pricing": "It sold 980 million shares at $83, $5 above the top of the $70 to $78 {{ipo-price-range|price range}} Massive lists, the company and Massive said. Pricing above the range shows that orders far exceeded the shares on offer. The banks had an {{underwriters-option|option}} to buy up to 147 million more, and Massive's record of a November 25 filing shows 1,127,000,000 shares sold, so the option was used in full.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose money goes to them, not the company, the pricing release says. The final prospectus's {{use-of-proceeds|use of proceeds}} section was not read in this run, so this brief does not describe the plan for the money.",
+    "performance": "The first trade was at $111.50, and the first day closed at $96.86, up 16.7% from the IPO price, Massive said. On Tuesday the stock rose 4.05% to $110.76, after trading between $101.40 and $113.16, Stock Analysis said; that is about 33% above the IPO price and a second day above $100. The sources read do not explain Tuesday's move.",
+    "take": "Two weeks in, the deal looks priced well for both sides: the company raised the price above the range, and buyers are still about a third ahead. The stock is swinging hard, though, with a 12% range on Tuesday alone, which is what a small {{public-float|float}} does. Monday's brief noted that 303 million shares unlock on December 15, according to The Weekend Spread; that extra supply is the next test of whether demand holds up."
+   },
+   {
+    "company": "vVARDIS Holding AG",
+    "ticker": "VVVV",
+    "exchange": "NYSE",
+    "priced": "2026-11-12",
+    "price": "$18.00",
+    "range": "$21.00–$24.00",
+    "vsRange": "below",
+    "raised": "about $175 million, before the underwriters' option",
+    "about": "vVARDIS is a dental medtech company that sells Curodont, a peptide-based treatment for early-stage cavities that needs no drill or needle, its prospectus says. It sells mainly in the US through Henry Schein, its exclusive distributor, and its own sales force; revenue was $30.2 million in 2025, up 148.5%, and $28.6 million in the first half of 2026, with net losses of $56.4 million in 2025 and $27.8 million in the first half of 2026. Its registered office is in Zug, Switzerland, and it has 153 employees, Stock Analysis said.",
+    "pricing": "Its last filing before pricing, on November 12, set a {{ipo-price-range|range}} of $21 to $24 a share for 8,333,334 shares. The same day it priced at $18, $3 below the bottom, but sold more shares, 9,722,223, raising $175.0 million, the final prospectus says: an {{upsized-offering|upsized deal at a lower price}}. Pricing below the range means buyers would not pay what the company hoped; selling more shares at the lower price suggests there was demand at $18. The banks have an {{underwriters-option|option}} on up to 1,458,333 more shares.",
+    "proceeds": "All the shares were sold by the company, so all the money goes to vVARDIS. The prospectus puts net proceeds at about $154.5 million and says the money is for general corporate purposes, including working capital. Its {{dual-class-shares|two share classes}} leave the co-founders, Haley and Goly Abivardi, with 86.9% of the votes.",
+    "performance": "The first trade was at $14.00, 22.2% below the IPO price, and the first day closed at $16.50, down 8.3%, Massive said: a broken IPO rather than an {{ipo-pop|IPO pop}}. It has since climbed back close to its offer price: it closed Tuesday at $17.87, down 1.81% on the day and about 0.7% below $18, Stock Analysis said. The sources read do not explain the moves.",
+    "take": "The pricing sent mixed signals: weak demand at the planned price, but enough demand at $18 to sell more shares. Even so, the first-day drop says the price was still full for buyers. The business is growing fast and has high gross margins, but it still loses money, leans on one distributor and one main product, and outside shareholders have little say because the founders control the vote. Watch the first earnings report as a public company."
+   },
+   {
+    "company": "Aspen Neuroscience, Inc.",
+    "ticker": "ASPE",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-29",
+    "price": "$15.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "bottom",
+    "raised": "$140.6 million, before the underwriters' option",
+    "about": "Aspen Neuroscience is a San Diego clinical-stage biotech developing sasineprocel, a single-dose cell therapy for Parkinson's disease made from each patient's own cells, its prospectus says. In its Phase 1/2a ASPIRO trial, 15 patients had been dosed by August 18, 2026, and it plans to start Phase 3 dosing in the second half of 2027. It has 123 employees, Stock Analysis said.",
+    "pricing": "Its final filing before pricing set a {{ipo-price-range|range}} of $15 to $17 a share. It priced 9,375,000 shares at $15, the bottom of the range, raising about $140.6 million, the prospectus and the company's pricing release say. A price at the bottom of the range means demand was enough to sell the deal but not enough to charge more; the banks hold an {{underwriters-option|option}} on up to 1,406,250 more shares.",
+    "proceeds": "All the shares were sold by Aspen, so all the money goes to the company, its pricing release says. After underwriting fees the company received $130.8 million before other expenses, the prospectus cover says. The prospectus's {{use-of-proceeds|use of proceeds}} section was not reached in this run, so this brief does not describe the plan.",
+    "performance": "The first trade was at $14.70, 2% below the IPO price, and the first day closed at $13.93, down 7.1%, Massive said. On Tuesday it fell 5.05% to $13.53, Stock Analysis said, about 10% below the IPO price. The sources read do not explain the fall.",
+    "take": "This deal was priced for buyers, and they still lost money: a bottom-of-range price followed by a first-day fall shows demand was thin. That is common for early-stage biotech, whose value rests on trial results years away; Phase 3 dosing does not start until the second half of 2027. With no approved product, the company depends on the money raised to reach that point. Watch for further trial data and the end of the {{lock-up|lock-up}}, which Massive estimates for late April 2027."
+   }
+  ]
+ },
+ "headlines": [
+  "Berkshire Hathaway said after the close that Warren Buffett died on Tuesday at age 96, StockTitan and Yahoo Finance said.",
+  "Vaxcyte fell 23.12% after results from a trial of its VAX-31 vaccine in infants, StockTitan said, even though Investrade described the data as positive.",
+  "Robinhood rose 6.52% after announcing plans to offer weekend trading in January, the Motley Fool said.",
+  "Amazon is selling $13 billion of convertible notes due 2030, Investrade said, and Adobe counted $15.6 billion of Cyber Monday online spending, up 9.5% from last year.",
+  "Banks borrowed nearly $65 billion from the Fed's Standing Repo Facility on Friday and Monday, the most over two days since the end of last December, N Globe News said."
+ ],
+ "watch": {
+  "when": "Wed, Dec. 2 to Wed, Dec. 9",
+  "title": "ADP, Huang in public, the jobs report and the Fed",
+  "text": "ADP's private payrolls come on Wednesday, with Salesforce and Snowflake reporting after the close, Stock Market Watch said. Thursday brings ISM services, {{jobless-claims|jobless claims}} and factory orders, Investrade said, and Jensen Huang's public hearing. Friday's November {{jobs-report|jobs report}} is the last big number before the Fed: CNBC's consensus is 86,000 jobs and Investrade's 90,000, with unemployment at 4.1%. The Fed announces its decision on Wednesday, December 9, with a quarter-point hike fully priced, and November CPI follows on December 10, Stock Market Watch said."
+ },
+ "sources": [
+  { "name": "The Motley Fool", "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/" },
+  { "name": "Stock Market Watch", "title": "Market Digest — Tuesday, December 1, 2026", "url": "https://stockmarketwatch.com/digest/2026-12-01" },
+  { "name": "Investrade", "title": "Market Review: December 01, 2026", "url": "https://investrade.com/market-review-december-01-2026/" },
+  { "name": "CNBC", "title": "10-year Treasury yield moves back above 5%", "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html" },
+  { "name": "N Globe News", "title": "US Stocks Rally as Job Openings Hit Two-and-a-Half-Year High and Manufacturing PMI Hits 55.4", "url": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01" },
+  { "name": "Yahoo Finance", "title": "Stock market today: Legendary investor Warren Buffett dies at age 96", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html" },
+  { "name": "Alain Guillot", "title": "Stock Market Recap, U.S. and Canada — December 1, 2026", "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-1-2026/" },
+  { "name": "StockTitan", "title": "Stock Market Today, December 1, 2026: Warren Buffett Has Died, Berkshire Says", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026" },
+  { "name": "U.S. Treasury", "title": "Daily Treasury Par Yield Curve Rates, December 2026", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612" },
+  { "name": "Stock Analysis", "title": "200 Most Recent IPOs", "url": "https://stockanalysis.com/ipos/" },
+  { "name": "Stock Analysis", "title": "IPO Calendar - Upcoming IPOs", "url": "https://stockanalysis.com/ipos/calendar/" },
+  { "name": "Anthropic", "title": "Anthropic prices initial public offering", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering" },
+  { "name": "Massive", "title": "Anthropic IPO (ANT): price, date and first-day trading", "url": "https://massive.com/quote/ant/ipo" },
+  { "name": "Stock Analysis", "title": "Anthropic, PBC (ANT) Stock Price, Chart & News", "url": "https://stockanalysis.com/stocks/ant/" },
+  { "name": "Stock Analysis", "title": "Windward Bio Group AG (WWB) Stock Price & Overview", "url": "https://stockanalysis.com/stocks/wwb/" },
+  { "name": "Stock Analysis", "title": "Modern Mining Technology (MDRN) Stock Price, Chart & News", "url": "https://stockanalysis.com/stocks/mdrn/" },
+  { "name": "SEC EDGAR", "title": "vVARDIS Holding AG Form F-1/A (Amendment No. 2), November 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_f1a.htm" },
+  { "name": "SEC EDGAR", "title": "vVARDIS Holding AG final prospectus (424B4)", "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043938/ny20076472x18_424b4.htm" },
+  { "name": "Massive", "title": "vVARDIS Holding IPO (VVVV): price, date and first-day trading", "url": "https://massive.com/quote/vvvv/ipo" },
+  { "name": "Stock Analysis", "title": "vVARDIS Holding AG (VVVV) Stock Price & Overview", "url": "https://stockanalysis.com/stocks/vvvv/" },
+  { "name": "SEC EDGAR", "title": "Aspen Neuroscience Form S-1/A (Amendment No. 2), October 26, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526431023/na-20261026.htm" },
+  { "name": "SEC EDGAR", "title": "Aspen Neuroscience final prospectus (424B4)", "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526441782/elevation_424b4.htm" },
+  { "name": "Stock Analysis (GlobeNewswire release)", "title": "Aspen Neuroscience Announces Pricing of Initial Public Offering", "url": "https://stockanalysis.com/news/pr/144771-aspen-neuroscience-announces-pricing-of-initial-public-offering/" },
+  { "name": "Massive", "title": "Aspen Neuroscience IPO (ASPE): price, date and first-day trading", "url": "https://massive.com/quote/aspe/ipo" },
+  { "name": "Stock Analysis", "title": "Aspen Neuroscience (ASPE) Stock Price, Chart & News", "url": "https://stockanalysis.com/stocks/aspe/" }
+ ],
+ "quiz": [
+  {
+   "q": "October job openings came in at about 7.74 million against a 7.45 million forecast, and Treasury yields rose. Why does a strong JOLTS report tend to push yields up?",
+   "options": [
+    "It points to a tight job market, which keeps Fed rate hikes in play",
+    "It points to coming layoffs, which make Fed rate cuts more likely",
+    "It means the Treasury must borrow more to pay for jobless benefits",
+    "It lifts oil demand, and oil prices feed straight into bond prices"
+   ],
+   "answer": 0,
+   "explain": "Lots of {{jolts|job openings}} mean employers are competing for workers, which can push up wages and inflation. That makes more Fed {{rate-hike|rate hikes}} likely, and the {{two-year-yield|2-year yield}} rose 10 basis points as traders kept a December hike fully priced."
+  },
+  {
+   "q": "WTI crude jumped almost 5% after tankers hit mines near the Strait of Hormuz. Which part of the stock market would the textbook expect to gain most directly?",
+   "options": [
+    "Health care, as patients spend more when fuel costs climb",
+    "Energy, as producers earn more on each barrel they sell",
+    "Utilities, as power plants pass fuel costs on straight away",
+    "Retailers, as shoppers stock up before prices rise further"
+   ],
+   "answer": 1,
+   "explain": "A threat to supply lifts the {{wti|oil price}}, and oil producers' profits rise with it. Investrade had the energy sector fund up 1.4%, while health care lagged, Stock Market Watch said."
+  },
+  {
+   "q": "vVARDIS marketed its IPO at $21 to $24 a share, priced it at $18 and saw its first trade at $14. What does that sequence say about demand?",
+   "options": [
+    "Demand was strong, so the banks held the price down for a pop",
+    "Demand was steady, so the price landed inside the marketed range",
+    "Demand was weak, both from IPO buyers and in the first trades",
+    "Demand did not matter, since the founders sold all of the shares"
+   ],
+   "answer": 2,
+   "explain": "Pricing below the {{ipo-price-range|price range}} shows buyers would not pay what the company hoped, and a first trade 22% below the IPO price shows the market valued the shares lower still. All the shares were sold by the company, not the founders."
+  },
+  {
+   "type": "short",
+   "q": "The 10-year Treasury yield rose 13 basis points to 5.06%, yet the Nasdaq rose 1.31% and chip stocks about 4%. Higher yields usually hurt growth stocks, so what explains the day?",
+   "model": "The causes ran the other way: CNBC said yields rose because investors sold bonds to buy riskier assets, and ING said recovering stocks were rebuilding confidence in more Fed {{rate-hike|hikes}}. Strong data, the ISM survey and {{jolts|job openings}}, pointed to a healthy economy, and company news lifted chips: Nvidia's deals with Cerebras and SpaceX and AMD's with Waymo.",
+   "points": [
+    "Money moved out of bonds into stocks, pushing yields up",
+    "Strong data signalled a healthy economy, not only higher rates",
+    "Company news (Nvidia, Cerebras, AMD deals) drove chip stocks"
+   ]
+  }
+ ]
+}
