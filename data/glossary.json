@@ -1778,6 +1778,58 @@
         "ipo-price-range",
         "underwriters-option"
       ]
+    },
+    "adp-report": {
+      "term": "ADP employment report",
+      "category": "Economic data",
+      "firstSeen": "2026-12-02",
+      "definition": "A monthly count of jobs added by private US employers, published by the payroll company ADP from its own payroll data, usually two days before the government's official jobs report.",
+      "why": "ADP said private employers added 76,000 jobs in November, close to forecasts of 75,000 to 80,000, and cut October's figure to 67,000 from 86,000, two days before Friday's official report.",
+      "chain": [
+        "ADP processes pay for many private companies, so it sees hiring as it happens.",
+        "Its count arrives before the government's jobs report and is read as an early hint.",
+        "It covers only private employers and uses a different method, so the two reports often differ.",
+        "A big surprise can move Treasury yields and Fed rate bets before the official numbers come out."
+      ],
+      "related": [
+        "jobs-report",
+        "jolts",
+        "rate-hike"
+      ]
+    },
+    "currency-intervention": {
+      "term": "Currency intervention",
+      "category": "Currencies",
+      "firstSeen": "2026-12-02",
+      "definition": "When a government or central bank buys or sells its own currency in the market to change its value, for example selling dollar reserves to buy yen and push the yen up.",
+      "why": "The yen weakened toward 161 per dollar, and Japan's finance minister said Tokyo is ready for \"decisive action\", which traders read as a warning that Japan could step in to support the yen.",
+      "chain": [
+        "Higher US interest rates draw money into dollars and away from the yen.",
+        "A very weak yen makes imports such as oil more expensive for Japan.",
+        "Japan can sell some of its dollar reserves and buy yen to push the yen's value back up.",
+        "The threat alone can make traders wary of betting further against the yen."
+      ],
+      "related": [
+        "dollar-index",
+        "rate-hike"
+      ]
+    },
+    "clinical-trial-phases": {
+      "term": "Clinical trial phases",
+      "category": "Healthcare",
+      "firstSeen": "2026-12-02",
+      "definition": "The stages a new drug passes through in human testing before approval: Phase 1 checks safety in a small group, Phase 2 tests whether it works and at what dose, and Phase 3 confirms the benefit in a large trial.",
+      "why": "Lycia raised $317.5 million in its IPO and plans to spend most of it taking three drugs through Phase 2 trials, so its value rests on trial results that are still to come.",
+      "chain": [
+        "A young biotech usually has no sales, so investors value it on the chance its drugs succeed.",
+        "Each phase that succeeds makes approval more likely and the company more valuable.",
+        "A failed trial can wipe out much of that value in a day.",
+        "That is why biotech IPO prices swing hard on trial news."
+      ],
+      "related": [
+        "ipo",
+        "use-of-proceeds"
+      ]
     }
   }
 }

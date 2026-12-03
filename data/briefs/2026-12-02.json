@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-02",
+ "weekday": "Wednesday",
+ "title": "The Dow rises a seventh day as Nvidia's troubles pull chips lower",
+ "oneLiner": "Money rotated out of chip stocks and into health care and other {{defensive-stocks|defensive stocks}}: the Dow rose 0.63% for a seventh straight gain, its longest streak since May 2025, while the Nasdaq fell 0.45% and the S&P 500 slipped 0.04%. Nvidia fell about 2% to 3% after lawmakers accused Jensen Huang of \"willful blindness\" to national security and reports of a Justice Department subpoena. The {{adp-report|ADP report}} showed 76,000 private jobs in November, close to forecasts, and the 10-year {{treasury-yield|Treasury yield}} edged up 1 {{basis-point|basis point}} to 5.07%. Gold rose about 1.4% to 1.6% even as yields and the dollar climbed.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+0.63%",
+   "note": "51,257.32; seventh straight gain",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−0.04%",
+   "note": "7,401.26; essentially flat",
+   "dir": "down"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−0.45%",
+   "note": "24,689.01; ends a three-day rally",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "+0.55%",
+   "note": "2,781.24; seventh straight gain",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Nvidia",
+   "value": "≈ −2.2% to −3.0%",
+   "note": "$151.72; lawmakers' scrutiny and a DOJ subpoena",
+   "dir": "down"
+  },
+  {
+   "label": "Chip stocks",
+   "value": "≈ −2% to −2.5%",
+   "note": "about $320 billion of market value lost",
+   "dir": "down"
+  },
+  {
+   "label": "MongoDB",
+   "value": "≈ −19.4% to −19.9%",
+   "note": "growth forecast slows",
+   "dir": "down",
+   "term": "earnings-guidance"
+  },
+  {
+   "label": "Macy's",
+   "value": "−15.38%",
+   "note": "$20.97; flat sales at Macy's-brand stores",
+   "dir": "down"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.07%",
+   "note": "+1 bp",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.86%",
+   "note": "+2 bp",
+   "dir": "up",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "ADP private payrolls (Nov.)",
+   "value": "76,000",
+   "note": "forecasts 75,000 to 80,000; October cut to 67,000",
+   "dir": "up",
+   "term": "adp-report"
+  },
+  {
+   "label": "WTI crude",
+   "value": "≈ $87.0–87.5",
+   "note": "up about 0.7% to 1.2%; more Hormuz tanker attacks",
+   "dir": "up",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,680–3,686",
+   "note": "up about 1.4% to 1.6%",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Dollar",
+   "value": "fifth straight gain",
+   "note": "yen near 161 per dollar",
+   "dir": "up",
+   "term": "dollar-index"
+  },
+  {
+   "label": "VIX",
+   "value": "18.38",
+   "note": "−4.57%; lowest close since Nov. 11",
+   "dir": "down",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A split market: the Dow rises, the Nasdaq falls",
+   "paragraphs": [
+    "The Dow rose 321.99 points, or 0.63%, to 51,257.32, its seventh straight daily gain and its longest winning streak since May 2025, N Globe News, Vista Partners and Yahoo Finance said. The S&P 500 slipped 2.94 points, or 0.04%, to 7,401.26, and the Nasdaq fell 111.03 points, or 0.45%, to 24,689.01, ending a three-day rally. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 0.55% to 2,781.24, also a seventh straight gain, Stock Market Watch and Yahoo Finance said.",
+    "The indexes split because money moved between sectors, a {{sector-rotation|sector rotation}}. Health care led the S&P 500, with energy and consumer staples close behind and technology the weakest sector, Yahoo Finance and Vista Partners said. Investrade had the consumer staples, utilities and health care sector funds each up more than 1%. Moderna rose 5.93%, Yahoo Finance said, and Amgen about 3% at midday; the iShares biotechnology fund hit an all-time high, Vista Partners said, and argenx jumped about 16% on positive results from a late-stage trial, Yahoo Finance and Investrade said.",
+    "Why does a flat S&P 500 hide so much? The index is weighted by company size ({{cap-weighting|cap-weighting}}), and Yahoo Finance said early in the day that more than three in four S&P 500 stocks were rising, but only two of the 10 largest companies, which make up about 40% of the index. The Dow, which relies less on tech, beat the other indexes. That kind of broad gain under a flat index is good {{market-breadth|market breadth}}.",
+    "Some consumer names fell. Macy's dropped 15.38% to $20.97 after flat third-quarter sales at its Macy's-brand stores, even though it raised its full-year same-store sales outlook to growth of 1.2% to 1.6%, Yahoo Finance said. Ford fell more than 3% at midday after recalling 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin, Yahoo Finance said. Fear kept fading: the {{vix|VIX}} fell 4.57% to 18.38, its lowest close since November 11, Yahoo Finance said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Nvidia's Washington problem and a sell-off in software",
+   "paragraphs": [
+    "Nvidia closed at $151.72, down 3.00%, on Yahoo Finance's quote page; Yahoo Finance's closing story and N Globe News gave a fall of about 2.2% to 2.3%. After Jensen Huang's nearly 12 hours of closed-door testimony on Tuesday, House Foreign Affairs Committee chair Brian Mast told reporters that Huang showed \"willful blindness\" toward national security risks, Yahoo Finance said. Lawmakers said Huang acknowledged that some Nvidia chips were diverted to China, Vista Partners said. A person familiar with the matter told Yahoo Finance that the Justice Department has subpoenaed Nvidia as a witness in a chip-smuggling investigation; Vista Partners said the attorney general said Nvidia is not the target of a criminal probe. Huang testifies in public before the Senate on Thursday.",
+    "The PHLX Semiconductor Index fell more than 2%, and chip stocks lost about $320 billion of market value, about $120 billion of it at Nvidia, Yahoo Finance said; Stock Market Watch put the chip group down about 2.5%. Analog Devices fell 4.72%, Lam Research 3.88% and Texas Instruments 3.44%, N Globe News said. Marvell fell more than 6% before the bell, Yahoo Finance said, as worries about its {{all-stock-deal|all-stock purchase}} of Lumentum outweighed a third-quarter beat; Investrade said Marvell's warning of a \"significant moderation\" in AI spending from 2028 also hit optical-network stocks.",
+    "Software results weighed too. MongoDB fell about 19.4% to 19.9% (Stock Market Watch and Yahoo Finance) after a fourth-quarter forecast that implies slower growth, Investrade said. After the close, Salesforce fell about 10% to 12% in {{after-hours-trading|after-hours trading}}: its quarterly profit and revenue beat forecasts, but its fourth-quarter {{earnings-guidance|outlook}} fell short, Vista Partners said. Snowflake rose about 6% to 9% after hours (Yahoo Finance's quote list +6.43% to $319.00; Stock Analysis +8.6% to $324.50 at 5:01 p.m. ET) after its product revenue grew 45% and it raised its full-year forecast, Stock Analysis said."
+   ]
+  },
+  {
+   "kicker": "Economic data & the Fed",
+   "title": "ADP's jobs count lands near forecasts and a hike stays the base case",
+   "paragraphs": [
+    "Private employers added 76,000 jobs in November, the {{adp-report|ADP report}} said, as Yahoo Finance and Vista Partners reported. Forecasts differed: Vista Partners cited a 75,000 consensus, while Yahoo Finance and Investrade gave 80,000. October was revised down to 67,000 from 86,000. ADP called November's rise \"a solid pace of growth,\" and said construction, education and health care have added jobs every month this year, Yahoo Finance said.",
+    "ADP counts only private payrolls and uses its own data, so it is a preview, not a forecast, of Friday's official {{jobs-report|jobs report}}, for which Yahoo Finance and Vista Partners said economists expect 93,000 new jobs.",
+    "The Fed is still expected to raise rates next week. CME's {{fedwatch|FedWatch}} tool put the odds of a quarter-point {{rate-hike|hike}} at about 90%, Yahoo Finance and Vista Partners said, with some traders betting on a larger half-point move. Investrade said the dollar's rise came as strong data and higher commodity prices kept rate-hike expectations locked in."
+   ]
+  },
+  {
+   "kicker": "Rates, currencies & commodities",
+   "title": "Yields edge up, the yen nears 161 and gold shines",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the 10-year {{treasury-yield|Treasury yield}} rose 1 {{basis-point|basis point}} to 5.07%, the {{two-year-yield|2-year yield}} 2 basis points to 4.86% and the 30-year 1 basis point to 5.42%. News sources quoted the 10-year at 5.08% (Stock Market Watch, Vista Partners) and 5.076% (Investrade), the usual gap between market quotes and the Treasury's own figures.",
+    "The dollar rose for a fifth straight day and held near 20-month highs, Investrade said. The yen weakened to about 160.7 to 160.8 per dollar (Vista Partners, Investrade), after moving past 161 at one point, Investrade said, and Japan's finance minister said Tokyo is ready for \"decisive action,\" Vista Partners said: a hint of {{currency-intervention|currency intervention}}. The euro fell 0.2% to about $1.084, its lowest since April 2025, Investrade said.",
+    "Oil extended Tuesday's jump. {{wti|WTI}} crude settled up $0.58, or 0.67%, at $86.99 a barrel, Investrade said, while Stock Market Watch and Vista Partners quoted the January contract at $87.48, up 1.24%. {{brent|Brent}} settled at $95.33, Investrade said. Stock Market Watch cited reports of two tankers catching fire after striking mines in the Strait of Hormuz, and Investrade said President Trump said the US is no longer seeking a deal with Iran; oil is up about 11% over the past week, Investrade said. Weekly data showed US crude stocks rose by 3.3 million barrels, more than the 1.0 million expected, Investrade said; a bigger build normally weighs on prices, but war risk mattered more.",
+    "Gold rose about 1.4% to 1.6%, to about $3,680 to $3,686 (Investrade settlement $3,679.50, up $51.80; Stock Market Watch +1.62%; Vista Partners +1.61%). Silver rose 3.36% to $44.73, Investrade said. Bitcoin fell about 2% to $59,128.95, Vista Partners said."
+   ]
+  },
+  {
+   "kicker": "Warren Buffett",
+   "title": "Wall Street mourns Buffett; Berkshire shares edge up",
+   "paragraphs": [
+    "The day after Berkshire Hathaway announced that Warren Buffett had died at 96, the New York Stock Exchange held tributes across its trading floor and Apple, Berkshire's largest holding, replaced its homepage with a tribute, Vista Partners said. Yahoo Finance calculated that $10,000 invested when Buffett took over Berkshire grew to nearly $700 million by Tuesday's close, against about $5 million in the S&P 500. Berkshire's B shares closed up 0.48%, Yahoo Finance's quote showed, though Vista Partners said the shares traded lower during the day. Vista Partners said investors are watching how chief executive Greg Abel handles the dividend, buybacks and Berkshire's cash."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Lawmakers accused Jensen Huang of \"willful blindness\" and the Justice Department subpoenaed Nvidia as a witness",
+    "asset": "Chip stocks",
+    "expected": "Fall. News that raises the risk of tighter {{export-controls|export controls}} or legal trouble for the industry's leader makes investors pay less for its suppliers and rivals too.",
+    "actual": "Nvidia fell about 2% to 3% and the semiconductor index more than 2%, a loss of about $320 billion in chip-stock value.",
+    "why": "The link held. Investrade said Huang's acknowledgment that chips were diverted to China weighed on the whole semiconductor and AI group, and Yahoo Finance tied the fall to the testimony and the subpoena report.",
+    "puzzle": false
+   },
+   {
+    "driver": "Oil extended its rally on new tanker attacks near the Strait of Hormuz",
+    "asset": "Energy stocks",
+    "expected": "Rise. A threat to supply lifts the oil price, and producers earn more on each barrel.",
+    "actual": "WTI rose about 0.7% to 1.2%, and energy was among the leading sectors, with Exxon Mobil and Chevron higher.",
+    "why": "The link held, Yahoo Finance and Vista Partners said. It held even though a bigger-than-expected rise in US crude stocks would normally weigh on oil.",
+    "puzzle": false
+   },
+   {
+    "driver": "ADP's 76,000 private jobs, close to forecasts and with October revised down",
+    "asset": "The 2-year Treasury yield",
+    "expected": "Little change or a small fall. A report that does not beat forecasts gives no new reason to expect more Fed {{rate-hike|hikes}}.",
+    "actual": "The 2-year yield rose 2 basis points to 4.86%.",
+    "why": "Other forces outweighed it. Yahoo Finance said traders added bets on a larger half-point hike next week, and Investrade said strong data and higher commodity prices kept hike expectations locked in.",
+    "puzzle": true
+   },
+   {
+    "driver": "Higher Treasury yields and a fifth straight gain for the dollar",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher yields make it costlier to hold, and a stronger dollar makes it dearer for buyers using other currencies.",
+    "actual": "Gold rose about 1.4% to 1.6%.",
+    "why": "Sources give two reasons. Investrade said a softer-than-expected ADP report eased worries that rates will stay high for longer; Stock Market Watch pointed to {{safe-haven|safe-haven}} demand as fighting around Hormuz continued.",
+    "puzzle": true
+   },
+   {
+    "driver": "The 10-year yield stayed above 5% with a Fed hike expected next week",
+    "asset": "Utilities and other {{defensive-stocks|defensive stocks}}",
+    "expected": "Mixed. Higher yields hurt long-dated tech stocks most, but they also hurt utilities, whose steady dividends compete with bond income.",
+    "actual": "Utilities, consumer staples and health care each rose more than 1%, while technology was the weakest sector.",
+    "why": "Vista Partners said a 5.08% 10-year yield, hike pricing and $87 oil are headwinds for long-duration tech, which explains why money moved into defensives. The sources read do not explain why utilities rose despite higher yields.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The only new US listing this week so far is a SPAC, or blank-check company: Research Alliance Corporation V began trading on Wednesday after selling shares at $10, and Football Manager SPAC is set for Friday, Stock Analysis said; nothing is scheduled for next week. Anthropic rose 0.92% to $111.78. Today's IPO watch rotates in three deals not covered before, from October: two healthcare companies, Lycia Therapeutics and Bambusa Therapeutics, and one industrial, Amaero.",
+  "items": [
+   {
+    "company": "Lycia Therapeutics, Inc.",
+    "ticker": "LYCA",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-22",
+    "price": "$18.00",
+    "range": "$16.00–$18.00",
+    "vsRange": "top",
+    "raised": "$317.5 million, before the underwriters' option",
+    "about": "Lycia is a South San Francisco biotech that makes drugs designed to destroy harmful proteins outside cells, aimed at autoimmune, inflammatory and allergic diseases, its prospectus says. Its lead candidates target IgE, the antibody behind allergies including food allergy, and the autoantibodies that cause Graves' disease. It has no product sales; its net loss was $36.5 million in 2025 and $19.2 million in the first half of 2026, and it had 31 full-time employees in June.",
+    "pricing": "Its last filing before pricing set a {{ipo-price-range|range}} of $16 to $18 for 14.7 million shares. It priced at $18, the top, and sold 17.64 million shares instead, raising $317.5 million, the final prospectus and Renaissance Capital said: an {{upsized-offering|upsized deal}} at the top of the range. Both signal strong demand: buyers wanted more shares than planned, at the highest price the company had asked. The banks have an {{underwriters-option|option}} on 2,646,000 more shares.",
+    "proceeds": "All the shares were sold by the company. The prospectus puts net proceeds at about $290.7 million and plans about $80 million and $70 million to take its two IgE drugs through planned {{clinical-trial-phases|Phase 2 trials}} and about $90 million for its Graves' disease drug, with the rest for research, working capital and general purposes. It expects the money, with its cash, to last into the second half of 2029, but says it will need more to bring any drug to approval.",
+    "performance": "The first trade was at $28.55, 58.6% above the IPO price, Massive and IPOScoop said, and the first day closed at about $29.56 to $30.00, up 64% to 67% (Massive gives the last regular-session trade, IPOScoop and Stock Analysis $30.00): a big {{ipo-pop|IPO pop}}. On Wednesday it rose 10.69% to $37.81, Stock Analysis said, about 110% above the IPO price. The sources read do not explain Wednesday's jump or the climb since the debut.",
+    "take": "This deal was priced for buyers, not the company: a stock that doubles in six weeks means Lycia could have charged more or sold fewer shares. For the company, the upsized raise still buys years of trial work. The risk is that the price now runs well ahead of the evidence: its drugs have yet to start the planned Phase 2 trials, and a stock that has doubled can fall hard on mixed data. Watch the Phase 2 starts and the {{lock-up|lock-up}}, which ends 180 days after the October 22 prospectus, around April 2027."
+   },
+   {
+    "company": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-29",
+    "price": "$16.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "within",
+    "raised": "$168.9 million, before the underwriters' option",
+    "about": "Bambusa is a Boston biotech developing long-acting antibodies that block two disease signals at once, for immune and inflammatory diseases, its prospectus says. Its lead drug, BBT001, is in an early trial for atopic dermatitis (eczema), and Renaissance Capital said its lead drugs were licensed from a Chinese unit of BioNTech. It has no revenue; its net loss was $41.1 million in 2025 and $22.4 million in the first half of 2026, and it had 30 full-time employees in September.",
+    "pricing": "Its last filing before pricing set a {{ipo-price-range|range}} of $15 to $17 for 9,375,000 shares. It priced at $16, the midpoint, and sold 10,555,555 shares, raising $168.9 million, the final prospectus said. A midpoint price with more shares sold shows solid but not hot demand: enough buyers to sell a bigger deal, but not enough to push the price up. The banks have an {{underwriters-option|option}} on 1,583,333 more shares.",
+    "proceeds": "All the shares were sold by the company. The prospectus puts net proceeds at about $152.4 million: about $90 million for BBT001, including a planned Phase 2b eczema trial, about $40 million for BBT002 in a respiratory disease, and the rest for its two earlier programs, equipment, working capital and general purposes.",
+    "performance": "The first trade was 7.00% below the IPO price, and the first day closed at $14.99, down 6.31%, Massive and Stock Analysis said. It has since recovered: on Wednesday it rose 0.56% to $16.21, Stock Analysis said, about 1.3% above the IPO price. The sources read do not explain the moves.",
+    "take": "Priced about right: a small first-day loss, then a slow climb back to just above the offer price, is what a fairly priced deal looks like. The bigger question is the science: the drugs are early-stage and licensed in, so their value depends on trial results years away. The company raised enough to fund the next trials of its two lead drugs. Watch for trial data and the {{lock-up|lock-up}} that ends 180 days after the October 29 prospectus, around late April 2027."
+   },
+   {
+    "company": "Amaero Inc.",
+    "ticker": "AMRO",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-15",
+    "price": "$4.25",
+    "range": "priced off ASX shares",
+    "vsRange": "none",
+    "raised": "$20.0 million, before the underwriters' option",
+    "about": "Amaero makes titanium and other heat-resistant metal powders used to 3D-print parts for defense, space, aerospace, energy, medical and industrial customers, Stock Analysis said; it is based in McDonald, Tennessee, and has 53 employees. Its predecessor company's shares trade on the Australian Securities Exchange. Revenue was $6.3 million in 2025 and $7.4 million in the first half of 2026, with net losses of $18.4 million and $13.4 million, its prospectus says.",
+    "pricing": "Because its shares already trade in Australia, it set no price range; the price was set off the ASX price, about a 1.8% discount to the last Australian close, Sharecafe said. Renaissance Capital said the deal was cut before pricing, from 7.5 million shares and more than $50 million planned to about 4.7 million shares and $20 million. A smaller deal at a small discount suggests limited demand from US buyers. The final prospectus shows 4,705,883 shares sold at $4.25.",
+    "proceeds": "All the shares were sold by the company. The prospectus says up to about $10 million will buy equipment over the next 12 months, and the rest goes to working capital, operating costs, research and general purposes, possibly including acquisitions.",
+    "performance": "The first trade was at $4.10, 3.53% below the IPO price, and the first day ended at $4.50, up 5.88%, Massive said. On Wednesday it jumped 10.84% to $5.83, Stock Analysis said, about 37% above the IPO price. The sources read do not explain Wednesday's jump.",
+    "take": "A small deal that buyers got cheaply: the company had to shrink the raise by more than half, and those who bought are now up more than a third. That is a common pattern for micro-cap listings, where a thin {{public-float|float}} makes the price jumpy in both directions, as Wednesday's 11% move shows. The business is growing fast but still loses more than it sells. Watch whether new equipment lifts sales, and for its lock-up dates, which the sources read did not confirm."
+   }
+  ],
+  "pipeline": [
+   "Football Manager SPAC set terms to sell 10 million shares at $10 on the Nasdaq on Friday, December 4, Stock Analysis's calendar said."
+  ]
+ },
+ "headlines": [
+  "Rocket Companies rose after S&P Global said it will join the S&P 500 before Friday's open, replacing Bio-Techne, which Merck is buying for $11.3 billion, Yahoo Finance said.",
+  "Goldman Sachs raised $6.2 billion for a growth equity fund that has backed Anthropic, Revolut and Databricks, Yahoo Finance said.",
+  "Google plans a $17 billion data center campus in Columbia County, Georgia, with about 450 long-term jobs, Vista Partners said.",
+  "Vistra, Diamondback Energy and KKR-backed Helix Digital Infrastructure formed a venture to build gas-and-battery power for an AI data center campus in West Texas, with about $2.3 billion for the first phase, Investrade said.",
+  "The NSA told operators of national security systems to speed up their move to post-quantum encryption after AI companies, Anthropic among them, disclosed cryptography discoveries, Stock Analysis and Vista Partners said."
+ ],
+ "watch": {
+  "when": "Thu, Dec. 3 to Thu, Dec. 10",
+  "title": "Huang before the Senate, the jobs report, the Fed and CPI",
+  "text": "Jensen Huang testifies in public before the Senate on Thursday, Yahoo Finance said, and Dollar General, DocuSign and Royal Bank of Canada report, Stock Market Watch said. Friday brings the November {{jobs-report|jobs report}}, with about 93,000 jobs expected, and Rocket Companies joins the S&P 500. The Fed meets on December 8 and 9, with a quarter-point {{rate-hike|hike}} expected and new rate projections on December 9; Broadcom reports the same day, and November {{cpi|CPI}} follows on December 10, Stock Market Watch said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates, December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Wednesday, December 2, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-02"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 02, 2026",
+   "url": "https://investrade.com/market-review-december-02-2026/"
+  },
+  {
+   "name": "N Globe News",
+   "title": "Wall Street Split as Dow Extends Winning Streak to Seven Days While Nasdaq Falls on Chip Sell-Off",
+   "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Stock Market Today December 2 2026 Overview",
+   "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Snowflake jumps after hours as Q3 product revenue grows 45% and it raises its forecast",
+   "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lycia Therapeutics Form S-1/A, October 20, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026066381/lyciatherapeutics-sx1a.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lycia Therapeutics final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Lycia Therapeutics prices upsized IPO at $18, the high end of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122368/lycia-therapeutics-prices-upsized-ipo-at-18-the-high-end-of-the-range"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "The IPO Buzz: Lycia Therapeutics (LYCA) upsizes IPO, prices deal at $18, top of range",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-lycia-therapeutics-lyca-upsizes-ipo-prices-deal-at-18-top-of-range/"
+  },
+  {
+   "name": "Massive",
+   "title": "Lycia Therapeutics IPO (LYCA): price, date and first-day trading",
+   "url": "https://massive.com/quote/lyca/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lycia Therapeutics (LYCA) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lyca/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Bambusa Therapeutics Form S-1/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002044950/000162828026067119/bambusa-sx1a1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Bambusa Therapeutics final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002044950/000162828026068563/bambusa-424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Immunology and inflammation biotech Bambusa Therapeutics prices upsized IPO",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122497/immunology-and-inflammation-biotech-bambusa-therapeutics-prices-upsized"
+  },
+  {
+   "name": "Massive",
+   "title": "Bambusa Therapeutics IPO (BBTX): price, date and first-day trading",
+   "url": "https://massive.com/quote/bbtx/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Bambusa Therapeutics (BBTX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/bbtx/history/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Amaero Inc. final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526422334/project_alchemy_-_424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Metal powder producer Amaero prices downsized US IPO at $4.25 per share",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122238/Metal-powder-producer-Amaero-prices-downsized-US-IPO-at-$4.25-per-share"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Titanium and refractory metal powders producer Amaero sets terms",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/121664/titanium-and-refractory-metal-powders-producer-amaero-sets-terms-for-53"
+  },
+  {
+   "name": "Sharecafe",
+   "title": "Amaero Inc prices U.S. initial public offering at US$4.25 per share",
+   "url": "https://www.sharecafe.com.au/2026/10/15/amaero-inc-prices-u-s-initial-public-offering-at-us4-25-per-share/"
+  },
+  {
+   "name": "Massive",
+   "title": "Amaero IPO (AMRO): price, date and first-day trading",
+   "url": "https://massive.com/quote/amro/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Amaero (AMRO) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/amro/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Amaero (AMRO) Company Profile",
+   "url": "https://stockanalysis.com/stocks/amro/company/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The Dow rose 0.63% and two in three S&P 500 stocks gained, yet the S&P 500 slipped 0.04%. What explains the gap?",
+   "options": [
+    "The Dow holds more tech, so a chip sell-off lifts it",
+    "Small-cap stocks count most in the S&P 500's weighting",
+    "The biggest stocks fell, and they carry the most weight",
+    "Most S&P 500 stocks fell, but their losses were small"
+   ],
+   "answer": 2,
+   "explain": "The S&P 500 uses {{cap-weighting|cap-weighting}}, so the largest companies move it most. Yahoo Finance said only two of the 10 largest were rising early on, while most smaller members gained. The Dow relies less on tech, so it rose. That is a {{sector-rotation|rotation}} with good {{market-breadth|breadth}} under a flat index."
+  },
+  {
+   "q": "Japan's finance minister said Tokyo is ready for \"decisive action\" as the yen weakened toward 161 per dollar. What would that action most likely be?",
+   "options": [
+    "Raising tariffs on US goods to protect Japanese exporters",
+    "Selling dollars and buying yen to push the yen's value up",
+    "Buying Japanese government bonds to lower Japan's yields",
+    "Printing more yen to make Japanese exports more competitive"
+   ],
+   "answer": 1,
+   "explain": "{{currency-intervention|Currency intervention}} means a government trading in the currency market itself: to support a weak yen, Japan would sell some of its dollar reserves and buy yen. The other choices would weaken the yen further or are trade policy, not currency action."
+  },
+  {
+   "q": "Lycia Therapeutics priced its IPO at the top of its $16 to $18 range, sold more shares than planned, and now trades near $37.81. What does that sequence suggest?",
+   "options": [
+    "Demand was weak, so the banks cut the price to sell the deal",
+    "Demand was fair, so the company priced at the range midpoint",
+    "Demand was strong, and buyers got the shares cheaply",
+    "Demand did not matter, as existing holders sold all the shares"
+   ],
+   "answer": 2,
+   "explain": "A top-of-range price on an {{upsized-offering|upsized deal}} shows strong orders, and a stock that has more than doubled from the {{ipo|IPO}} price means buyers got it cheaply. All the shares were sold by the company, not existing holders."
+  },
+  {
+   "type": "short",
+   "q": "Treasury yields and the dollar both rose on Wednesday, yet gold rose about 1.4% to 1.6%. Why would the textbook expect gold to fall, and what did the sources say pushed it up?",
+   "model": "Gold pays no interest, so higher yields raise the cost of holding it, and a stronger dollar makes it dearer for buyers using other currencies. Investrade said a softer-than-expected {{adp-report|ADP report}} eased worries that rates stay high for longer, and Stock Market Watch pointed to {{safe-haven|safe-haven}} demand as fighting around the Strait of Hormuz continued.",
+   "points": [
+    "Higher yields and a stronger dollar usually weigh on gold",
+    "The ADP report eased fears of rates staying high for longer",
+    "War risk near Hormuz added safe-haven demand"
+   ]
+  }
+ ]
+}
