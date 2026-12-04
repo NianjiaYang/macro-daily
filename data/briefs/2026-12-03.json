@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-03",
+ "weekday": "Thursday",
+ "title": "An encryption warning sinks bitcoin and lifts cyber stocks as Huang faces the Senate",
+ "oneLiner": "A government warning that AI may help crack some of today's encryption sent bitcoin down about 12% to a two-year low and lifted leading cybersecurity stocks 11% to 14%. Chip stocks jumped 3.9%, lifting the Nasdaq 0.34%, while Nvidia slipped 0.76% as Jensen Huang told senators that smuggled computers do contain its chips. The Dow fell 0.20%, ending a seven-day winning streak. {{jobless-claims|Jobless claims}} fell to 181,000, the lowest since 1969, yet the 10-year {{treasury-yield|Treasury yield}} rose just 1 {{basis-point|basis point}} to 5.08%. Oil fell about 3% and gold rose about 2.2% to 2.5%.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.20%",
+   "note": "51,156.87; seven-day winning streak ends",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.06%",
+   "note": "7,405.98; essentially flat",
+   "dir": "up"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+0.34%",
+   "note": "24,773.02; chips lead",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "≈ −0.1%",
+   "note": "about 2,778",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+3.9%",
+   "note": "10,002.29; 29 of 30 members rose",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−0.76%",
+   "note": "$150.57; Huang before the Senate",
+   "dir": "down"
+  },
+  {
+   "label": "CrowdStrike",
+   "value": "+13.53%",
+   "note": "$271.62; cyber stocks rally on encryption fears",
+   "dir": "up",
+   "term": "post-quantum-cryptography"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ −11.5% to −12%",
+   "note": "about $52,000–52,500; two-year low",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.08%",
+   "note": "+1 bp",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.86%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "Jobless claims",
+   "value": "181,000",
+   "note": "forecast 195,000; lowest since May 1969",
+   "dir": "down",
+   "term": "jobless-claims"
+  },
+  {
+   "label": "ISM services (Nov.)",
+   "value": "55.8",
+   "note": "forecasts 54.6 to 54.7; highest since February",
+   "dir": "up",
+   "term": "ism-services-pmi"
+  },
+  {
+   "label": "WTI crude",
+   "value": "≈ $84.3",
+   "note": "down about 3%; bigger crude stockpiles",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,759–3,771",
+   "note": "up about 2.2% to 2.5%",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "VIX",
+   "value": "18.46",
+   "note": "+0.4%; still below 20",
+   "dir": "up",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A choppy, mixed close as the Dow's streak ends",
+   "paragraphs": [
+    "The Dow fell 100.45 points, or 0.20%, to 51,156.87, ending a seven-session winning streak, while the S&P 500 rose 4.72 points, or 0.06%, to 7,405.98 and the Nasdaq rose 84.01 points, or 0.34%, to 24,773.02, Vista Partners, Stock Market Watch and TradingKey said. The Russell 2000 index of {{small-cap|small-cap}} stocks slipped about 0.1% to about 2,778 (Stock Market Watch −0.09%, Vista Partners −0.12%). The S&P 500 was down as much as 0.6% in the morning before tech pulled it back, 24/7 Wall St. said.",
+    "Under the flat index, money moved hard between sectors, a {{sector-rotation|sector rotation}}. Technology rose 1.8%, materials 1.2% and industrials 0.8%, while communication services fell 1.8%, energy 1.3% and financials 1.1%, 24/7 Wall St. said. Investrade said banks fell after the encryption warning described below. 24/7 Wall St. summed up the day as money rotating into tech \"on the last day before the Fed's expected hike.\"",
+    "Earnings moved single stocks. Salesforce fell 4.93% to $182.88, Stock Analysis showed: its third-quarter revenue of $11.63 billion beat forecasts, but its fourth-quarter revenue {{earnings-guidance|outlook}} of $12.14 billion to $12.29 billion fell short of the $12.34 billion expected, Yahoo Finance said. Hormel fell 11.60% to $19.51 after a weak profit forecast for next year, and Biogen jumped 18.71% to $308.25 after late-stage lupus trial results, Stock Analysis and Vista Partners said. The {{vix|VIX}} rose 0.4% to 18.46, still below 20, a level Vista Partners said is often read as calm."
+   ]
+  },
+  {
+   "kicker": "Cybersecurity & crypto",
+   "title": "An encryption warning splits the market: cyber up, crypto down",
+   "paragraphs": [
+    "On Wednesday the National Security Agency urged government agencies and private companies to speed up the move to {{post-quantum-cryptography|quantum-resistant encryption}}, after AI companies privately flagged \"recent discoveries\" affecting certain encryption, Yahoo Finance said. Investrade said the NSA wrote that frontier AI models have shown they can solve some \"most complex and previously unsolved\" math problems. Amazon, Apple, Google, Microsoft, Anthropic, OpenAI and others issued a joint statement backing the guidance, Yahoo Finance said, and Vista Partners said officials stressed there is no immediate, widespread threat to current encryption.",
+    "Investors bought the companies that sell protection. CrowdStrike rose 13.53% to $271.62, Stock Analysis showed, and Zscaler rose 14.2%, Cloudflare 13.3% and Fortinet 11.4%, 24/7 Wall St. said; four of its five biggest gainers were security names. Quantum-computing stocks such as Quantinuum, D-Wave and Rigetti also rose, Vista Partners said.",
+    "Crypto went the other way. {{bitcoin|Bitcoin}} fell as much as 14% to below $51,000, its lowest in about two years, Investrade said, and ended about 11.5% to 12% lower at about $52,000 to $52,500 (Yahoo Finance $52,459.19, −11.53%; Vista Partners $52,021.01, −11.96%). The worry, Vista Partners said, is that quantum machines could one day forge the digital signatures that prove who owns a coin. Strategy, which holds bitcoin, fell about 17% and Coinbase about 10% by midday, Vista Partners said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Huang admits smuggling while chip stocks rally",
+   "paragraphs": [
+    "Jensen Huang testified in public before the Senate Banking Committee on chip smuggling and export rules. \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" he said, Yahoo Finance reported, while also saying \"I do not believe Megaspeed diverted chips to China\" and \"I should have been more careful.\" Senators were sharp: Sen. John Kennedy said \"This is a mess,\" and Sen. Elizabeth Warren said that if Huang committed crimes \"you should be prosecuted to the full extent of the law,\" Yahoo Finance said. Investrade said House Foreign Affairs chair Brian Mast said Nvidia's general counsel gave a closed-door account that contradicted Huang's.",
+    "Nvidia fell more than 4% before the open, Yahoo Finance said, then recovered most of the loss to close down 0.76% at $150.57, Stock Analysis showed. The rest of the chip group did far better. The PHLX Semiconductor Index rose 3.9% to 10,002.29, with 29 of its 30 members higher, TradingKey said. Micron rose 5.78% to $761.10 after Goldman Sachs upgraded it to Buy ({{analyst-upgrade|analyst upgrade}}), Stock Analysis and Investrade said; SanDisk rose 11.7% (24/7 Wall St.) and AMD about 5% to 7% (24/7 Wall St. +5.3%, Vista Partners about 6% to 7%).",
+    "Anthropic rose 8.28% to $121.04, Stock Analysis and TradingKey said, a record high above its $115.10 debut-day peak, Vista Partners said. TradingKey said discoveries at Anthropic and OpenAI prompted the NSA warning."
+   ]
+  },
+  {
+   "kicker": "Economic data & the Fed",
+   "title": "Jobless claims hit a 57-year low and services stay strong",
+   "paragraphs": [
+    "Initial {{jobless-claims|jobless claims}} fell 10,000 to 181,000 in the week ended November 28, the lowest since May 1969, against a forecast of 195,000, Reuters reported. {{continuing-claims|Continuing claims}}, people still receiving benefits, rose 44,000 to 1.73 million. Reuters noted that the Thanksgiving holiday may have distorted the count.",
+    "The {{ism-services-pmi|ISM services index}} rose to 55.8 in November from 54.5, above forecasts of 54.6 (Investrade) to 54.7 (Vista Partners, Yahoo Finance), and its highest since February, Vista Partners said. New orders jumped to 61.9, while the employment index slipped to 48.9, below 50, Vista Partners said. Factory orders rose 1.0% in October, against the 0.4% expected, Investrade said.",
+    "Strong data keep the Fed on course to raise rates on December 9. CME's {{fedwatch|FedWatch}} tool put the odds of a quarter-point {{rate-hike|hike}} at about 92%, CNBC said, from a current range of 3.75% to 4%. Bank of America analysts said the Fed is likely to hike even if Friday's jobs data disappoint, Vista Partners said. Economists expect the November {{jobs-report|jobs report}} to show about 88,000 (Investrade) to 90,000 (Vista Partners, Stock Market Watch) new jobs, with unemployment at 4.1%."
+   ]
+  },
+  {
+   "kicker": "Rates, currencies & commodities",
+   "title": "Yields barely move, oil drops and gold climbs again",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the 10-year {{treasury-yield|Treasury yield}} rose 1 {{basis-point|basis point}} to 5.08% and the {{two-year-yield|2-year yield}} was unchanged at 4.86%. Investrade quoted the 10-year at 5.06%, the usual gap between market quotes and the Treasury's own figures. The dollar rose against a basket of currencies, Reuters reported; the euro fell to about $1.0815 and the yen was about 160.8 per dollar, Investrade said.",
+    "Oil fell. {{wti|WTI}} crude settled down $2.63, or 3.02%, at $84.36 a barrel, Investrade said (Stock Market Watch $84.32, −3.07%), and {{brent|Brent}} settled down 2.51% at $92.94. Stock Market Watch tied the drop to a 3.3 million-barrel rise in US {{crude-inventories|crude stocks}} and record US oil production.",
+    "Gold rose about 2.2% to 2.5% (Investrade's February contract settled at $3,770.90, up $91.40; Stock Market Watch $3,759.30, +2.17%; Vista Partners $3,768, +2.41%). Stock Market Watch tied the gain to tensions in the Strait of Hormuz. Silver rose 3.71% to $46.38, Investrade said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "The NSA urged a fast move to quantum-resistant encryption after AI companies flagged new discoveries",
+    "asset": "Cybersecurity stocks",
+    "expected": "Rise. A warning that today's security may not last means companies and governments must spend more to upgrade it, and security firms earn that money.",
+    "actual": "CrowdStrike rose 13.53%, and Zscaler, Cloudflare and Fortinet each rose more than 11%.",
+    "why": "The link held. Stock Market Watch said the encryption scare drove a rotation into cybersecurity providers, and Investrade said security software rose on the warning.",
+    "puzzle": false
+   },
+   {
+    "driver": "The same encryption warning",
+    "asset": "Bitcoin",
+    "expected": "Fall. Bitcoin ownership rests on cryptography, so any threat to that cryptography is a threat to the asset itself.",
+    "actual": "Bitcoin fell about 11.5% to 12%, to a two-year low.",
+    "why": "The link held. Vista Partners said quantum machines could one day forge the digital signatures that prove coin ownership, and Yahoo Finance said encryption fears hammered crypto stocks.",
+    "puzzle": false
+   },
+   {
+    "driver": "Oil fell about 3% on a bigger rise in US crude stocks",
+    "asset": "Energy stocks",
+    "expected": "Fall. A lower oil price cuts what producers earn on each barrel.",
+    "actual": "Energy was among the weakest sectors, down 1.3%, and Stock Market Watch's oil stocks group fell 2.11%.",
+    "why": "The link held. Stock Market Watch tied oil's drop to the inventory build and record US output, and 24/7 Wall St. listed energy among the lagging sectors.",
+    "puzzle": false
+   },
+   {
+    "driver": "Jobless claims at their lowest since 1969 and a strong ISM services report",
+    "asset": "The 2-year Treasury yield",
+    "expected": "Rise. Strong jobs and spending data make more Fed {{rate-hike|hikes}} likely, and the 2-year yield tracks expected Fed rates.",
+    "actual": "The 2-year yield was unchanged at 4.86%, and the 10-year rose just 1 basis point.",
+    "why": "The sources read do not explain this directly. Two facts may matter: Reuters said Thanksgiving may have distorted the claims count, and futures already priced about a 92% chance of a hike next week, so the data changed little.",
+    "puzzle": true
+   },
+   {
+    "driver": "A firmer dollar and a 10-year yield still above 5%",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so high yields make it costlier to hold, and a stronger dollar makes it dearer for buyers using other currencies.",
+    "actual": "Gold rose about 2.2% to 2.5%.",
+    "why": "Stock Market Watch pointed to tensions in the Strait of Hormuz, which add {{safe-haven|safe-haven}} demand. On a day when bitcoin crashed, the sources read do not say whether money moved from crypto to gold.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No company has sold shares in a regular US IPO this week: the only new listings are SPACs, with Football Manager SPAC set for Friday, and nothing is scheduled for next week, Stock Analysis's calendar said. Anthropic, last week's giant, closed at a record $121.04, about 46% above its $83 IPO price. Today's IPO watch rotates in two healthcare deals from mid-October not covered before: Iambic Therapeutics, which uses AI to design drugs, and City Therapeutics.",
+  "items": [
+   {
+    "company": "Iambic Therapeutics, Inc.",
+    "ticker": "IAM",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-14",
+    "price": "$16.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "within",
+    "raised": "$150 million, before the underwriters' option",
+    "about": "Iambic is a San Diego biotech that pairs its own AI models with automated, high-speed chemistry and biology labs to design small-molecule drugs, Renaissance Capital said. Its lead drug, IAM1363, is a HER2 inhibitor for cancer in an early Phase 1/1b trial. It earns collaboration revenue from partners, $9.4 million in 2025 and $12.8 million in the first half of 2026, but lost $77.3 million and $50.1 million in those periods, and had 171 full-time employees in September, its prospectus says.",
+    "pricing": "Its last filing before pricing set a {{ipo-price-range|range}} of $15 to $17 for 9,375,000 shares. It priced at $16, the midpoint, and sold exactly that number, raising $150 million, the final prospectus says; Renaissance Capital put its market value at $809 million. A midpoint price with no change in size points to steady but not hot demand: enough orders to sell the deal as planned, but not enough to push the price up. ARK Investment Management and Duquesne Family Office had said they might buy up to $60 million, and the banks have an {{underwriters-option|option}} on 1,406,250 more shares.",
+    "proceeds": "All the shares were sold by the company. The prospectus puts net proceeds at about $135.0 million. With its existing cash, the money is meant to take IAM1363 through Phase 1, Phase 2 and a Phase 3 trial, run early trials of two more drugs, IAM217 and IAM-C1, and keep building its AI platform, with the rest for working capital and general purposes ({{use-of-proceeds|use of proceeds}}).",
+    "performance": "The first trade was at $16.15, 0.94% above the IPO price, and the first day closed at $18.91, up 18.19%, Massive and IPOScoop said. On Thursday it jumped 10.43% to $20.22, Stock Analysis said, about 26% above the IPO price. The sources read do not explain Thursday's jump.",
+    "take": "A fairly priced deal that has rewarded buyers: a midpoint price, then a steady climb to about a quarter above the offer. Investors pay for the AI story as much as for the drugs, so the stock may move with the wider AI trade. The risks are the usual ones for a biotech: the lead drug is still in early trials, losses are growing, and Phase 3 is years away. Watch for early IAM1363 data and the {{lock-up|lock-up}}, which for the company runs 180 days from the prospectus, into April 2027."
+   },
+   {
+    "company": "City Therapeutics, Inc.",
+    "ticker": "CTY",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-15",
+    "price": "$18.00",
+    "range": "$17.00–$19.00",
+    "vsRange": "within",
+    "raised": "$200 million, before the underwriters' option",
+    "about": "City Therapeutics is a Cambridge, Massachusetts biotech developing RNA interference (RNAi) drugs, which silence the genes that make disease-causing proteins, its prospectus says. Its lead drug, CITY-FXI, targets Factor XI to prevent blood clots and is in a Phase 1 trial, Renaissance Capital said. It earns collaboration revenue, $13.6 million in 2025 and $6.4 million in the first half of 2026, but lost $58.5 million and $53.4 million, and had 81 full-time employees in September, its prospectus says.",
+    "pricing": "Its last filing before pricing set a {{ipo-price-range|range}} of $17 to $19 for 9,722,222 shares. It priced at $18, the midpoint, and sold 11,111,111 shares instead, raising about $200 million, the final prospectus says: an {{upsized-offering|upsized deal}}. Selling more shares at the planned price means orders ran ahead of the plan, though not far enough to lift the price. The banks later bought all 1,666,666 extra shares under their {{underwriters-option|option}}, the company's quarterly report says. Renaissance Capital put the market value at $1.0 billion.",
+    "proceeds": "All the shares were sold by the company. The prospectus estimated net proceeds at about $181.5 million, and the quarterly report gives $209.4 million after the banks' option. The plan is about $30 million for CITY-FXI's Phase 1 and the start of a Phase 2 study, $20 million for an eye-disease drug, $40 million for an anemia drug, $70 million for its RNAi platform, and the rest for working capital and general purposes.",
+    "performance": "The first trade was at $23.00, 27.78% above the IPO price, Massive said: an {{ipo-pop|IPO pop}}. Sources differ on the first day's close (Stock Analysis $22.40; Massive's last regular-session trade $21.99). After jumping 19.55% on Monday, it fell 6.89% on Thursday to $24.31, Stock Analysis said, still about 35% above the IPO price. The sources read do not explain the recent swings.",
+    "take": "Buyers got a good deal: the stock popped on day one and has kept that gain for seven weeks. The company did well too, raising more than planned and then getting the extra shares sold. The risk is a long wait: its lead drug is in Phase 1, losses roughly doubled in the first half, and moves like Monday's jump of about 20% and Thursday's 7% drop show how jumpy a young biotech stock can be. Watch the Phase 1 results and the {{lock-up|lock-up}}, which ends 180 days after the October 15 prospectus, around mid-April 2027, and covers more than half the shares."
+   }
+  ],
+  "pipeline": [
+   "Football Manager SPAC set terms to sell 10 million shares at $10 on the Nasdaq on Friday, December 4, Stock Analysis's calendar said."
+  ]
+ },
+ "headlines": [
+  "Tesla and SpaceX are reportedly in merger talks and aiming to announce a deal before Christmas, Vista Partners and TradingKey said.",
+  "Amazon ordered 120 more New Glenn launches from Blue Origin, starting in 2029, Vista Partners said.",
+  "Citi set an S&P 500 target of 8,300 for the end of 2027 and said the Fed's tightening cycle may peak in the first half of 2027, TradingKey said.",
+  "Short seller Hunterbrook disclosed a bet against Arm, citing SoftBank's related-party dealings, TradingKey said.",
+  "After the close, DocuSign rose 4.12% to $79.88 after raising its revenue forecast, while Guidewire fell about 12% to 15% (Stock Analysis −11.65%, Stock Market Watch −14.68%) despite a quarterly beat."
+ ],
+ "watch": {
+  "when": "Fri, Dec. 4 to Thu, Dec. 10",
+  "title": "The jobs report, the Fed and CPI",
+  "text": "Friday brings the November {{jobs-report|jobs report}}, with about 88,000 to 90,000 jobs and 4.1% unemployment expected. The Fed meets on December 8 and 9, with a quarter-point {{rate-hike|hike}} widely expected and new rate projections on December 9, and November {{cpi|CPI}} follows on December 10, Stock Market Watch said. Also watch whether bitcoin steadies and how Washington follows up on Huang's testimony, Vista Partners said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates, December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+   "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Nvidia CEO Jensen Huang faces bruising questions in chip-smuggling testimony",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Stocks Traded Choppy & Finish Mixed as Encryption Fears Rattled Crypto and Lifted Cybersecurity: Daily Market Summary for Thursday, December 3, 2026",
+   "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Thursday, December 3, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-03"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 03, 2026",
+   "url": "https://investrade.com/market-review-december-03-2026/"
+  },
+  {
+   "name": "TradingKey",
+   "title": "US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000; Anthropic Rises 8%, SanDisk Surges 12%",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
+  },
+  {
+   "name": "24/7 Wall St.",
+   "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
+   "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
+  },
+  {
+   "name": "CNBC",
+   "title": "Stock market today: live updates, December 3, 2026",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "The Spokesman-Review (Reuters)",
+   "title": "US labor market resilient as weekly jobless claims fall",
+   "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price",
+   "url": "https://stockanalysis.com/stocks/nvda/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Salesforce (CRM) Stock Price",
+   "url": "https://stockanalysis.com/stocks/crm/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Hormel Foods (HRL) Stock Price",
+   "url": "https://stockanalysis.com/stocks/hrl/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Biogen (BIIB) Stock Price",
+   "url": "https://stockanalysis.com/stocks/biib/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CrowdStrike (CRWD) Stock Price",
+   "url": "https://stockanalysis.com/stocks/crwd/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price",
+   "url": "https://stockanalysis.com/stocks/mu/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "DocuSign (DOCU) Stock Price",
+   "url": "https://stockanalysis.com/stocks/docu/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Guidewire (GWRE) Stock Price",
+   "url": "https://stockanalysis.com/stocks/gwre/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Iambic Therapeutics Form S-1/A, October 8, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526417416/iam-20261008.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Iambic Therapeutics final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Iambic Therapeutics underwriting agreement (Exhibit 1.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526417416/iam-ex1_1.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Small molecule biotech Iambic Therapeutics prices IPO at $16, the midpoint",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122239/small-molecule-biotech-iambic-therapeutics-prices-ipo-at-16-the-midpoint"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "The IPO Buzz: Iambic Therapeutics (IAM) priced at $16, mid-point",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-iambic-therapeutics-iam-priced-at-16-mid-point/"
+  },
+  {
+   "name": "Massive",
+   "title": "Iambic Therapeutics IPO (IAM): price, date and first-day trading",
+   "url": "https://massive.com/quote/iam/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Iambic Therapeutics (IAM) Stock Price",
+   "url": "https://stockanalysis.com/stocks/iam/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "City Therapeutics Form S-1/A, October 9, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926114815/tm2619715-8_s1a.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "City Therapeutics final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/tm2619715-10_424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "City Therapeutics quarterly report (10-Q), September 30, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130825/tmb-20260930x10q.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "City Therapeutics prices upsized IPO at $18, the midpoint of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122265/City-Therapeutics-prices-upsized-IPO-at-$18-the-midpoint-of-the-range"
+  },
+  {
+   "name": "Massive",
+   "title": "City Therapeutics IPO (CTY): price, date and first-day trading",
+   "url": "https://massive.com/quote/cty/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "City Therapeutics (CTY) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cty/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The NSA warned that AI may weaken some encryption. Cybersecurity stocks jumped about 13% while bitcoin fell about 12%. What explains the opposite moves?",
+   "options": [
+    "Both fell on fear, but cyber stocks recovered when officials calmed markets",
+    "Upgrades mean new sales for security firms, but threaten bitcoin's own code",
+    "Cyber firms hold large bitcoin reserves and sold them to buy back their shares",
+    "Higher yields hurt bitcoin, while cyber stocks gained because they pay dividends"
+   ],
+   "answer": 1,
+   "explain": "A push toward {{post-quantum-cryptography|quantum-resistant encryption}} means companies and governments must buy new security, which is revenue for firms like CrowdStrike. {{bitcoin|Bitcoin}} ownership rests on digital signatures, and Vista Partners said quantum machines could one day forge them, so the same warning is a threat to the asset itself."
+  },
+  {
+   "q": "Jobless claims fell to 181,000, the lowest since 1969, and the ISM services index rose to 55.8. Why would that usually push the 2-year Treasury yield up?",
+   "options": [
+    "Strong data make more Fed hikes likelier, and the 2-year tracks Fed rates",
+    "Strong data make investors sell stocks and buy bonds, which lifts bond yields",
+    "Low jobless claims cut the government's spending, so it sells fewer Treasury bonds",
+    "A services index above 50 means prices are falling, so the Fed will need to cut"
+   ],
+   "answer": 0,
+   "explain": "The {{two-year-yield|2-year yield}} follows where traders expect Fed rates to go. A strong labor market ({{jobless-claims|jobless claims}}) and a growing services sector ({{ism-services-pmi|ISM services}}) argue for more {{rate-hike|hikes}}. Buying bonds pushes yields down, not up, and an ISM reading above 50 means growth, not falling prices. On Thursday the 2-year still did not move: futures already priced about a 92% chance of a hike."
+  },
+  {
+   "q": "City Therapeutics planned to sell 9,722,222 shares at $17 to $19, then sold 11,111,111 shares at $18. What does that tell you about demand?",
+   "options": [
+    "Demand was weak, so the banks cut the price below the range to sell it",
+    "Demand was so strong that the company priced the deal above its range",
+    "Existing holders sold extra shares, so the company itself raised less",
+    "Orders ran ahead of plan, but not far enough to push the price higher"
+   ],
+   "answer": 3,
+   "explain": "An {{upsized-offering|upsized deal}} at the midpoint of the {{ipo-price-range|price range}} means there were enough orders to sell more shares at the planned price, but not so many that the price rose. All the shares were sold by the company, and the first trade at $23 was an {{ipo-pop|IPO pop}}."
+  },
+  {
+   "type": "short",
+   "q": "Oil fell about 3% on Thursday. Why did energy stocks fall with it, and what did the sources say pushed oil down?",
+   "model": "Energy producers earn more when oil is dear and less when it is cheap, so a lower oil price cuts their expected profits and their shares fall; energy fell 1.3%, among the weakest sectors. Stock Market Watch tied oil's drop to a 3.3 million-barrel rise in US {{crude-inventories|crude stocks}} and record US production, which point to more supply.",
+   "points": [
+    "A lower oil price cuts what producers earn per barrel",
+    "Crude stocks rose by 3.3 million barrels",
+    "Record US production added to supply"
+   ]
+  }
+ ]
+}

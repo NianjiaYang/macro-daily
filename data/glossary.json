@@ -1830,6 +1830,72 @@
         "ipo",
         "use-of-proceeds"
       ]
+    },
+    "post-quantum-cryptography": {
+      "term": "Post-quantum cryptography",
+      "category": "Technology",
+      "firstSeen": "2026-12-03",
+      "definition": "Encryption methods designed to stay secure even against future quantum computers, which could break some of the codes that protect online banking, messages and digital money today. Also called quantum-resistant encryption.",
+      "why": "The NSA urged agencies and companies to speed up the switch to it after AI companies flagged new discoveries. Cybersecurity stocks such as CrowdStrike jumped more than 13%, and bitcoin fell about 12%.",
+      "chain": [
+        "Much of today's encryption relies on math problems that ordinary computers cannot solve in any useful time.",
+        "A warning that those problems may become solvable means today's protection may not last.",
+        "Companies and governments then must buy upgrades, which is revenue for security firms.",
+        "Assets whose ownership rests on today's cryptography, like bitcoin, look riskier."
+      ],
+      "related": [
+        "bitcoin"
+      ]
+    },
+    "bitcoin": {
+      "term": "Bitcoin",
+      "category": "Assets",
+      "firstSeen": "2026-12-03",
+      "definition": "A digital currency with no central bank, recorded on a public ledger. Who owns each coin is proved with digital signatures, a form of cryptography, rather than by a bank's records.",
+      "why": "Bitcoin fell about 12% to a two-year low after the NSA's encryption warning, because Vista Partners said quantum machines could one day forge the signatures that prove coin ownership. Strategy and Coinbase fell with it.",
+      "chain": [
+        "Bitcoin has no earnings or interest, so its price depends on what buyers believe it will be worth.",
+        "Its value rests on the belief that only the owner can move a coin.",
+        "A threat to the cryptography behind that belief is a threat to the asset itself.",
+        "Companies that hold or trade bitcoin, like Strategy and Coinbase, tend to fall with it."
+      ],
+      "related": [
+        "post-quantum-cryptography"
+      ]
+    },
+    "ism-services-pmi": {
+      "term": "ISM services index",
+      "category": "Economic data",
+      "firstSeen": "2026-12-03",
+      "definition": "A monthly survey of purchasing managers at US service companies by the Institute for Supply Management. A reading above 50 means the service sector grew that month; below 50 means it shrank. It has sub-indexes for new orders, employment and prices.",
+      "why": "It rose to 55.8 in November, above forecasts and the highest since February, with new orders at 61.9. Strong data like this keep the Fed on course to raise rates next week.",
+      "chain": [
+        "Services make up most of the US economy, so this survey is a broad early read on growth.",
+        "A strong reading, especially in new orders, points to more spending ahead.",
+        "More spending can keep inflation up, which argues for higher Fed rates.",
+        "A weak employment sub-index, like November's 48.9, can soften that message."
+      ],
+      "related": [
+        "pmi",
+        "rate-hike"
+      ]
+    },
+    "continuing-claims": {
+      "term": "Continuing claims",
+      "category": "Economic data",
+      "firstSeen": "2026-12-03",
+      "definition": "The number of people still receiving unemployment benefits after their first week, reported weekly by the Labor Department alongside initial jobless claims.",
+      "why": "Initial claims fell to 181,000, the lowest since 1969, but continuing claims rose 44,000 to 1.73 million. Few people are losing jobs, but those who do may be taking longer to find new ones.",
+      "chain": [
+        "Initial claims count new layoffs; continuing claims count people who have not yet found work.",
+        "Low initial claims with rising continuing claims means fewer layoffs but slower hiring.",
+        "Slower hiring is an early sign the job market is cooling even when layoffs stay low.",
+        "That mix matters for how hard the Fed thinks it needs to push rates."
+      ],
+      "related": [
+        "jobless-claims",
+        "jobs-report"
+      ]
     }
   }
 }
