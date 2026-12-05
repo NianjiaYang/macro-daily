@@ -1896,6 +1896,90 @@
         "jobless-claims",
         "jobs-report"
       ]
+    },
+    "form-10q": {
+      "term": "Form 10-Q (quarterly report)",
+      "category": "Market structure",
+      "firstSeen": "2026-12-04",
+      "definition": "The quarterly financial report that US-listed companies must file with the SEC, with their results, balance sheet and the risks management sees.",
+      "why": "Semafor reported that Nvidia is expected to delay its 10-Q, a day after Jensen Huang's Senate hearing on chip smuggling, and Nvidia fell 7.81%.",
+      "chain": [
+        "Investors rely on the 10-Q to check that a company's numbers are complete and reviewed.",
+        "A company files late when something is not ready, such as an open question in its accounts.",
+        "A delay makes investors worry about what the filing will show.",
+        "That uncertainty can push the stock down before any bad news is confirmed."
+      ],
+      "related": [
+        "sec-investigation",
+        "earnings-guidance"
+      ]
+    },
+    "labor-force-participation": {
+      "term": "Labor force participation rate",
+      "category": "Economic data",
+      "firstSeen": "2026-12-04",
+      "definition": "The share of working-age people who either have a job or are actively looking for one. People who have stopped looking are not counted in the labor force.",
+      "why": "In November the rate slipped to 61.8% from 61.9%, and that helped push the unemployment rate down to 4.0% even though payrolls fell by 6,000.",
+      "chain": [
+        "The unemployment rate counts only people who are looking for work.",
+        "If some jobless people stop looking, they leave the labor force.",
+        "The unemployment rate then falls without anyone finding a job.",
+        "So a falling unemployment rate with falling participation is weaker news than it looks."
+      ],
+      "related": [
+        "jobs-report",
+        "average-hourly-earnings"
+      ]
+    },
+    "average-hourly-earnings": {
+      "term": "Average hourly earnings",
+      "category": "Economic data",
+      "firstSeen": "2026-12-04",
+      "definition": "The average pay per hour of workers on private payrolls, published in the monthly jobs report. It is the most watched measure of wage growth.",
+      "why": "November's figure rose 0.2% to $38.10, below the 0.3% forecast, and was up 3.0% from a year earlier, the smallest yearly gain since May 2021, Investrade said.",
+      "chain": [
+        "Wages are a big part of companies' costs.",
+        "Fast wage growth can push companies to raise prices, feeding inflation.",
+        "Slower wage growth eases that pressure.",
+        "So soft wage data can make the Fed less eager to keep raising rates."
+      ],
+      "related": [
+        "jobs-report",
+        "rate-hike"
+      ]
+    },
+    "data-revisions": {
+      "term": "Data revisions",
+      "category": "Economic data",
+      "firstSeen": "2026-12-04",
+      "definition": "Changes to an economic figure after it was first published, as more survey responses arrive. Payroll counts for the two previous months are revised in every jobs report.",
+      "why": "The November report cut September's payrolls to 3,000 from 60,000 and October's to 144,000 from 165,000, together 78,000 fewer jobs than first reported.",
+      "chain": [
+        "The first estimate of a month's jobs is based on incomplete survey responses.",
+        "Later responses change the count, sometimes by a lot.",
+        "Big downward revisions mean the job market was weaker than people thought at the time.",
+        "Traders therefore read the revisions alongside the headline number."
+      ],
+      "related": [
+        "jobs-report"
+      ]
+    },
+    "crypto-liquidation": {
+      "term": "Liquidation (crypto)",
+      "category": "Market behavior",
+      "firstSeen": "2026-12-04",
+      "definition": "The forced closing of a trader's position by an exchange when a bet made with borrowed money loses too much, so the lender is repaid.",
+      "why": "As bitcoin fell to about $45,000, liquidations across crypto reached $3.65 billion in 24 hours, FXStreet said, citing CoinGlass.",
+      "chain": [
+        "Many crypto traders bet with borrowed money (leverage).",
+        "When prices fall far enough, the exchange sells their coins automatically.",
+        "Those forced sales push prices lower still.",
+        "Lower prices trigger more liquidations, which is why crypto falls can snowball."
+      ],
+      "related": [
+        "bitcoin",
+        "short-squeeze"
+      ]
     }
   }
 }

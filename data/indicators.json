@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:36-06:00",
+ "updated": "2026-12-04T20:18-06:00",
  "problems": [
   "hy-oas: skipped (no FRED key)"
  ],
@@ -17,10 +17,6 @@
    "source": "New York Fed",
    "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "history": [
-    [
-     "2025-11-28",
-     3.89
-    ],
     [
      "2025-12-01",
      3.89
@@ -1032,10 +1028,14 @@
     [
      "2026-12-02",
      3.89
+    ],
+    [
+     "2026-12-03",
+     3.89
     ]
    ],
    "value": 3.89,
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "change": 0.0,
    "stale": false
   },
@@ -1052,10 +1052,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-11-28",
-     3.47
-    ],
     [
      "2025-12-01",
      3.54
@@ -2087,10 +2083,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-11-28",
-     4.02
-    ],
     [
      "2025-12-01",
      4.09

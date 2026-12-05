@@ -1,0 +1,131 @@
+{
+ "week": "2026-12-04",
+ "range": "Nov. 30–Dec. 4, 2026",
+ "title": "Hot data, a jobs shock and an AI scare: a flat week with big swings underneath",
+ "questions": [
+  {
+   "kind": "term",
+   "q": "On Tuesday the JOLTS report showed about 7.74 million job openings, the most since May 2024, and yields jumped. Why does a high count of openings point toward higher rates?",
+   "options": [
+    "Employers competing for scarce workers can push up wages and inflation",
+    "More openings mean more people have quit, so consumer spending will fall",
+    "Openings count new layoffs, so a high figure points to a weakening economy",
+    "Job ads are paid in advance, so companies borrow more and bid up rates"
+   ],
+   "answer": 0,
+   "explain": "{{jolts|JOLTS}} counts jobs employers are trying to fill. Many openings mean employers compete for workers, which can lift wages and feed inflation, so the Fed is more likely to {{rate-hike|raise rates}}. The 2-year yield rose 10 basis points that day. Layoffs are a separate line in the report, and new layoffs are tracked weekly by {{jobless-claims|jobless claims}}.",
+   "days": [
+    "2026-12-01"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "Wednesday's ADP report showed 76,000 private jobs in November, two days before the official jobs report. How should a reader treat the ADP figure?",
+   "options": [
+    "As a final count that the government report will simply repeat on Friday",
+    "As the government's own early estimate, later revised by the Labor Department",
+    "As an early hint from payroll data that covers only private employers",
+    "As a count of job openings that firms posted but have not yet filled"
+   ],
+   "answer": 2,
+   "explain": "The {{adp-report|ADP report}} comes from the payroll company's own data on private employers, uses a different method from the government's {{jobs-report|jobs report}}, and often differs from it. It is read as an early hint, not a preview of the official number. Job openings are what {{jolts|JOLTS}} measures.",
+   "days": [
+    "2026-12-02"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "Iambic Therapeutics' lock-up for the company runs into April 2027, and City Therapeutics' ends around mid-April 2027. Why do traders mark those dates?",
+   "options": [
+    "The company must buy back its IPO shares then, which tends to lift the price",
+    "Insiders may sell once it ends, and that extra supply can push the price down",
+    "The banks' option to buy extra shares expires then, removing price support",
+    "The stock must move to a bigger exchange then, so index funds start buying"
+   ],
+   "answer": 1,
+   "explain": "A {{lock-up|lock-up}} keeps founders, staff and early investors from selling right after the IPO. When it ends, many more shares can be sold, and that supply can weigh on the price. The {{underwriters-option|underwriters' option}} is a different thing: the banks' right to buy extra shares shortly after the deal.",
+   "days": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "kind": "term",
+   "type": "short",
+   "q": "Thursday's report showed initial jobless claims at 181,000, the lowest since 1969, while continuing claims rose 44,000 to 1.73 million. What does each number measure, and why should a reader be careful about reading the low claims figure as proof of a booming job market?",
+   "model": "{{jobless-claims|Initial claims}} count new filings for unemployment benefits, so they track layoffs; {{continuing-claims|continuing claims}} count people still receiving benefits, so they track how hard it is to find a new job. Few layoffs but more people staying on benefits points to slower hiring, not only strength. Reuters also said the Thanksgiving holiday may have distorted the count.",
+   "points": [
+    "Initial claims track new layoffs; continuing claims track people still out of work",
+    "Rising continuing claims suggest slower hiring",
+    "Thanksgiving may have distorted the count"
+   ],
+   "days": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "Tuesday's mine strikes near the Strait of Hormuz sent WTI up almost 5%; on Thursday a 3.3 million-barrel rise in US crude stocks helped push oil down about 3%. What do the two days show about energy stocks?",
+   "options": [
+    "They fell both days, because higher yields hurt energy more than oil helped it",
+    "They rose on Tuesday only, because tanker attacks raised energy firms' costs",
+    "They rose both days, because traders bought energy as a safe haven from tech",
+    "They followed oil both days, since producers earn more when oil is dearer"
+   ],
+   "answer": 3,
+   "explain": "The textbook link held on both days. When oil jumped on a supply threat, the energy sector fund rose 1.4%; when oil fell on bigger {{crude-inventories|crude stocks}} and record US output, energy was among the weakest sectors, down 1.3%. Producers' profits rise and fall with the price of each barrel.",
+   "days": [
+    "2026-12-01",
+    "2026-12-03"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "On Wednesday Nvidia fell about 2% to 3% and pulled the chip index down more than 2%. On Thursday, as Huang told senators smuggled computers contain its chips, Nvidia slipped 0.76% but the chip index jumped 3.9%. What changed?",
+   "options": [
+    "Investors decided the Senate hearing had cleared Nvidia of any wrongdoing",
+    "The chip index dropped Nvidia from its members before Thursday's open",
+    "Investors treated Nvidia's legal trouble as its own, not the whole sector's",
+    "Higher Treasury yields on Thursday favored chipmakers over larger firms"
+   ],
+   "answer": 2,
+   "explain": "On Wednesday the smuggling news hit the whole group. By Thursday investors separated Nvidia's company-specific problem ({{idiosyncratic-risk|idiosyncratic risk}}) from the rest: 29 of the index's 30 members rose, Micron gained on an {{analyst-upgrade|analyst upgrade}}, and SanDisk rose 11.7%. Senators were sharp at the hearing, so it did not clear Nvidia, and yields barely moved.",
+   "days": [
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "Gold fell about 0.8% to 1.0% on Tuesday as yields jumped and war risk rose, then rose on both Wednesday and Thursday even as yields and the dollar stayed firm. Which reading fits the week's sources best?",
+   "options": [
+    "Gold tracked yields closely all week, falling when they rose and rising when they fell",
+    "Rising rates hurt gold on Tuesday, but later safe-haven demand outweighed them",
+    "Gold rose all week on war risk, and Tuesday's fall was a data error in the sources",
+    "Gold rose because the dollar weakened sharply on Wednesday and Thursday"
+   ],
+   "answer": 1,
+   "explain": "Gold pays no interest, so higher yields and a firmer dollar usually weigh on it, and that won on Tuesday when the 10-year jumped 13 basis points. On Thursday, Stock Market Watch tied gold's 2.2% to 2.5% gain to tensions in the Strait of Hormuz, which adds {{safe-haven|safe-haven}} demand. The dollar rose on Wednesday and Thursday, so a weaker dollar does not explain it.",
+   "days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "kind": "connect",
+   "type": "short",
+   "q": "Early in the week a strong Chicago PMI and then strong ISM and JOLTS reports pushed the 2-year Treasury yield up 5 and then 10 basis points. On Friday payrolls fell 6,000 and the 2-year fell 7 basis points, yet the odds of a December hike stayed about 95%. Why could the yield move both ways while the December odds barely changed?",
+   "model": "The {{two-year-yield|2-year yield}} reflects where traders expect Fed rates to be over the next two years, not only at next week's meeting. Strong data early in the week raised bets on more {{rate-hike|hikes}}, while Friday's weak {{jobs-report|jobs report}} led traders to trim bets on 2027 hikes, Investrade said. A quarter-point hike on December 9 was already almost fully priced, so the data moved the later path rather than the December decision.",
+   "points": [
+    "The 2-year reflects expected Fed rates beyond next week",
+    "Strong data raised, and weak data cut, bets on later hikes",
+    "The December hike was already almost fully priced"
+   ],
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-04"
+   ]
+  }
+ ]
+}
