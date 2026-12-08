@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-04T20:18-06:00",
+ "updated": "2026-12-07T19:55-06:00",
  "problems": [
+  "fed-funds: FAILED (The read operation timed out)",
   "hy-oas: skipped (no FRED key)"
  ],
  "series": [
@@ -1037,7 +1038,7 @@
    "value": 3.89,
    "asOf": "2026-12-03",
    "change": 0.0,
-   "stale": false
+   "stale": true
   },
   {
    "id": "ust-2y",
@@ -1052,10 +1053,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-01",
-     3.54
-    ],
     [
      "2025-12-02",
      3.51
@@ -2063,10 +2060,18 @@
     [
      "2026-12-03",
      4.86
+    ],
+    [
+     "2026-12-04",
+     4.79
+    ],
+    [
+     "2026-12-07",
+     4.79
     ]
    ],
-   "value": 4.86,
-   "asOf": "2026-12-03",
+   "value": 4.79,
+   "asOf": "2026-12-07",
    "change": 0.0,
    "stale": false
   },
@@ -2083,10 +2088,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-01",
-     4.09
-    ],
     [
      "2025-12-02",
      4.09
@@ -3094,11 +3095,19 @@
     [
      "2026-12-03",
      5.08
+    ],
+    [
+     "2026-12-04",
+     5.01
+    ],
+    [
+     "2026-12-07",
+     5.01
     ]
    ],
-   "value": 5.08,
-   "asOf": "2026-12-03",
-   "change": 0.01,
+   "value": 5.01,
+   "asOf": "2026-12-07",
+   "change": 0.0,
    "stale": false
   },
   {

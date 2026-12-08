@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "title": "Tesla's merger talks collapse and Nvidia's filing troubles deepen two days before the Fed",
+ "oneLiner": "Stocks fell for a second day as two of the market's biggest names stumbled: Tesla dropped 10.36% after its merger talks with SpaceX ended, and Nvidia fell 5.72% after delaying its {{form-10q|quarterly filing}} and disclosing {{material-weakness|material weaknesses}} in its internal controls. Anthropic fell 8.19% after its CEO backed slowing down advanced AI. The Nasdaq lost 1.49%, the S&P 500 1.02% and the Dow 0.67%, while the {{vix|VIX}} rose about 7% to 23.26. Treasury yields were unchanged at the close (2-year 4.79%, 10-year 5.01%) as traders fully priced a quarter-point Fed {{rate-hike|rate hike}} on Wednesday. Bitcoin bounced about 2.5% to about $47,600 after a weekend low near $40,900.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.67%",
+   "note": "50,420.61; −340.18 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−1.02%",
+   "note": "7,222.54; 342 big stocks fell, 154 rose",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−1.49%",
+   "note": "23,826.04; a second day of losses",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−1.72%",
+   "note": "2,725.26; small caps fall most",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−3.96%",
+   "note": "8,991.85; below 9,000",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−5.72%",
+   "note": "$130.87; filing delayed, controls faulted",
+   "dir": "down",
+   "term": "material-weakness"
+  },
+  {
+   "label": "Tesla",
+   "value": "−10.36%",
+   "note": "$368.12; SpaceX merger talks end",
+   "dir": "down",
+   "term": "special-committee"
+  },
+  {
+   "label": "Anthropic",
+   "value": "−8.19%",
+   "note": "$115.68; CEO backs slower AI",
+   "dir": "down"
+  },
+  {
+   "label": "Micron",
+   "value": "−6.73%",
+   "note": "$678.12; Bernstein downgrade",
+   "dir": "down",
+   "term": "analyst-downgrade"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.01%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.79%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $47,600",
+   "note": "about +2.5%; weekend low near $40,900",
+   "dir": "up",
+   "term": "bitcoin"
+  },
+  {
+   "label": "WTI crude",
+   "value": "≈ $81.2–81.6",
+   "note": "about −2%",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ +0.5%",
+   "note": "about $3,803",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "VIX",
+   "value": "23.26",
+   "note": "+7.34%",
+   "dir": "up",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A second day of selling, with tech and small caps hit hardest",
+   "paragraphs": [
+    "The Nasdaq fell 360.74 points, or 1.49%, to 23,826.04, extending Friday's 2.4% loss, the S&P 500 fell 74.53 points, or 1.02%, to 7,222.54 and the Dow fell 340.18 points, or 0.67%, to 50,420.61, Vista Partners, Swingfolio and Stock Market Watch said (Investrade and the Motley Fool give the same closes). The Russell 2000 index of {{small-cap|small-cap}} stocks fell 1.72% to 2,725.26, Stock Market Watch, Swingfolio and Investrade said (Vista Partners had 2,722.83, −1.81%). The {{vix|VIX}} rose 7.34% to 23.26.",
+    "The selling was broad. Among the 500 largest US-listed stocks, 342 fell and only 154 rose, Swingfolio counted ({{market-breadth|market breadth}}), and 10 of the 11 S&P sectors closed lower, Investrade said. Technology was the worst sector, down 2.23%, followed by industrials (−2.19%) and consumer discretionary (−2.18%), Swingfolio said. Communication services was the one clear gainer, up 1.74%, lifted by Meta, which rose 3.98% to $650.60 after Morgan Stanley repeated its overweight rating with a $720 {{price-target|price target}} and Meta launched its Muse AI app in Europe, Vista Partners and the Motley Fool said. Health care (−0.02%) and consumer staples (−0.18%) were roughly flat, so {{defensive-stocks|defensive stocks}} held up rather than rallied.",
+    "Tesla fell 10.36% to $368.12, Stock Analysis showed, its worst day since July 23, Swingfolio said. Tesla and SpaceX said their merger talks had ended because their {{special-committee|special committees}} could not agree on terms, including valuation, and Tesla dissolved its committee, Vista Partners said. SpaceX slipped 2.89% to $128.20, Swingfolio said. Elsewhere, Modexus Solutions (MOD) jumped 32.59% to $189.06 on a report that Samsung Electronics is in advanced talks to buy it for about $15 billion, Swingfolio and Investrade said, and Brighthouse Financial fell 18.32% after a planned $70-a-share sale of the company fell through because the buyer could not secure financing, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Nvidia's internal-controls problem and a spending forecast cut hit the AI trade",
+   "paragraphs": [
+    "Nvidia fell 5.72% to $130.87, Stock Analysis showed, after telling the SEC late Friday that it will file its {{form-10q|10-Q}} late and that it found {{material-weakness|material weaknesses}} in its internal controls over financial reporting. Stock Analysis said Nvidia plans to file by Wednesday, December 9, that no misstatements were found in its published financial statements, and that a board investigation that began November 8 covers CEO Jensen Huang's relationship with a former executive of Megaspeed International, his relationships with Nvidia employees, and possible breaches of {{export-controls|export control}} rules. Citigroup cut its {{price-target|price target}} to $190 from $240, Vista Partners and Swingfolio said. The stock is down 16% over four sessions, Swingfolio said.",
+    "The rest of the AI group fell with it. The PHLX Semiconductor Index fell 3.96% to 8,991.85, Yahoo Finance showed. Micron fell 6.73% to $678.12 after Bernstein {{analyst-downgrade|downgraded}} it to market perform and cut its target to $760 from $1,300, citing weaker orders from Chinese cloud providers, Swingfolio and Vista Partners said; SanDisk fell 11.35% to $90.83. Bloomberg Intelligence cut its forecast of {{capital-expenditure|capital spending}} by data-center operators and \"neoclouds\" by about 40%, to $754.8 billion for 2027 to 2030, Vista Partners said, and suppliers of power gear for data centers fell: GE Vernova lost 6.85% after a JPMorgan downgrade and Vertiv 8.76%, Swingfolio said. Security software fell too, with CrowdStrike down 8.17% to $245.47; the sources read do not explain that move.",
+    "Anthropic fell 8.19% to $115.68, Stock Analysis showed, ending a seven-day winning streak, Investrade said. CEO Dario Amodei has stepped up calls to slow the development of advanced AI, warning that self-improving systems could become hard to control, the Motley Fool said; Anthropic has already delayed training its next model, and Amodei cautioned against a pause by the US alone unless China also takes part. Investrade said Amodei backed a coordinated global AI pause. Anthropic is still about 39% above its $83 IPO price."
+   ]
+  },
+  {
+   "kicker": "The Fed",
+   "title": "A hike is fully priced for Wednesday, despite Friday's weak jobs report",
+   "paragraphs": [
+    "The Fed's two-day meeting starts Tuesday, and markets have fully priced a quarter-point {{rate-hike|rate hike}} on Wednesday that would lift the target range to 4.00%–4.25% from 3.75%–4.00%, Vista Partners said; on Friday CME's {{fedwatch|FedWatch}} tool put the odds at about 93%, Zacks said. Chair Kevin Warsh holds a press conference after the decision, and the Fed will publish an updated {{dot-plot|dot plot}}, Stock Market Watch said.",
+    "Views are split, Vista Partners said: Apollo's Torsten Slok said a hike would be a mistake, Bank of America expects three hikes, Governor Christopher Waller has floated a half-point move, and President Trump called for a \"giant\" rate cut over the weekend. Stock Market Watch said investors were still digesting Friday's report of 6,000 lost jobs in November."
+   ]
+  },
+  {
+   "kicker": "Rates & housing",
+   "title": "Yields hold steady, and a homebuilder feels high mortgage rates",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} was unchanged at 4.79% and the 10-year {{treasury-yield|Treasury yield}} unchanged at 5.01%; the 30-year was also unchanged at 5.37%. News quotes put the 10-year at 5.00% to 5.02% (Swingfolio, Vista Partners, Investrade), the usual gap between market quotes and the Treasury's own figures. The government sold $58 billion of 3-year notes at 4.819%, up from 4.627% at November's sale, and buyers bid for 2.74 times the amount on offer, up from 2.53 times, Investrade said ({{treasury-auction|Treasury auction}}).",
+    "After the close, Toll Brothers reported fiscal fourth-quarter profit of $4.11 a share, below the $4.90 analysts expected, Swingfolio said. Its results release says net income fell to $381.4 million from $446.7 million a year earlier, new signed contracts fell to $2.11 billion from $2.53 billion, and CEO Karl Mistry cited \"a meaningful slowdown in buyer demand\" as {{mortgage-rate|mortgage rates}} rose. Toll expects to deliver 8,500 to 9,500 homes in fiscal 2027."
+   ]
+  },
+  {
+   "kicker": "Currencies, commodities & crypto",
+   "title": "Oil drops about 2%, gold edges up and bitcoin bounces",
+   "paragraphs": [
+    "{{wti|WTI}} crude fell about 2% to about $81.2 to $81.6 a barrel (Stock Market Watch $81.24, −2.30%; Swingfolio $81.30, −2.22%; Investrade $81.59), and {{brent|Brent}} fell to about $89.5 to $89.9 (Swingfolio $89.52, −2.30%; Investrade $89.89). Stock Market Watch tied the drop to fears of slowing global demand.",
+    "Gold rose about 0.5% to about $3,803 an ounce (Stock Market Watch $3,803.40, +0.53%; Swingfolio $3,802.80, +0.52%; Vista Partners $3,803.70, +0.54%), while Investrade said gold rose only $1.50, to about $3,784.50 to $3,784.80 (its text and table differ). Silver fell 2.3% to $45.06, Investrade said. The {{dollar-index|dollar index}} slipped 0.21% to 104.68, Swingfolio said, and the yen was about 160.35 per dollar, Investrade said.",
+    "{{bitcoin|Bitcoin}} rose about 2.5% to about $47,600 (Swingfolio $47,639, +2.46%; Vista Partners $47,625.76, +2.44%) after falling to about $40,900 early Saturday, Vista Partners and Investrade said; Investrade said it lost about 25% last week. Coinbase rose 7.92% to $98.55, Stock Analysis showed."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Bloomberg Intelligence cut its forecast of data-center and neocloud spending by about 40%",
+    "asset": "Chip and data-center power stocks",
+    "expected": "Fall. Less {{capital-expenditure|capital spending}} on data centers means fewer orders for the companies that sell chips and power equipment to them.",
+    "actual": "The chip index fell 3.96%, Micron 6.73%, GE Vernova 6.85% and Vertiv 8.76%.",
+    "why": "The link held, helped by company news: Micron was also downgraded by Bernstein, which cited weaker orders from Chinese cloud providers, and GE Vernova by JPMorgan over its spending outlook, Swingfolio said.",
+    "puzzle": false
+   },
+   {
+    "driver": "The 10-year Treasury yield has been above 5%, and mortgage rates have risen",
+    "asset": "Homebuilder demand (Toll Brothers)",
+    "expected": "Fall. Higher {{mortgage-rate|mortgage rates}} raise monthly payments, so fewer buyers can afford a new home.",
+    "actual": "Toll Brothers' new signed contracts fell to $2.11 billion from $2.53 billion a year earlier, and its profit missed forecasts.",
+    "why": "The link held. Toll's CEO cited \"a meaningful slowdown in buyer demand\" as mortgage rates rose.",
+    "puzzle": false
+   },
+   {
+    "driver": "A broad stock sell-off and a 7% jump in the VIX",
+    "asset": "Gold",
+    "expected": "Rise. When investors get nervous they buy {{safe-haven|safe havens}} such as gold, and a softer dollar also makes gold cheaper for foreign buyers.",
+    "actual": "Gold rose about 0.5% to about $3,803, and the dollar index slipped 0.21%.",
+    "why": "The link held, though weakly: Investrade's settlement figure showed gold up only $1.50.",
+    "puzzle": false
+   },
+   {
+    "driver": "Growth worries after Friday's weak jobs report and a falling stock market",
+    "asset": "Treasury yields",
+    "expected": "Fall. Investors move money into safe government bonds and expect a weaker economy to need fewer {{rate-hike|rate hikes}}, both of which push yields down.",
+    "actual": "The 2-year yield was unchanged at 4.79% and the 10-year unchanged at 5.01%.",
+    "why": "Vista Partners said markets have fully priced a quarter-point hike on Wednesday, which keeps short-term yields anchored until the Fed speaks. The sources read do not explain why longer yields did not fall.",
+    "puzzle": true
+   },
+   {
+    "driver": "Stocks fell and the VIX rose",
+    "asset": "Bitcoin",
+    "expected": "Fall. Bitcoin usually trades like a risky asset and drops when investors pull back from stocks.",
+    "actual": "Bitcoin rose about 2.5% to about $47,600, and Coinbase rose 7.92%.",
+    "why": "Bitcoin was bouncing from a weekend low near $40,900 after losing about 25% last week, Vista Partners and Investrade said. The sources read do not explain what set off the rebound.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US operating company has priced an IPO since mid-November: only two SPACs (blank-check companies) debuted last week, and no IPOs are scheduled for this week, Stock Analysis and Renaissance Capital said. With no new deals to cover, today's IPO watch returns to the two most recent healthcare and technology deals, both of which fell sharply today: Anthropic and Windward Bio.",
+  "items": [
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "$81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. Its Class A shares trade on the Nasdaq Global Select Market, and Stock Analysis puts its market value at about $1.58 trillion.",
+    "pricing": "It sold 980 million shares at $83, $5 above the top of its $70 to $78 {{ipo-price-range|price range}}, the company and Massive said. Pricing above the range means orders far exceeded the shares on offer, so the company could ask more. The banks had an {{underwriters-option|option}} on 147 million more shares.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose share of the money goes to them, not the company, Anthropic's release says. The final prospectus, which sets out the {{use-of-proceeds|use of proceeds}}, was too large to open in this run.",
+    "performance": "The first trade was at $111.50, and the first day closed at $97.17, Stock Analysis showed (an earlier brief quoted Massive's $96.86). After a run of gains to a record $126.00 on Friday, it fell 8.19% to $115.68 on Monday, Stock Analysis showed, about 39% above the IPO price. The Motley Fool tied the fall to CEO Dario Amodei's calls for slowing advanced AI, and Investrade said he backed a coordinated global pause.",
+    "take": "The pricing still looks right for the company: even after today's drop, buyers who got shares at $83 are up by more than a third. But today shows a new risk that is particular to this stock: the CEO's own views on AI safety can move it, because slowing development could mean slower growth. The small {{public-float|float}} keeps the price jumpy, and more shares are due to become sellable soon: a lock-up schedule reproduced from the prospectus by ValueAdd VC shows up to 303 million shares released on December 15, and Massive estimates the main {{lock-up|lock-up}} ends around May 17, 2027. Watch whether new supply in mid-December weighs on the price."
+   },
+   {
+    "company": "Windward Bio Group AG",
+    "ticker": "WWB",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-12",
+    "price": "$17.00",
+    "range": "$16.00–$18.00",
+    "vsRange": "within",
+    "raised": "about $175 million, plus a $50 million private placement with Sanofi",
+    "about": "Windward Bio is a clinical-stage biotech developing ultra-long-acting antibody drugs for lung and skin diseases, its prospectus says. Its lead drug, WIN378, which targets a protein called TSLP, is in a Phase 2/3 trial (POLARIS-1) in severe asthma, and WIN027 is in Phase 1 ({{clinical-trial-phases|trial phases}}). It is registered in Basel, Switzerland, has no product revenue, and lost $48.3 million in 2025 and $42.6 million in the first half of 2026.",
+    "pricing": "It sold 10,294,117 shares at $17, the midpoint of its $16 to $18 {{ipo-price-range|range}}, for gross proceeds of about $175.0 million, the prospectus says. At the same time Sanofi bought $50.0 million of shares and warrants at the IPO price in a private placement. Pricing in the middle of the range, with a large drugmaker buying alongside, signals steady demand rather than a scramble for shares.",
+    "proceeds": "All the IPO shares were sold by the company, which received about $162.7 million after the banks' discount. With the Sanofi money and existing cash, it plans to spend about $217.5 million to $227.5 million on WIN378 trials in asthma and COPD, about $80 million to $85 million on WIN027 trials in COPD and atopic dermatitis, and about $5 million to $10 million on earlier programs, with the rest for working capital ({{use-of-proceeds|use of proceeds}}).",
+    "performance": "It began trading on November 13 with a first trade at $18.35, Massive said, and closed its first day at $28.50, Stock Analysis showed (Massive gives a last regular-session trade of $29.51). It then fell 12.73% on Friday to $27.81 and 11.60% on Monday to $24.58, Stock Analysis showed, still about 45% above the IPO price. Monday's volume was only 51,950 shares. The sources read do not explain the two-day drop.",
+    "take": "A deal priced for buyers: a mid-range price followed by a big first-day jump means the company left money on the table, and holders are still up about 45% after two bad days. Sanofi's purchase is a vote of confidence from a big drugmaker. The risks are those of an early-stage biotech: no revenue, a $42.6 million loss in the first half of 2026 alone, and spending plans larger than the cash raised, so another share sale is likely. Thin trading can make the price swing hard; the {{lock-up|lock-up}} runs 180 days from the prospectus, to about May 2027, Massive estimates."
+   }
+  ],
+  "pipeline": []
+ },
+ "headlines": [
+  "Monday was the first session of 23-hour, five-day trading on Nasdaq and NYSE Arca, with an {{overnight-trading|overnight session}} from 9 p.m. to about 4 a.m. ET; regular hours are unchanged, Vista Partners said.",
+  "Eli Lilly's experimental weight-loss drug retatrutide helped patients lose 25.7% of their body weight after 80 weeks, against 20.3% for its own Zepbound, in a head-to-head trial, Vista Partners said; Lilly also announced a $30 billion buyback and a 15% dividend increase, Investrade said. The stock rose 0.31% to $1,428.54.",
+  "CoreWeave fell 5.65% after filing to sell securities in amounts it did not disclose, Swingfolio said.",
+  "Blue Origin raised more than $10 billion at a valuation above $140 billion, with backers including Amazon, Nvidia, JPMorgan and Goldman Sachs, Vista Partners said."
+ ],
+ "watch": {
+  "when": "Tue, Dec. 8 to Fri, Dec. 11",
+  "title": "The Fed, Nvidia's filing and CPI",
+  "text": "The Fed's meeting begins Tuesday, alongside the NFIB small-business survey, and Synopsys and GameStop report. On Wednesday the Fed announces its decision, with a quarter-point {{rate-hike|hike}} to 4.00%–4.25% expected, plus an updated {{dot-plot|dot plot}} and Chair Warsh's press conference; Adobe reports after the close, and Nvidia has said it plans to file its {{form-10q|10-Q}} by then. November {{cpi|CPI}} comes out Thursday, with a forecast of −0.1% for the month, Stock Market Watch said, along with Costco's results, and Jensen Huang faces a classified House Intelligence Committee hearing, Investrade said. Retail sales follow on Friday. Broadcom reports Wednesday or Thursday (sources differ), and the Treasury sells $39 billion of 10-year notes and $22 billion of 30-year bonds this week."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Monday, December 7, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-07"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Wall Street Falls, Fear Rises As 23-hour, Five-Day Trading On Nasdaq & NYSE Begins Ahead of Fed Rate Decision: Daily Market Summary for Monday, December 7, 2026",
+   "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close Dec 7, 2026: S&P 500 -1.02%, Tesla -10.36%",
+   "url": "https://swingfolio.com/daily/us/2026-12-07/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 07, 2026",
+   "url": "https://investrade.com/market-review-december-07-2026/"
+  },
+  {
+   "name": "Yahoo Finance (The Motley Fool)",
+   "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-223213290.html"
+  },
+  {
+   "name": "Yahoo Finance (Zacks)",
+   "title": "Stock Market News for Dec 7, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX)",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Nvidia delays 10-Q, citing material weaknesses",
+   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Toll Brothers Reports FY 2026 Fourth Quarter Results (8-K Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000794170/000079417026000118/tol-10312026x8kexh991.htm"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Tesla (TSLA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/tsla/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Meta Platforms (META) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/meta/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modexus Solutions (MOD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mod/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Coinbase Global (COIN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/coin/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CrowdStrike Holdings (CRWD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/crwd/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Eli Lilly and Company (LLY) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/lly/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Sandisk (SNDK) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/sndk/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Last 200 IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "IPO News: Latest News For IPOs, Recently Priced IPOs",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "ValueAdd VC",
+   "title": "Anthropic lock-up expiration schedule: dates and shares",
+   "url": "https://valueaddvc.com/blog/anthropic-lock-up-expiration-schedule-dates-and-shares"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Windward Bio Group final prospectus (424B4), November 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Windward Bio Group amended registration statement (F-1/A), November 9, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002145089/000119312526452536/d111653df1a.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Windward Bio Group IPO (WWB): price, date and first-day trading",
+   "url": "https://massive.com/quote/wwb/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Windward Bio Group AG (WWB) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/wwb/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Nvidia told the SEC it will file its 10-Q late and that it found material weaknesses in its internal controls, though no misstatements were found. Why did the stock still fall 5.72%?",
+   "options": [
+    "Investors can trust the reported numbers less, so they demand a lower price",
+    "The SEC requires a stock to fall when a company files its 10-Q late",
+    "A material weakness means Nvidia must restate and cut its past profits",
+    "Late filers are removed from the Nasdaq right away, forcing funds to sell"
+   ],
+   "answer": 0,
+   "explain": "A {{material-weakness|material weakness}} means the checks on a company's reporting may not catch errors, so investors are less sure the figures are right and pay less for the stock. Stock Analysis said no misstatements were found, so no restatement has been announced, and Nvidia plans to file its {{form-10q|10-Q}} by December 9."
+  },
+  {
+   "q": "Tesla fell 10.36% after merger talks with SpaceX ended. The two companies said their special committees could not agree on terms. What is a special committee's job in a deal like this?",
+   "options": [
+    "To approve whatever terms the company's top executives agree to",
+    "To represent outside shareholders when insiders sit on both sides",
+    "To sell the company's shares to the public at the IPO price range",
+    "To take over the company's day-to-day running until a deal closes"
+   ],
+   "answer": 1,
+   "explain": "When the same people have interests on both sides of a deal, a board forms a {{special-committee|special committee}} of independent directors to negotiate for the other shareholders. Here the committees could not agree on terms, including valuation, Vista Partners said."
+  },
+  {
+   "q": "Toll Brothers said new signed contracts fell to $2.11 billion from $2.53 billion a year earlier. What link between bond markets and homebuilders does that fit?",
+   "options": [
+    "Lower mortgage rates made buyers wait for even lower rates later",
+    "A falling dollar made imported building materials too costly",
+    "Higher mortgage rates raise monthly payments and slow buying",
+    "Higher Treasury yields make builders pay more tax on each home"
+   ],
+   "answer": 2,
+   "explain": "{{mortgage-rate|Mortgage rates}} follow longer Treasury yields, and the 10-year has been above 5%. Higher rates raise monthly payments, so fewer buyers can afford a home: Toll's CEO cited \"a meaningful slowdown in buyer demand\" as mortgage rates rose."
+  },
+  {
+   "type": "short",
+   "q": "Stocks fell and the VIX jumped on Monday, after a weak jobs report on Friday, yet the 2-year Treasury yield did not move from 4.79%. What explains why the 2-year yield stayed put?",
+   "model": "The {{two-year-yield|2-year yield}} tracks where traders expect the Fed's rate to go, and markets had fully priced a quarter-point {{rate-hike|rate hike}} at Wednesday's meeting. With that hike already in the price and the Fed not yet speaking, a down day for stocks gave traders no new reason to change their rate bets.",
+   "points": [
+    "The 2-year yield follows expected Fed rates",
+    "A quarter-point hike on Wednesday was already fully priced",
+    "Nothing new about the Fed's path arrived before the meeting"
+   ]
+  }
+ ]
+}

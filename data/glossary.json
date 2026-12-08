@@ -1980,6 +1980,95 @@
         "bitcoin",
         "short-squeeze"
       ]
+    },
+    "material-weakness": {
+      "term": "Material weakness (internal controls)",
+      "category": "Companies & regulation",
+      "firstSeen": "2026-12-07",
+      "definition": "A serious gap in the checks a company uses to make sure its financial reports are accurate, serious enough that a big error could slip through without being caught in time.",
+      "why": "Nvidia said it found material weaknesses in its internal controls over financial reporting and will file its 10-Q late; the stock fell 5.72% to $130.87, even though Stock Analysis said no misstatements were found.",
+      "chain": [
+        "Public companies must keep controls, such as reviews and approvals, that catch errors in their accounts.",
+        "When managers or auditors find a control that does not work, they must disclose it as a material weakness.",
+        "A weakness does not mean the numbers are wrong, but investors can no longer be as sure they are right.",
+        "Less trust in the numbers means investors pay less for the stock until the problem is fixed."
+      ],
+      "related": [
+        "form-10q",
+        "sec-investigation",
+        "key-person-risk"
+      ]
+    },
+    "special-committee": {
+      "term": "Special committee",
+      "category": "Companies & regulation",
+      "firstSeen": "2026-12-07",
+      "definition": "A small group of independent board members set up to negotiate a deal for ordinary shareholders when company insiders have a stake on both sides.",
+      "why": "Tesla and SpaceX ended their merger talks because their special committees could not agree on terms, including valuation, and Tesla dissolved its committee; Tesla fell 10.36%.",
+      "chain": [
+        "When the same people have interests in both companies, they cannot fairly set the price.",
+        "So each board hands the talks to independent directors with their own advisers.",
+        "The committees bargain over the exchange ratio, the valuation each company gets.",
+        "If they cannot agree, the deal dies, and any premium investors expected disappears from the stock price."
+      ],
+      "related": [
+        "takeover-premium",
+        "all-stock-deal"
+      ]
+    },
+    "overnight-trading": {
+      "term": "Overnight trading session",
+      "category": "Market structure",
+      "firstSeen": "2026-12-07",
+      "definition": "A trading session that runs during the night, outside the regular 9:30 a.m. to 4 p.m. ET hours, so investors can buy and sell US stocks almost around the clock.",
+      "why": "Monday was the first session of 23-hour, five-day trading on Nasdaq and NYSE Arca, with an overnight session from 9 p.m. to about 4 a.m. ET, Vista Partners said.",
+      "chain": [
+        "News breaks at all hours, and investors in Asia and Europe are awake when US markets are closed.",
+        "An overnight session lets them trade on that news right away instead of waiting for the open.",
+        "Fewer traders take part at night, so prices can move more on small orders.",
+        "Overnight moves can set the tone for the regular session the next morning."
+      ],
+      "related": [
+        "after-hours-trading",
+        "market-breadth"
+      ]
+    },
+    "dot-plot": {
+      "term": "Dot plot",
+      "category": "Fed",
+      "firstSeen": "2026-12-07",
+      "definition": "A chart the Fed publishes four times a year in which each official places a dot at the interest rate they expect to be right at the end of each coming year.",
+      "why": "The Fed will publish an updated dot plot with Wednesday's decision, when a quarter-point hike to 4.00%–4.25% is expected, Stock Market Watch said.",
+      "chain": [
+        "Each Fed official marks where they think rates should be in the years ahead.",
+        "The middle dot shows the group's typical view of future hikes or cuts.",
+        "Traders compare the dots with their own bets, such as the FedWatch odds.",
+        "If the dots point higher than expected, yields tend to rise; if lower, they tend to fall."
+      ],
+      "related": [
+        "fomc",
+        "fedwatch",
+        "rate-hike",
+        "two-year-yield"
+      ]
+    },
+    "capital-expenditure": {
+      "term": "Capital expenditure (capex)",
+      "category": "Equities",
+      "firstSeen": "2026-12-07",
+      "definition": "Money a company spends on long-lasting assets such as buildings, machines, chips and data centers, as opposed to day-to-day costs like wages.",
+      "why": "Bloomberg Intelligence cut its forecast of data-center and neocloud capex by about 40%, to $754.8 billion for 2027 to 2030, Vista Partners said, and chip and data-center power stocks fell.",
+      "chain": [
+        "AI companies spend heavily on data centers full of chips and power equipment.",
+        "That spending is revenue for the suppliers, such as chipmakers and power-gear makers.",
+        "A lower forecast of spending means fewer future orders for those suppliers.",
+        "Investors then mark down the suppliers' expected profits, and their stocks fall."
+      ],
+      "related": [
+        "semiconductor-etf",
+        "revenue-backlog",
+        "analyst-downgrade"
+      ]
     }
   }
 }
