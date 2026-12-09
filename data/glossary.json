@@ -2069,6 +2069,78 @@
         "revenue-backlog",
         "analyst-downgrade"
       ]
+    },
+    "labor-productivity": {
+      "term": "Labor productivity (nonfarm productivity)",
+      "category": "Economic data",
+      "firstSeen": "2026-12-08",
+      "definition": "How much the economy produces for each hour worked. The government reports it each quarter for nonfarm businesses, as a growth rate.",
+      "why": "Revised figures showed productivity grew 4.9% in the third quarter, above the 4.5% forecast, Investrade said. Faster productivity lets companies pay workers more without raising prices as much.",
+      "chain": [
+        "Workers produce more goods and services in each hour, for example with better tools or software.",
+        "If pay rises more slowly than output per hour, the wage cost of each unit made falls.",
+        "Companies then feel less pressure to raise prices to protect their margins.",
+        "That eases inflation, which can make the Fed less inclined to keep raising rates."
+      ],
+      "related": [
+        "unit-labor-costs",
+        "gdp",
+        "core-inflation"
+      ]
+    },
+    "unit-labor-costs": {
+      "term": "Unit labor costs",
+      "category": "Inflation & prices",
+      "firstSeen": "2026-12-08",
+      "definition": "The cost of the labor needed to produce one unit of output: pay per hour divided by output per hour. It is reported alongside productivity each quarter.",
+      "why": "Third-quarter unit labor costs fell 2.0%, against a forecast of −1.5%, Investrade said, because output per hour grew faster than pay. Falling labor costs per unit ease one source of inflation pressure.",
+      "chain": [
+        "Unit labor costs rise when pay grows faster than productivity and fall when productivity grows faster.",
+        "Labor is a large part of most companies' costs.",
+        "When labor costs per unit fall, firms can hold prices steady and still protect their profit margins.",
+        "Economists watch the measure as a sign of whether wages are pushing inflation up."
+      ],
+      "related": [
+        "labor-productivity",
+        "average-hourly-earnings",
+        "core-inflation"
+      ]
+    },
+    "nfib-index": {
+      "term": "NFIB Small Business Optimism Index",
+      "category": "Economic data",
+      "firstSeen": "2026-12-08",
+      "definition": "A monthly survey of small-business owners by the National Federation of Independent Business, combining their views on hiring, sales, investment and business conditions into one number.",
+      "why": "The index fell 2.6 points to 95.2 in November, the lowest since October 2024 and below its 53-year average of 98, Investrade and Vista Partners said. Owners cited uncertainty, high borrowing costs and labor shortages.",
+      "chain": [
+        "Small businesses employ a large share of American workers.",
+        "When owners grow gloomy, they tend to hire and invest less.",
+        "High borrowing costs hit small firms harder because they rely more on bank loans.",
+        "A falling index can warn of slower growth and is a worry for small-cap stocks."
+      ],
+      "related": [
+        "small-cap",
+        "consumer-sentiment",
+        "rate-hike"
+      ]
+    },
+    "secondary-shares": {
+      "term": "Secondary shares (selling shareholders)",
+      "category": "Market structure",
+      "firstSeen": "2026-12-08",
+      "definition": "Shares sold in an offering by existing owners, such as founders or private equity firms, rather than newly issued by the company. The money goes to the sellers, not the company.",
+      "why": "In Accelevation's IPO, 20 million of the 30 million shares were sold by funds of its private equity owner, Olympus Partners, so $341.1 million before expenses went to them and only $170.55 million to the company, the prospectus says.",
+      "chain": [
+        "In an IPO, a company can sell new shares (primary) and its owners can sell some of theirs (secondary).",
+        "Primary shares raise money for the company; secondary shares let the owners cash out.",
+        "A large secondary portion means new investors are mostly buying from insiders.",
+        "Buyers read that as a signal of how much the owners want to sell, and judge the price with that in mind."
+      ],
+      "related": [
+        "ipo",
+        "use-of-proceeds",
+        "lock-up"
+      ]
     }
   }
 }

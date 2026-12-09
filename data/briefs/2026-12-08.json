@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-08",
+ "weekday": "Tuesday",
+ "title": "Software and cyber stocks lead a narrow rebound on the eve of the Fed",
+ "oneLiner": "Stocks bounced after two days of losses, but only the biggest names did the lifting: the S&P 500 rose 0.48%, the Nasdaq 0.84% and the Dow 0.63%, while the equal-weight S&P 500 fund was flat and the Russell 2000 fell 0.32%. Software and cybersecurity stocks led after SailPoint raised its outlook (up 11.12%) and Microsoft rose 3.99%; chip stocks slipped again, with Nvidia down 0.77% a day before its delayed {{form-10q|10-Q}} is due. The {{vix|VIX}} fell about 6% to about 21.7 to 21.8. The 2-year Treasury yield rose 4 {{basis-point|basis points}} to 4.83% and the 10-year held at 5.01% as traders priced a roughly 95% chance of a quarter-point Fed {{rate-hike|rate hike}} on Wednesday. Data showed fast {{labor-productivity|productivity}} growth and falling {{unit-labor-costs|unit labor costs}}, but small-business optimism dropped to a two-year low.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+0.63%",
+   "note": "50,738.80; +318.19 points, ends a three-day slide",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.48%",
+   "note": "7,257.08; 259 big stocks rose, 237 fell",
+   "dir": "up",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+0.84%",
+   "note": "24,026.11; software leads",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−0.32%",
+   "note": "2,716.49; small caps lag",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−0.65%",
+   "note": "8,933.82; after Monday's 3.96% fall",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Microsoft",
+   "value": "+3.99%",
+   "note": "$476.88; calls for AI limits, target raised",
+   "dir": "up"
+  },
+  {
+   "label": "SailPoint",
+   "value": "+11.12%",
+   "note": "$26.19; raised its outlook",
+   "dir": "up",
+   "term": "earnings-guidance"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−0.77%",
+   "note": "$129.86; 10-Q due Wednesday",
+   "dir": "down",
+   "term": "form-10q"
+  },
+  {
+   "label": "AutoZone",
+   "value": "−6.74%",
+   "note": "$3,018.95; beat, but dropped detailed guidance",
+   "dir": "down"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.01%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.83%",
+   "note": "+4 bp",
+   "dir": "up",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$82.29",
+   "note": "+0.86%; tanker hits a mine near Hormuz",
+   "dir": "up",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ flat",
+   "note": "sources split: −0.11% to +0.32%",
+   "dir": "flat",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $47,500",
+   "note": "about −0.4%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "VIX",
+   "value": "≈ 21.7–21.8",
+   "note": "about −6%",
+   "dir": "down",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A rebound carried by the biggest names",
+   "paragraphs": [
+    "The S&P 500 rose 34.54 points, or 0.48%, to 7,257.08, the Dow rose 318.19 points, or 0.63%, to 50,738.80, ending a three-day losing streak, and the Nasdaq rose 200.07 points, or 0.84%, to 24,026.11, Vista Partners and Swingfolio said (Investrade and Yahoo Finance give the same percentages). The Russell 2000 index of {{small-cap|small-cap}} stocks fell 0.32% to 2,716.49. The {{vix|VIX}} fell about 6%, to 21.83 by Swingfolio's figure (−6.15%) and 21.73 by Vista Partners' (−6.58%); Vista said the drop \"points to calmer nerves after Monday's slide.\"",
+    "The gain was narrow. Among S&P 500 stocks, 259 rose and 237 fell ({{market-breadth|market breadth}}), and the equal-weight S&P 500 fund (RSP) closed flat at $217.78, Swingfolio said. That gap is what {{cap-weighting|cap-weighting}} does: the regular index gives the biggest companies the most weight, so a few large winners can lift it while the typical stock goes nowhere ({{equal-weight-index|equal-weight index}}). Microsoft's 3.99% gain alone added about 17 of the index's 48 basis points, Swingfolio estimated. Communication services (+1.69%) and technology (+1.48%) were the best sectors, and materials (−1.14%), utilities (−1.00%) and consumer staples (−0.51%) the worst, Swingfolio said.",
+    "Software and cybersecurity led. SailPoint rose 11.12% to $26.19 after lifting its operating-income outlook ({{earnings-guidance|guidance}}), Stock Analysis showed and Vista Partners said; Fortinet rose 9.60%, Okta 7.06% and CrowdStrike 4.79%, and the software fund IGV rose 3.94%, Swingfolio and Stock Analysis showed. Cable stocks jumped: Charter rose 11.48% to $178.39 after its CEO said Starlink has not had a material impact on the business, and Comcast rose 8.55% to $27.31 after Wolfe Research {{analyst-upgrade|upgraded}} it, citing the planned NBCUniversal spin-off, Swingfolio said. Cisco rose 5.76% to $117.01 to lead the Dow. SpaceX rose 5.40% to $135.13 after Deutsche Bank said the end of merger talks with Tesla was positive for its shares; Tesla slipped 0.93% to $364.70 after Monday's 10% drop, Stock Analysis showed."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Chips slip again as Nvidia's filing deadline arrives",
+   "paragraphs": [
+    "The PHLX Semiconductor Index fell 0.65% to 8,933.82, Yahoo Finance showed. Nvidia fell 0.77% to $129.86, AMD 2.27% and Micron 1.91%, Stock Analysis and Swingfolio showed; Yahoo Finance said Nvidia, AMD and Micron together lost about $50 billion in market value during the day. Nvidia's delayed {{form-10q|10-Q}} is due Wednesday, Swingfolio said. The Justice Department unsealed an indictment charging three people with conspiring to divert servers containing Nvidia chips to China, and Jensen Huang faces another closed-door congressional appearance on Thursday, Vista Partners said ({{export-controls|export controls}}). Alphabet fell 1.11% to $284.55 with no company news, Swingfolio said.",
+    "AI rules were the other theme. Microsoft President Brad Smith called on governments to set legal limits on the riskiest AI uses, including AI that could break encryption, Yahoo Finance said, and Tigress Financial raised its Microsoft {{price-target|price target}} to $710 from $690, Swingfolio said. Anthropic said that, starting Tuesday, its usage policy bars using Claude \"to develop novel or improved methods to break widely used cryptography\" ({{post-quantum-cryptography|cryptography}}), and crypto-related stocks such as Coinbase and Strategy pared losses after the announcement, Yahoo Finance said. Anthropic rose 0.97% to $116.80, Stock Analysis showed."
+   ]
+  },
+  {
+   "kicker": "The Fed & the economy",
+   "title": "A hike is priced for Wednesday as the data send mixed signals",
+   "paragraphs": [
+    "The Fed's two-day meeting began Tuesday. Fed funds futures price roughly a 95% chance of a quarter-point {{rate-hike|rate hike}} on Wednesday, which would lift the target range to 4.00%–4.25% from 3.75%–4.00%, and the updated {{dot-plot|dot plot}} may matter most because it could show whether this hike ends the tightening cycle, Vista Partners said. The decision comes at 2:00 p.m. ET.",
+    "Revised figures showed nonfarm {{labor-productivity|productivity}} grew 4.9% in the third quarter, above the 4.5% forecast and the earlier 3.6%, and {{unit-labor-costs|unit labor costs}} fell 2.0%, against a forecast of −1.5%, Investrade said. Vista Partners called it the fastest productivity growth since 2020 and said the labor share of output fell to 52.7%, the lowest in a series dating to 1947. Falling labor costs per unit of output ease one source of inflation pressure.",
+    "Small businesses are gloomier. The {{nfib-index|NFIB small-business optimism index}} fell 2.6 points to 95.2 in November, its fourth straight decline and the lowest since October 2024, Investrade said, below its 53-year average of 98, Vista Partners said. Owners cited uncertainty, high borrowing costs and labor shortages. Separately, the {{trade-deficit|trade deficit}} widened to $120.3 billion in October from a revised $104.5 billion, more than the $119.3 billion expected and the largest since March 2025, as imports rose $24.8 billion to a record $451.6 billion, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "The 2-year yield rises and the curve flattens",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} rose 4 {{basis-point|basis points}} to 4.83%, the 10-year {{treasury-yield|Treasury yield}} was unchanged at 5.01% and the 30-year rose 1 basis point to 5.38%. The gap between the 10-year and 2-year yields narrowed to 0.18 percentage point from 0.22 on Monday, a flatter {{yield-curve|yield curve}}. Short-term yields track where traders expect the Fed's rate to go, so they tend to drift up before an expected hike. News quotes put the 2-year at 4.821% and the 10-year at 5.005% (Investrade); Investrade said the 2-year is about 10 basis points below its 52-week high of 4.92%, set on September 28.",
+    "Rate-sensitive stocks lagged: utilities fell 1.00%, Swingfolio said. Utilities pay steady dividends, so when bond yields rise, those dividends look less attractive by comparison."
+   ]
+  },
+  {
+   "kicker": "Earnings",
+   "title": "AutoZone and Toll fall; Synopsys jumps and Lululemon slides after the bell",
+   "paragraphs": [
+    "AutoZone fell 6.74% to $3,018.95 even though its fiscal first-quarter profit of $37.51 a share beat forecasts (about $35.08 to $35.24 in Investrade and Swingfolio) and net sales rose 7.2%, Stock Analysis and Swingfolio showed; Swingfolio said Benzinga pointed to margin trends and the end of detailed annual {{earnings-guidance|guidance}}. Toll Brothers fell 5.48% to $136.71 after Monday's profit miss, Stock Analysis showed: it guided first-quarter deliveries to 1,600 to 1,700 homes, below the 1,875 analysts expected, Swingfolio said, and 2027 deliveries of 8,500 to 9,500, below the 10,535 estimate, Investrade said.",
+    "After the close, Synopsys, which sells software for designing chips, rose more than 8% in {{after-hours-trading|after-hours trading}} after record quarterly revenue of $2.612 billion and a forecast of $5.24 to $5.30 a share in adjusted profit for the current quarter, above the $4.50 {{consensus-forecast|consensus}}, Swingfolio said; it had already closed up 4.98% at $419.81. Lululemon fell about 6% to 7% after hours (Regards of Wallstreet, Swingfolio): it guided earnings to $3.03 to $3.29 a share, against the $4.05 consensus, Swingfolio said, and expects fourth-quarter revenue to fall 14% to 17% and plans to stop selling footwear in the first half of 2027, Regards of Wallstreet said."
+   ]
+  },
+  {
+   "kicker": "Commodities & crypto",
+   "title": "Oil edges up on Hormuz risk; gold and bitcoin go nowhere",
+   "paragraphs": [
+    "January {{wti|WTI}} crude settled up 0.86% at $82.29 a barrel and {{brent|Brent}} rose 0.96% to $90.75, Investrade said. There were no hostile headlines between the US and Iran, but another tanker caught fire after hitting a mine east of the Strait of Hormuz, Investrade said; Stock Market Watch pointed to reported Iranian attacks in the Gulf of Oman. Natural gas rose 3.74% to $3.61.",
+    "Sources disagree on gold. Investrade said February gold futures settled up 0.32% at $3,797.10, near a three-week high, while Stock Market Watch (−0.11%, $3,780.80) and Vista Partners (−0.05%, $3,783.00) showed small losses at later quotes. Either way the move was small as traders waited for the Fed.",
+    "{{bitcoin|Bitcoin}} was about $47,500, down about 0.4% (Vista Partners $47,487.46, −0.38%; Eurasia Business News about $47,500). Its 30-day implied volatility topped 140, driven by worries about quantum computing and blockchain security, Vista Partners said, and Yahoo Finance said Strategy, the biggest corporate holder, is more than $20 billion underwater on its bitcoin."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "SailPoint raised its operating-income outlook",
+    "asset": "Cybersecurity and software stocks",
+    "expected": "Rise. Better {{earnings-guidance|guidance}} from one company suggests customers are still spending on security software, which helps its rivals too.",
+    "actual": "SailPoint rose 11.12%, Fortinet 9.60%, Okta 7.06%, CrowdStrike 4.79% and the software fund IGV 3.94%.",
+    "why": "The link held. Swingfolio tied the rebound to SailPoint's results and to Wedbush keeping Palo Alto Networks and CrowdStrike as top picks, after Monday's sell-off in the group.",
+    "puzzle": false
+   },
+   {
+    "driver": "Third-quarter unit labor costs fell 2.0% and productivity grew 4.9%",
+    "asset": "2-year Treasury yield",
+    "expected": "Fall. Lower labor costs per unit of output ease inflation pressure, which should mean fewer future {{rate-hike|rate hikes}} and lower short-term yields.",
+    "actual": "The 2-year yield rose 4 basis points to 4.83%.",
+    "why": "The figures were revisions to a quarter that ended in September, and a hike on Wednesday was already about 95% priced, Vista Partners said. The sources read do not explain why the 2-year rose.",
+    "puzzle": true
+   },
+   {
+    "driver": "Small-business optimism fell to 95.2, the lowest since October 2024",
+    "asset": "Small-cap stocks (Russell 2000)",
+    "expected": "Lag. Smaller companies depend more on borrowing and on the domestic economy, so gloomier small-business owners are a bad sign for {{small-cap|small-cap}} profits.",
+    "actual": "The Russell 2000 fell 0.32% while the S&P 500 rose 0.48%.",
+    "why": "The link held, though no source tied the move to the survey directly. Owners cited high borrowing costs, which also weigh on small listed companies, and Vista Partners said large caps outpaced small caps.",
+    "puzzle": false
+   },
+   {
+    "driver": "The 2-year yield rose ahead of an expected Fed hike",
+    "asset": "Utility stocks",
+    "expected": "Fall. Utilities are prized for steady dividends, so when bond yields rise, investors can earn more from bonds and utilities look less attractive.",
+    "actual": "Utilities fell 1.00%, one of the three worst sectors.",
+    "why": "The link held. The sources read do not give a separate reason for the utilities' fall.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The IPO market is quiet: since Anthropic began trading on November 19, the only new US listings are two SPACs (blank-check companies), on December 2 and 4, and Stock Analysis shows no IPOs scheduled for this week or next. Renaissance Capital's week-ahead note called the calendar muted. Every technology, industrials and healthcare deal of the last 60 days has been covered in recent briefs, so today's IPO watch updates Anthropic and reaches back about 70 days to Accelevation, a data-center power supplier priced on September 29.",
+  "items": [
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "$81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. Its Class A shares trade on the Nasdaq, and Stock Analysis puts its market value at about $1.60 trillion (Massive shows $1.55 trillion).",
+    "pricing": "It sold 980 million shares at $83, above its expected {{ipo-price-range|price range}} of $70 to $78, Anthropic's release and Massive said. Pricing above the range means orders far exceeded the shares on offer, so the company could ask more. The banks have a 30-day {{underwriters-option|option}} on up to 147 million more shares.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose share of the money goes to them, not the company, Anthropic's release says. The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It closed its first day of trading, November 19, at $97.17, Stock Analysis showed. After a record close of $126.00 on Friday and an 8.19% fall to $115.68 on Monday, it rose 0.97% to $116.80 on Tuesday, about 41% above the IPO price (Stock Analysis: +40.72%). Tuesday's news was a policy change: Anthropic now bars using Claude to develop new ways to break widely used cryptography, Yahoo Finance said, and Microsoft joined it in urging lawmakers to let regulators block dangerous AI models.",
+    "take": "The stock steadied after Monday's drop, and buyers at $83 are still up about 41%, so the deal still looks well priced for the company. Anthropic's own safety stance keeps showing up in the stock, for good and ill: it unsettled investors on Monday, and on Tuesday its cryptography rule helped crypto stocks pare losses. The near-term test is supply: Monday's brief reported a lock-up schedule showing up to 303 million shares becoming sellable on December 15 ({{lock-up|lock-up}}). Watch whether the price holds as those shares unlock."
+   },
+   {
+    "company": "Accelevation Holdings Corp.",
+    "ticker": "ACCV",
+    "exchange": "Nasdaq",
+    "priced": "2026-09-29",
+    "price": "$18.00",
+    "range": "$20.00–$24.00",
+    "vsRange": "below",
+    "raised": "$540 million, before the underwriters' option",
+    "about": "Accelevation, based in Miamisburg, Ohio, makes and installs the power distribution gear that sits inside data centers, such as remote power panels and power distribution units, and sells to hyperscale, colocation, AI and cloud operators, Renaissance Capital said. Revenue grew 147% to $447.8 million in 2025, and it had a backlog of about $1.1 billion at June 30, 2026, its prospectus says ({{revenue-backlog|backlog}}). Stock Analysis lists trailing revenue of $806.98 million and net income of $38.48 million.",
+    "pricing": "It sold 30 million shares at $18, below its $20 to $24 {{ipo-price-range|range}}, Renaissance Capital and the prospectus said, valuing it at about $4.03 billion at pricing, IPOScoop said. Pricing below the range means buyers would not pay what the company and its banks had hoped, so the price was cut to get the deal done: a sign of soft demand.",
+    "proceeds": "Only 10 million of the shares were new; the other 20 million were {{secondary-shares|sold by existing holders}}, funds of the private equity firm Olympus Partners, IPOScoop said. So the company received $170.55 million before expenses, which it planned to use to repay about $170.6 million of its term loans, carrying a weighted average interest rate of 8.772%, while the selling holders received $341.1 million, the prospectus says ({{use-of-proceeds|use of proceeds}}). The prospectus also says earlier term loans had funded a payout to the owners. Olympus keeps about 85% of the voting power.",
+    "performance": "It opened at $17.55 on September 30, IPOScoop said, and closed its first day at $17.95, just below the IPO price. It fell 11.52% on Friday to $11.29 and 10.19% on Monday to $10.14, then rose 4.44% to $10.59 on Tuesday, Stock Analysis showed, 43.22% below the IPO price. The sources read do not explain this week's drop; Monday's brief reported that Bloomberg Intelligence cut its data-center spending forecast and that other data-center power suppliers fell.",
+    "take": "A deal priced for the sellers, and still too high for buyers: even after a cut below the range, the stock has lost more than 40%. Two-thirds of the shares were sold by the private equity owner, and the company's share of the money only paid down debt, so new investors bought into a leveraged business rather than funding growth. Its fortunes ride on data-center spending, which is now being questioned. The 180-day {{lock-up|lock-up}} in the prospectus runs to about late March 2027, when Olympus could sell more."
+   }
+  ],
+  "pipeline": [
+   "LibertyStream Infrastructure Partners, which is developing technology to extract lithium from oilfield water, set terms for a $20 million Nasdaq uplisting, Renaissance Capital said on December 8."
+  ]
+ },
+ "headlines": [
+  "Cogent Biosciences fell 31.89% to $26.20 after saying the FDA will likely extend its December 30 decision date for bezuclastinib, citing a potential for severe liver injury, Vista Partners said.",
+  "Johnson & Johnson guided 2027 adjusted profit to $10.90 to $11.10 a share, below the $11.52 consensus, and AT&T guided to about 250,000 fourth-quarter fiber additions against 381,000 expected, Swingfolio said.",
+  "Goldman Sachs estimates that AI investment drives roughly half of current S&P 500 earnings growth and still sees the index returning more than 20% over the next 12 months, Vista Partners said.",
+  "Germany's industrial production fell 2.8% in October, dragged down by a 12.3% plunge in autos, Vista Partners said."
+ ],
+ "watch": {
+  "when": "Wed, Dec. 9 to Fri, Dec. 11",
+  "title": "The Fed, Nvidia's 10-Q and CPI",
+  "text": "On Wednesday the Fed announces its decision at 2:00 p.m. ET, with a quarter-point {{rate-hike|hike}} to 4.00%–4.25% expected, plus new projections in the {{dot-plot|dot plot}}; Nvidia's delayed {{form-10q|10-Q}} is due, up to 797.6 million SpaceX shares leave their IPO {{lock-up|lock-up}}, and Broadcom and Adobe report after the close (Swingfolio, Regards of Wallstreet). November {{cpi|CPI}} comes out Thursday at 8:30 a.m. ET, with headline inflation expected at 3.7% a year and flat for the month, and {{core-inflation|core}} at 0.2% for the month and 2.9% a year, HeyGoTrade said, citing CMC Markets; Costco reports that evening and Jensen Huang appears before Congress behind closed doors. Government funding runs out at the end of Friday, and prediction markets put the chance of a shutdown near 16%, Regards of Wallstreet said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close Dec 8, 2026: S&P 500 +0.48%, MSFT +3.99%",
+   "url": "https://swingfolio.com/daily/us/2026-12-08/afternoon"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Wall Street Closes Higher as Tech Rebounds Ahead of Wednesday's Fed Decision: Daily Market Summary for Tuesday, December 8, 2026",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Tuesday, December 8, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-08"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 08, 2026",
+   "url": "https://investrade.com/market-review-december-08-2026/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX)",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/"
+  },
+  {
+   "name": "Eurasia Business News",
+   "title": "Stock Market Today, December 8, 2026: U.S. Stocks Edge Higher Before the Fed as Tesla's Slide Deepens",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82"
+  },
+  {
+   "name": "Regards of Wallstreet",
+   "title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+  },
+  {
+   "name": "HeyGoTrade",
+   "title": "Fed Decision Dec 9 and CPI, US Stocks This Week",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Tesla (TSLA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/tsla/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "SailPoint (SAIL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/sail/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Okta (OKTA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/okta/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CrowdStrike Holdings (CRWD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/crwd/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Charter Communications (CHTR) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/chtr/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Comcast (CMCSA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cmcsa/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "SpaceX (SPCX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/spcx/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Alphabet (GOOGL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/googl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "AutoZone (AZO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/azo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Toll Brothers (TOL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/tol/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Synopsys (SNPS) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/snps/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lululemon Athletica (LULU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/lulu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Cogent Biosciences (COGT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cogt/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Last 200 IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "IPO News: Latest News For IPOs, Recently Priced IPOs",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Accelevation Holdings Corp. final prospectus (424B4), September 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2141406/000162828026064097/accelevationllc-424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Power distribution products manufacturer Accelevation Holdings prices IPO at $18, below the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/121964"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "The IPO Buzz: Accelevation (ACCV) Prices IPO at $18 – $2 Below Range – & Stock Dips",
+   "url": "https://www.iposcoop.com/?p=39426"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Accelevation Holdings (ACCV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/accv/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Accelevation Holdings (ACCV) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/accv/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Third-quarter productivity grew 4.9% and unit labor costs fell 2.0%. Why is that combination normally good news for inflation?",
+   "options": [
+    "Firms made more per hour worked, so each unit of output cost less in wages",
+    "Workers got bigger raises, which lifts spending and lets firms raise prices",
+    "Fewer hours were worked, which shows the economy is sliding into recession",
+    "Imports hit a record, and cheaper foreign goods always pull wages lower"
+   ],
+   "answer": 0,
+   "explain": "{{labor-productivity|Productivity}} is output per hour worked. When it grows faster than pay, the wage cost of each unit made falls ({{unit-labor-costs|unit labor costs}}), so firms feel less pressure to raise prices."
+  },
+  {
+   "q": "Accelevation priced its IPO at $18, below its $20 to $24 range. What does pricing below the range usually signal?",
+   "options": [
+    "Orders were so strong that the banks could charge more than planned",
+    "Buyers would not pay the planned price, so demand for the deal was soft",
+    "The selling holders chose to keep their shares and sell none of them",
+    "The exchange set the price lower because the company had no profits"
+   ],
+   "answer": 1,
+   "explain": "An {{ipo-price-range|IPO price range}} is the banks' estimate of what buyers will pay. Pricing below it means orders were not strong enough at the planned price, so the price was cut to sell all 30 million shares."
+  },
+  {
+   "q": "The 2-year Treasury yield rose 4 basis points and utilities fell 1.00%, one of the worst sectors. Why do utility stocks tend to fall when bond yields rise?",
+   "options": [
+    "They sell power to data centers, so they fall whenever chip stocks fall",
+    "They borrow mostly in yen, so a weaker dollar raises their interest bills",
+    "Their steady dividends compete with bonds, which now pay more",
+    "They are mostly small companies, so they follow the Russell 2000"
+   ],
+   "answer": 2,
+   "explain": "Investors often own utilities for their steady dividends. When the {{treasury-yield|Treasury yield}} rises, safe bonds pay more, so the dividends look less attractive and utility prices fall."
+  },
+  {
+   "type": "short",
+   "q": "The S&P 500 rose 0.48% on Tuesday, yet the equal-weight S&P 500 fund was flat and the Russell 2000 fell 0.32%. What explains the gap?",
+   "model": "The S&P 500 is {{cap-weighting|cap-weighted}}, so the biggest companies move it most: Microsoft's 3.99% gain alone added about 17 of its 48 basis points, and software and cybersecurity names did most of the rest. The typical stock did little, as the flat {{equal-weight-index|equal-weight}} fund and the narrow 259-to-237 {{market-breadth|breadth}} show, and {{small-cap|small caps}} fell.",
+   "points": [
+    "The S&P 500 gives the biggest companies the most weight",
+    "A few large software and cyber stocks, led by Microsoft, drove the gain",
+    "The typical stock and small caps did not join in"
+   ]
+  }
+ ]
+}
