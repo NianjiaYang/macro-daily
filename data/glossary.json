@@ -2141,6 +2141,77 @@
         "use-of-proceeds",
         "lock-up"
       ]
+    },
+    "summary-of-economic-projections": {
+      "term": "Summary of Economic Projections (SEP)",
+      "category": "Central banks",
+      "firstSeen": "2026-12-09",
+      "definition": "A table the Fed publishes four times a year with each official's forecasts for growth, unemployment, inflation and the appropriate federal funds rate over the next few years. The dot plot is part of it.",
+      "why": "On December 9, 2026, the projections raised the median rate for the end of 2027 to 4.6% from 4.1% in September, which implies two more hikes, and raised the 2026 growth forecast to 2.9% from 2.3%.",
+      "chain": [
+        "Fed officials each write down where they expect the economy and rates to go.",
+        "The Fed publishes the medians, and the rate forecasts as dots.",
+        "Traders compare the new medians with the old ones and with market pricing.",
+        "A higher rate path than expected can move bond yields, the dollar and stocks even when the day's decision was no surprise."
+      ],
+      "related": [
+        "dot-plot",
+        "fomc",
+        "rate-hike"
+      ]
+    },
+    "interest-on-reserve-balances": {
+      "term": "Interest on reserve balances (IORB)",
+      "category": "Central banks",
+      "firstSeen": "2026-12-09",
+      "definition": "The interest rate the Fed pays banks on the money they keep in their accounts at the Fed. It is the Fed's main tool for keeping the federal funds rate inside its target range.",
+      "why": "When the Fed raised its target range to 4.00%–4.25% on December 9, 2026, it raised the rate on reserve balances to 4.15%, effective December 10, its implementation note says.",
+      "chain": [
+        "Banks can earn the IORB rate risk-free by leaving cash at the Fed.",
+        "So they will not lend overnight to other banks for much less than that rate.",
+        "Raising IORB pulls the federal funds rate up with it.",
+        "Higher overnight rates then pass through to other short-term borrowing costs."
+      ],
+      "related": [
+        "fomc",
+        "rate-hike",
+        "two-year-yield"
+      ]
+    },
+    "stock-buyback": {
+      "term": "Stock buyback (share repurchase)",
+      "category": "Corporate finance",
+      "firstSeen": "2026-12-09",
+      "definition": "When a company uses its cash to buy its own shares in the market, reducing the number of shares outstanding.",
+      "why": "Micron rose about 11% on December 9, 2026, after a two-year limit on buybacks tied to its CHIPS Act funding expired and its board raised its repurchase authorization to more than $35 billion, Vista Partners said. Chewy also added $1.25 billion to its buyback the same day.",
+      "chain": [
+        "A company announces or expands a buyback.",
+        "It becomes a large buyer of its own stock, adding demand.",
+        "Fewer shares outstanding means each remaining share gets a bigger slice of profit.",
+        "Investors also read it as a sign the board thinks the stock is undervalued, so the price often rises."
+      ],
+      "related": [
+        "earnings-guidance",
+        "price-target"
+      ]
+    },
+    "broken-ipo": {
+      "term": "Broken IPO",
+      "category": "Market structure",
+      "firstSeen": "2026-12-09",
+      "definition": "A new stock that trades below its IPO price, either on its first trade or later. It is the opposite of an IPO pop.",
+      "why": "vVARDIS's first trade on November 13, 2026, was $14.00, 22.22% below its $18 IPO price, and it closed its first day 8.33% below, Massive said.",
+      "chain": [
+        "Banks set the IPO price based on orders from big investors.",
+        "If those investors were reluctant, or the price was set too high, there are more sellers than buyers once trading starts.",
+        "The stock opens or falls below the IPO price.",
+        "That hurts buyers in the offering and can make the next IPOs harder to sell."
+      ],
+      "related": [
+        "ipo",
+        "ipo-pop",
+        "ipo-price-range"
+      ]
     }
   }
 }

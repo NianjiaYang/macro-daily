@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-09",
+ "weekday": "Wednesday",
+ "title": "The Fed hikes and signals two more, yet yields fall and chip stocks rally",
+ "oneLiner": "The Fed raised its target range by a quarter point to 4.00%–4.25% in a 12-0 vote, and the median official now expects two more {{rate-hike|hikes}} in 2027. Stocks fell as much as 1.4% after the decision but finished flat: the S&P 500 rose 0.01%, the Dow slipped 0.01% and the Nasdaq rose 0.16%, while the Russell 2000 gained 0.68%. Treasury yields fell instead of rising: the 2-year dropped 5 {{basis-point|basis points}} to 4.78% and the 10-year 9 basis points to 4.92%. Chip stocks jumped 3.29% as Micron rose about 11% when a limit on its share {{stock-buyback|buybacks}} expired, while Microsoft fell 3.98%. {{bitcoin|Bitcoin}} rose about 6% to about $50,000 after a Google quantum report eased fears, and existing home sales fell 6.2% to the slowest pace since 2010.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.01%",
+   "note": "50,735.17; −3.63 points",
+   "dir": "flat"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.01%",
+   "note": "7,258.07; recovered a 1.4% drop",
+   "dir": "flat",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+0.16%",
+   "note": "24,063.38",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "+0.68%",
+   "note": "2,734.85; best of the majors",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+3.29%",
+   "note": "9,228.15; memory stocks lead",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Micron",
+   "value": "+11.11%",
+   "note": "$739.08; buyback limit expired",
+   "dir": "up",
+   "term": "stock-buyback"
+  },
+  {
+   "label": "Microsoft",
+   "value": "−3.98%",
+   "note": "$457.89; gives back Tuesday's gain",
+   "dir": "down"
+  },
+  {
+   "label": "Chewy",
+   "value": "+28.25%",
+   "note": "$26.38; profit beat, bigger buyback",
+   "dir": "up"
+  },
+  {
+   "label": "AeroVironment",
+   "value": "+33.84%",
+   "note": "$140.05; raised its profit outlook",
+   "dir": "up",
+   "term": "earnings-guidance"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.92%",
+   "note": "−9 bp",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.78%",
+   "note": "−5 bp",
+   "dir": "down",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$82.01",
+   "note": "−0.34%; US stockpiles rose",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,865",
+   "note": "about +1.8% in late quotes",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $50,100–50,300",
+   "note": "about +6%",
+   "dir": "up",
+   "term": "bitcoin"
+  },
+  {
+   "label": "VIX",
+   "value": "≈ 20.6–20.7",
+   "note": "about −5% to −6%",
+   "dir": "down",
+   "term": "vix"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "The Fed & the economy",
+   "title": "A second hike, and two more pencilled in for 2027",
+   "paragraphs": [
+    "The {{fomc|Federal Open Market Committee}} raised the target range for the federal funds rate by a quarter point to 4.00%–4.25% in a 12-0 vote, its official statement says; Fox Business said it was the Fed's second {{rate-hike|hike}} this year, after one in September. The statement said \"Inflation remains elevated\" while \"Economic activity is expanding at a strong pace,\" and that the hike \"will help support a timely return of inflation to the Committee's 2 percent goal.\" The Fed also raised the rate it pays banks on their reserves to 4.15% and its discount rate to 4.25%, both from December 10 ({{interest-on-reserve-balances|interest on reserve balances}}), the implementation note says.",
+    "The bigger news was in the new {{summary-of-economic-projections|economic projections}}. The median official now sees the policy rate at 4.6% at the end of 2027, up from 4.1% in September, which implies two more quarter-point hikes; the median for 2028 rose to 4.1% from 3.9%, and the longer-run rate to 3.4% from 3.2%, the Fed's table shows. In the {{dot-plot|dot plot}}, nine officials expect two hikes next year, eight expect three and one expects cuts of half a point, Fox Business said. Officials raised their 2026 growth forecast to 2.9% from 2.3% and their 2027 {{core-inflation|core}} {{pce-inflation|PCE inflation}} forecast to 2.7% from 2.5%, and see unemployment at 4.1% this year and 4.2% next. Fox Business and Investrade said Chair Kevin Warsh did not submit a projection.",
+    "At his press conference, Warsh said the Fed \"will deliver price stability\" and that the latest PCE reading showed prices up 3.8% from a year earlier, Fox Business said; Investrade quoted him saying \"I don't believe inflation has gotten worse.\" He said he was \"not terribly focused\" on the stock market when judging financial conditions, Swingfolio said, citing CNBC. Edward Jones called it \"a hawkish hike\" ({{hawkish|hawkish}}), Fox Business said. Traders now price a 71.4% chance of another hike at the January 26–27 meeting, according to CME {{fedwatch|FedWatch}} as cited by Fox Business. Vista Partners said, citing Bloomberg, that President Trump had criticized the Fed a day earlier and said it should be lowering rates; Warsh said the Fed acts independently.",
+    "Housing kept weakening. {{existing-home-sales|Existing home sales}} fell 6.2% in November to an annual rate of 3.49 million, below the 3.65 million forecast, Investrade said; Vista Partners called it the slowest pace since 2010 and said sales were down 14.7% from a year earlier, with a median price of $409,400. Wholesale inventories rose 1.0% in October, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Equities",
+   "title": "A 1.4% drop after the decision is bought back by the close",
+   "paragraphs": [
+    "The S&P 500 rose 0.99 points to 7,258.07, the Dow fell 3.63 points to 50,735.17 and the Nasdaq rose 37.28 points, or 0.16%, to 24,063.38, AP said via Yahoo Finance (Vista Partners and Stock Market Watch agree). The day was a round trip: the S&P 500 fell as much as 1.4% after the Fed's announcement, touching 7,157.31 at about 3:20 p.m. ET, before recovering, AP and Swingfolio said. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 18.36 points, or 0.68%, to 2,734.85, the best of the major indexes, and Vista Partners said a lower Treasury yield and falling volatility helped the closing mood. The {{vix|VIX}} fell to about 20.6 to 20.7 (Swingfolio and Stock Market Watch 20.73, −5.04%; Vista Partners 20.57, −5.78%).",
+    "Below the flat headline, the market rotated. Among the 500 largest stocks, 264 rose and 234 fell ({{market-breadth|market breadth}}), and the equal-weight S&P 500 fund (RSP) rose 0.22%, Swingfolio said. Materials (+1.27%), industrials (+1.09%) and technology (+0.83%) led, while health care (−0.70%), consumer staples (−0.64%) and consumer discretionary (−0.41%) lagged, by Swingfolio's sector funds. For the week so far the S&P 500 is down 0.5%; for the year it is up 6%, AP said.",
+    "Software, Tuesday's leader, fell back. Microsoft lost 3.98% to $457.89, Stock Analysis showed; sources differ on why: Swingfolio said Forbes tied it to President Brad Smith's warning a day earlier that AI was slipping out of control, while Vista Partners pointed to criticism of a Copilot executive's remarks during a voluntary buyout program. CrowdStrike fell 4.22%, SailPoint gave back 8.59% of Tuesday's 11.12% jump, and the cybersecurity fund HACK fell 3.51%, Swingfolio and Stock Analysis showed. Cloudflare fell 7.02% to $349.60 on unverified reports of outages, which the company denied were a major incident, Investrade said. Tesla fell 4.30% to $349.02 with no company news, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Micron's buyback freedom lifts the chip index 3.29%",
+   "paragraphs": [
+    "The PHLX Semiconductor Index rose 3.29% to 9,228.15, Yahoo Finance showed. Micron rose 11.11% to $739.08, Stock Analysis showed (Swingfolio and Vista Partners say 11.13%), after a two-year limit on {{stock-buyback|share buybacks}} tied to its CHIPS Act funding expired; its board raised its repurchase authorization to more than $35 billion, Vista Partners said. Memory and storage chip stocks rose 9.70% as a group, Stock Market Watch said, and Swingfolio estimated that chipmakers added about 44 basis points to the S&P 500, enough to offset software's drag.",
+    "Nvidia rose 2.28% to $132.82, Stock Analysis showed. Its delayed {{form-10q|10-Q}} had not appeared on the SEC's EDGAR system by 4:19 p.m. ET, Swingfolio said, citing MLQ.ai. Nvidia then rose 2.25% to $135.81 in {{after-hours-trading|after-hours trading}} by 7:24 p.m. ET, Stock Analysis showed; the sources read do not say why. SpaceX rose 2.11% to $137.98, Stock Analysis showed, on the day Tuesday's brief reported that up to 797.6 million of its shares could leave their IPO {{lock-up|lock-up}}; the sources read today do not mention the unlock."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "Yields fall on a hike day and the curve flattens",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} fell 5 {{basis-point|basis points}} to 4.78%, the 10-year {{treasury-yield|Treasury yield}} fell 9 basis points to 4.92% and the 30-year fell 7 basis points to 5.31%. The gap between the 10-year and 2-year yields narrowed to 0.14 percentage point from 0.18 on Tuesday, a flatter {{yield-curve|yield curve}}. News quotes put the 10-year at about 4.937% (Investrade, Vista Partners); the official figure is used here.",
+    "A hike paired with more hikes in the forecast would usually push short-term yields up, so the fall is the day's puzzle (see \"How it all connects\"). Swingfolio said CNBC credited part of the stocks' late recovery to falling long-term yields. Lower yields also help explain why small caps, which borrow more, beat the large-cap indexes."
+   ]
+  },
+  {
+   "kicker": "Earnings",
+   "title": "Chewy and AeroVironment soar; Broadcom up and Adobe down after the bell",
+   "paragraphs": [
+    "Chewy jumped 28.25% to $26.38 after third-quarter net sales rose 8.3% to $3.38 billion and it earned $0.39 a share against a $0.19 estimate, Vista Partners and Investrade said; it also added $1.25 billion to its {{stock-buyback|buyback}}. AeroVironment, a drone maker, rose 33.84% to $140.05 after raising its fiscal 2027 profit {{earnings-guidance|outlook}} to $3.50–$3.82 a share from $3.02–$3.34, Investrade said. Synopsys rose 8.94% to $457.33 a day after its results, and Lululemon rose 3.66% to $99.64 after opening about 5% lower on its outlook cut, Swingfolio and Stock Analysis showed.",
+    "After the close, Broadcom said fiscal fourth-quarter revenue rose 97% to $35.4 billion, with AI chip revenue up 245%, guided to about $38.7 billion for the current quarter and raised its quarterly dividend 11% to $0.72, Swingfolio said, citing CNBC. Its shares, which closed up 1.39% at $316.37, rose 3.23% to $326.60 after hours by 7:24 p.m. ET, Stock Analysis showed. Adobe, which had already fallen 5.66% to $208.10 in regular trading, reported fourth-quarter revenue up 11% to $6.87 billion and guided fiscal 2027 revenue to $27.90 billion–$28.10 billion, Swingfolio said; its shares fell about 5% to 7% after hours (Stock Analysis −5.30% at 7:23 p.m. ET; Swingfolio, citing CNBC, −7.4% earlier)."
+   ]
+  },
+  {
+   "kicker": "Commodities & crypto",
+   "title": "Bitcoin reclaims $50,000; gold rises after the Fed",
+   "paragraphs": [
+    "{{bitcoin|Bitcoin}} rose about 6% to about $50,100 to $50,300 (Vista Partners $50,280.31, +6.07%; Swingfolio $50,120, +5.74%), after falling below $41,000 over the weekend, Vista Partners said. Swingfolio said CNBC tied the rise to a Google Quantum AI report that eased worries about quantum computers breaking bitcoin's encryption ({{post-quantum-cryptography|cryptography}}); Vista Partners said the paper estimated such an attack would need roughly 450 times more qubits than IBM's Condor chip. Coinbase rose 8.84% to $107.39, Stock Analysis showed.",
+    "February gold futures settled up 0.12% at $3,801.80 before the Fed decision, Investrade said, then climbed: later quotes show about $3,864 to $3,865, up about 1.8% (Vista Partners $3,864.90, +1.79%; Stock Market Watch $3,864.30, +1.77%). Sources disagree on the dollar: Investrade said the dollar index rose 0.4% to 105.15, while Swingfolio shows 104.59, down 0.15% ({{dollar-index|dollar index}}).",
+    "January {{wti|WTI}} crude settled down 0.34% at $82.01 a barrel and {{brent|Brent}} fell 1.16% to $89.70, Investrade said. US crude stockpiles rose 2.36 million barrels, against an expected rise of 817,000, and gasoline and distillate stocks rose more than expected ({{crude-inventories|crude inventories}}), Investrade said; the Strategic Petroleum Reserve fell to 267.1 million barrels, its lowest on record."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "The Fed hiked to 4.00%–4.25% and the median official now expects two more hikes in 2027",
+    "asset": "2-year Treasury yield",
+    "expected": "Rise. The 2-year yield tracks where traders expect the Fed's rate to go, so a higher path in the {{dot-plot|dot plot}} should lift it.",
+    "actual": "The 2-year yield fell 5 basis points to 4.78%, and the 10-year fell 9 basis points to 4.92%.",
+    "why": "Today's hike itself was expected: Tuesday's brief reported a roughly 95% chance priced in. Investrade quoted Warsh saying he does not believe inflation has gotten worse. Beyond that, the sources read do not explain why yields fell on the more hawkish forecast.",
+    "puzzle": true
+   },
+   {
+    "driver": "Treasury yields fell after the decision",
+    "asset": "Small-cap stocks (Russell 2000)",
+    "expected": "Rise. Smaller companies rely more on borrowing, so lower yields ease their costs and help {{small-cap|small caps}} more than large caps.",
+    "actual": "The Russell 2000 rose 0.68%, while the S&P 500 rose 0.01%.",
+    "why": "The link held. Vista Partners said the Russell 2000 was the strongest benchmark and that a lower Treasury yield helped the closing mood.",
+    "puzzle": false
+   },
+   {
+    "driver": "A two-year limit on Micron's share buybacks expired",
+    "asset": "Micron and other chip stocks",
+    "expected": "Rise. A company that can buy back its own shares becomes a big buyer of its stock, and the news signals that the board thinks the shares are good value.",
+    "actual": "Micron rose 11.11%, memory and storage chip stocks rose 9.70% and the chip index rose 3.29%.",
+    "why": "The link held. Vista Partners said Micron's board raised its buyback authorization to more than $35 billion once the CHIPS Act limit expired; the sources read tie the wider chip rally to the AI trade stabilizing rather than to Micron alone.",
+    "puzzle": false
+   },
+   {
+    "driver": "A Google Quantum AI report eased fears that quantum computers could soon break bitcoin's encryption",
+    "asset": "Bitcoin and crypto stocks",
+    "expected": "Rise. Fear of broken encryption had been weighing on bitcoin, so a report that the threat is further off removes part of that {{risk-premium|risk premium}}.",
+    "actual": "Bitcoin rose about 6% to about $50,000, Coinbase rose 8.84% and Strategy about 8%.",
+    "why": "The link held. Swingfolio said CNBC tied the rise to the Google report, and Vista Partners said the attack would need roughly 450 times more qubits than IBM's Condor chip.",
+    "puzzle": false
+   },
+   {
+    "driver": "Treasury yields fell after the decision",
+    "asset": "Gold",
+    "expected": "Rise. Gold pays no interest, so when bond yields fall, the income given up by holding gold shrinks and it becomes more attractive.",
+    "actual": "Gold futures settled up only 0.12% before the decision, then traded up about 1.8%, near $3,865, in later quotes.",
+    "why": "The link held in timing, since most of the gain came after the decision. The sources read do not tie gold's move to yields directly.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The IPO market is still quiet: since Anthropic began trading on November 19, the only new US listings are two SPACs, and Stock Analysis shows no IPOs scheduled this week or next. The newest filing is a $105 million SPAC, Judys Acquisition, Renaissance Capital said. Anthropic rose 1.43% to $118.47, Stock Analysis showed. With no new deals, IPO watch revisits two November 12 pricings last covered on November 30 and December 1: one industrial micro-cap and one medtech.",
+  "items": [
+   {
+    "company": "Modern Mining Technology Corp.",
+    "ticker": "MDRN",
+    "exchange": "NYSE American",
+    "priced": "2026-11-12",
+    "price": "$4.25",
+    "range": "fixed price",
+    "vsRange": "none",
+    "raised": "$39,999,997 (about $40 million)",
+    "about": "Modern Mining recovers gold and other valuable metals from electronic waste using its own water-based chemical process, its closing release says. Its offering circular gives its head office as Vancouver and describes a leased pilot and demonstration plant in Greenville, North Carolina. It has 3 employees, Massive said.",
+    "pricing": "This was a {{regulation-a|Regulation A+}} offering sold at a single $4.25 price rather than a marketed range. It sold 9,411,764 shares for $39,999,997: 8,894,117 in the US and 517,647 in Canada, the company said. That was more than the $30 million maximum on the cover of its March offering circular. A fixed price means there was no range to beat or miss, so the first trades are the first real test of demand.",
+    "proceeds": "All the shares were new, so the money goes to the company. The {{use-of-proceeds|use of proceeds}} section of the offering circular was not read in full in this run; the November 30 brief summarized it.",
+    "performance": "The first trade was at $6.00, 41.18% above the offering price, but the first day closed at $4.10, 3.53% below it, Massive said. The slide has continued: it fell 10.18% on Monday, 6.48% on Tuesday and 3.46% on Wednesday to $2.23, Stock Analysis showed, about 48% below the IPO price. The sources read do not explain the fall.",
+    "take": "Two weeks ago the stock was about 28% below its offering price; now it is about 48% below, so the case for caution has only grown. Buyers at the $6.00 opening print have lost more than 60%. With three employees and a pilot plant, the company is a bet on an unproven process, and a tiny {{public-float|float}} makes the price swing hard in both directions. What would change the story is evidence of commercial revenue; none has appeared in the sources read."
+   },
+   {
+    "company": "vVARDIS Holding AG",
+    "ticker": "VVVV",
+    "exchange": "NYSE",
+    "priced": "2026-11-12",
+    "price": "$18.00",
+    "range": "$21.00–$24.00",
+    "vsRange": "below",
+    "raised": "$175.0 million, before the underwriters' option",
+    "about": "vVARDIS is a dental medtech company whose Class A shares trade on the NYSE. Its revenue was $30.2 million in 2025, up 148.5%, and $28.6 million in the first half of 2026, up 214.2%, its final prospectus says.",
+    "pricing": "Its last filing before pricing set a {{ipo-price-range|range}} of $21 to $24 for 8,333,334 shares. It priced at $18, $3 below the bottom, but sold more shares, 9,722,223, for $175,000,014, the final prospectus says: an {{upsized-offering|upsized deal}} at a lower price. Pricing below the range means buyers would not pay what the company hoped, though selling more shares at $18 shows demand at that level. The banks have an {{underwriters-option|option}} on 1,458,333 more shares.",
+    "proceeds": "All the shares were sold by the company, which received $162,750,013 after underwriting discounts, before other expenses, the prospectus cover says. Its {{dual-class-shares|two share classes}} leave the co-founders with 86.9% of the votes. The {{use-of-proceeds|use of proceeds}} section was not read in full in this run.",
+    "performance": "The first trade was at $14.00, 22.22% below the IPO price, and the first day closed at $16.50, down 8.33%, Massive said: a {{broken-ipo|broken IPO}}. It has swung since: down 9.98% on Monday to $15.69, up 9.50% on Tuesday to $17.18 and up 3.08% on Wednesday to $17.71, Stock Analysis showed, 1.61% below the IPO price. The sources read do not explain the swings.",
+    "take": "The stock has almost climbed back to its $18 offer price, which suggests the cut below the range roughly found the right level for buyers, even if the company gave up a higher price. Revenue is growing very fast, which is the core of the bull case. The risks are a single main product, founders who control the vote, and daily moves of 10% in both directions this week. Watch whether it can close above $18 and hold there."
+   }
+  ],
+  "pipeline": [
+   "SPAC Judys Acquisition filed for a $105 million IPO, targeting technology, healthcare and logistics, Renaissance Capital said on December 9.",
+   "LibertyStream Infrastructure Partners set terms for a $20 million Nasdaq uplisting, Renaissance Capital said on December 8."
+  ]
+ },
+ "headlines": [
+  "Samsung Electronics agreed to buy Modexus for $267.35 a share in cash, an equity value of $14.5 billion; Modexus rose 22.70% but trades about 6% below the offer, Swingfolio said ({{takeover-premium|takeover premium}}).",
+  "Boeing sent layoff notices to about 2,500 employees, about 5% of its commercial airplane workforce, Investrade said, citing Reuters.",
+  "JPMorgan rose 0.7% after saying it expects 2027 expenses of $116 billion to $117 billion, Vista Partners said.",
+  "Navan rose 17.70% after guiding fourth-quarter revenue to $237 million–$239 million against $223.6 million expected, Swingfolio said."
+ ],
+ "watch": {
+  "when": "Thu, Dec. 10 to Fri, Dec. 11",
+  "title": "CPI, Broadcom's follow-through and a funding deadline",
+  "text": "November {{cpi|CPI}} comes out Thursday at 8:30 a.m. ET: headline inflation is expected at 3.7% a year (Investrade; Vista Partners citing Dow Jones economists; Stock Market Watch says 3.8%), and {{core-inflation|core}} at 0.2% for the month and 2.9% a year, Investrade said. Weekly {{jobless-claims|jobless claims}} come at the same time, after 181,000 last week, Swingfolio said. Broadcom and Adobe trade on their results at the open, and Costco reports Thursday, Stock Market Watch said. Government funding runs out on Friday, December 11, Stock Market Watch said. Micron reports on December 17, Vista Partners said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "Federal Reserve issues FOMC statement, December 9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "Implementation Note issued December 9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "Summary of Economic Projections, Table 1, December 9, 2026",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  },
+  {
+   "name": "Fox Business",
+   "title": "Federal Reserve raises key interest rate amid inflation concerns",
+   "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+  },
+  {
+   "name": "Yahoo Finance (AP)",
+   "title": "How major US stock indexes fared Wednesday 12/9/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 9 December 2026: S&P 500 Flat After the Fed Hike as MU.US +11.13% Offsets MSFT.US -3.98%",
+   "url": "https://swingfolio.com/daily/us/2026-12-09/afternoon"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes: Bitcoin, Gold, Micron and Chewy in Focus – December 9, 2026",
+   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 09, 2026",
+   "url": "https://investrade.com/market-review-december-09-2026/"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Wednesday, December 9, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-09"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX)",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Tesla (TSLA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/tsla/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Chewy (CHWY) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/chwy/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "AeroVironment (AVAV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/avav/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Adobe (ADBE) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/adbe/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Broadcom (AVGO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/avgo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Synopsys (SNPS) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/snps/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lululemon Athletica (LULU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/lulu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CrowdStrike Holdings (CRWD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/crwd/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Cloudflare (NET) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/net/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Coinbase Global (COIN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/coin/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "SpaceX (SPCX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/spcx/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Last 200 IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "IPO News: Latest News For IPOs, Recently Priced IPOs",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining Announces Closing of its US$40 Million Reg A Initial Public Offering (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001898722/000121390026121834/ea031280901ex99-1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining preliminary offering circular (1-A/A), March 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026022118/ea0274087-1aa2_modern.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Modern Mining Technology IPO (MDRN): price, date and first-day trading",
+   "url": "https://massive.com/quote/mdrn/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mdrn/history/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "vVARDIS Holding AG final prospectus (424B4), November 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043938/ny20076472x18_424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "vVARDIS Holding AG Form F-1/A (Amendment No. 2), November 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_f1a.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "vVARDIS Holding IPO (VVVV): price, date and first-day trading",
+   "url": "https://massive.com/quote/vvvv/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "vVARDIS Holding AG (VVVV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/vvvv/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The Fed's median projection for the policy rate at the end of 2027 rose to 4.6% from 4.1%. What does that change tell you?",
+   "options": [
+    "Officials expect to cut rates next year as inflation falls back toward 2%",
+    "Officials expect to keep rates where they are for all of next year",
+    "Officials expect about two more quarter-point hikes during next year",
+    "Officials expect the economy to shrink, so bond yields must rise"
+   ],
+   "answer": 2,
+   "explain": "The {{summary-of-economic-projections|projections}} show where officials think rates should be. Today's range has a midpoint near 4.1%; a 2027 median of 4.6% is half a point higher, which is two more quarter-point {{rate-hike|hikes}}, as the {{dot-plot|dot plot}} shows."
+  },
+  {
+   "q": "Micron rose about 11% after a two-year limit on its share buybacks expired. Why can the end of a buyback limit lift a stock?",
+   "options": [
+    "The company can now issue new shares, which raises fresh cash for its factories",
+    "The company can now buy its own shares, adding demand and signaling value",
+    "The government can now sell its stake, which ends the uncertainty over its plans",
+    "Short sellers must now return their borrowed shares to the company at once"
+   ],
+   "answer": 1,
+   "explain": "A {{stock-buyback|buyback}} means the company buys its own shares in the market. That adds a large buyer and tells investors the board thinks the stock is worth more than its price; Micron's board raised its authorization to more than $35 billion."
+  },
+  {
+   "q": "vVARDIS's first trade was 22% below its $18 IPO price. What is that kind of debut called?",
+   "options": [
+    "A broken IPO, because it trades below the price buyers paid in the offering",
+    "An IPO pop, because the price moved a long way on the very first trade",
+    "An upsized IPO, because the company sold more shares than first planned",
+    "A lock-up expiry, because early holders were free to sell on the first day"
+   ],
+   "answer": 0,
+   "explain": "A {{broken-ipo|broken IPO}} trades below its offering price, the opposite of an {{ipo-pop|IPO pop}}. vVARDIS was also {{upsized-offering|upsized}}, but that describes the share count, not the first-day trading."
+  },
+  {
+   "type": "short",
+   "q": "The Fed raised rates and signaled two more hikes in 2027, yet the 2-year Treasury yield fell 5 basis points. Why is that a puzzle, and what do the sources say?",
+   "model": "The {{two-year-yield|2-year yield}} tracks the expected path of the Fed's rate, so a higher path in the {{dot-plot|dot plot}} should have pushed it up. Today's hike itself was already priced in, and Warsh said he does not believe inflation has gotten worse, but the sources read do not fully explain why yields fell.",
+   "points": [
+    "The 2-year yield normally rises when the Fed signals more hikes",
+    "Today's hike was already expected, so only the forecast was news",
+    "The sources read do not fully explain the fall"
+   ]
+  }
+ ]
+}
