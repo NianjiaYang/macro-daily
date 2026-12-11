@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "title": "An in-line CPI can't stop a 3% rout as AI funding fears and a hawkish Fed hit stocks",
+ "oneLiner": "November {{cpi|consumer prices}} came in exactly as forecast, 3.7% higher than a year earlier with {{core-inflation|core}} at 2.9%, but stocks fell hard, and the Dow had its worst day since early November: it fell 1,586.58 points, or 3.13%, the S&P 500 lost 2.91% and the Nasdaq 3.03%, and nearly 95% of S&P 500 stocks fell. Sources blamed inflation that is still high a day after the Fed signaled two more {{rate-hike|hikes}}, and fresh worries about paying for AI after Nscale paused a data-center project tied to Anthropic. Chip stocks fell 4.69% and Nvidia 5.46%. The {{vix|VIX}} jumped 26.51% to 26.23. Treasury yields barely moved (2-year 4.78%, 10-year 4.93%), while gold fell about 2.4%, bitcoin about 5% and the dollar rose to its highest since March 2025.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−3.13%",
+   "note": "49,148.59; −1,586.58 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−2.91%",
+   "note": "7,046.57; nearly 95% of stocks fell",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−3.03%",
+   "note": "23,334.34",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−2.99%",
+   "note": "2,653.03",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−4.69%",
+   "note": "8,794.95; gives back Wednesday's rally",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−5.46%",
+   "note": "$125.57; near a 2026 low",
+   "dir": "down",
+   "term": "form-10q"
+  },
+  {
+   "label": "Caterpillar",
+   "value": "−7.77%",
+   "note": "was to power the paused Nscale site",
+   "dir": "down",
+   "term": "capital-expenditure"
+  },
+  {
+   "label": "Broadcom",
+   "value": "+1.99%",
+   "note": "$322.66; was up as much as 9% on results",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "26.23",
+   "note": "+26.51%",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.93%",
+   "note": "+1 bp",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.78%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "≈ $81.4",
+   "note": "about −0.7%",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,710",
+   "note": "about −2.3% to −2.5%",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $47,300–47,400",
+   "note": "about −5% to −6%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "≈ 105.5–105.7",
+   "note": "about +1%; highest since March 2025",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Inflation",
+   "title": "November CPI matches forecasts, but 3.7% is still high",
+   "paragraphs": [
+    "The {{cpi|Consumer Price Index}} fell 0.1% in November on a seasonally adjusted basis, after rising 0.4% in October and 0.6% in September, the Bureau of Labor Statistics said at 8:30 a.m. ET. Over the last 12 months prices rose 3.7%. {{core-inflation|Core}} prices, which leave out food and energy, rose 0.2% on the month and 2.9% over the year. Both yearly figures matched forecasts (3.7% and 2.9%, Forex Fundamentals), and CNBC said both were in line with Dow Jones estimates, so the report itself held no surprise ({{priced-in|priced in}}).",
+    "Gasoline did almost all the work: its index fell 8.6% in November and was the largest reason the overall index fell, the BLS said, and energy as a whole fell 4.6%. Over 12 months, though, energy is still up 13.9% and gasoline 22.2%. {{shelter-inflation|Shelter}} rose 0.4% on the month and 3.7% over the year, and food rose 0.5% for a second month, up 3.4% from a year earlier. Vista Partners said average domestic airfares were up 29.7% from a year earlier, which it tied to fuel costs from the war in Iran.",
+    "That is why the coverage focused on the level, not the surprise. AP stressed that prices were 3.7% higher than a year earlier, and Stock Analysis noted that 3.7% is above the Fed's 2% goal; the Fed sees one more CPI report, on January 13, before its next decision on January 27. A day after the Fed raised rates to 4.00%–4.25% and the median official pencilled in two more {{rate-hike|hikes}} for 2027, Vista Partners said futures priced about an 80% chance of another hike in January. President Trump called the policy \"INSANE\" on Truth Social, CNBC and Vista Partners said.",
+    "Weekly {{jobless-claims|jobless claims}} rose to 193,000 from 181,000, which had been the lowest since 1969, Stock Analysis said, citing the Labor Department (Investrade gives the same figures); the four-week average fell to 191,750, the lowest since June 1969, and {{continuing-claims|continuing claims}} fell to 1.66 million from 1.71 million. The labor market still looks tight, which gives the Fed no reason to back off."
+   ]
+  },
+  {
+   "kicker": "Equities",
+   "title": "The Dow's worst day since early November, and nowhere to hide",
+   "paragraphs": [
+    "The S&P 500 fell 211.50 points, or 2.91%, to 7,046.57, the Dow dropped 1,586.58 points, or 3.13%, to 49,148.59 and the Nasdaq sank 729.04 points, or 3.03%, to 23,334.34, AP said (CNBC, Swingfolio and Stock Market Watch agree). CNBC called it the Dow's worst day since November 5. The Russell 2000 index of {{small-cap|small-cap}} stocks fell 81.83 points, or 2.99%, to 2,653.03, investingLive and Swingfolio said.",
+    "The selling was everywhere ({{market-breadth|market breadth}}): nearly 95% of the stocks in the S&P 500 fell, AP said, and all eleven sectors closed sharply lower, Investrade said. Technology fell most (XLK −4.15%), followed by materials (−3.92%) and industrials (−3.63%), while consumer staples held up best at −1.62%, Swingfolio said by its sector funds ({{defensive-stocks|defensive stocks}}). Swingfolio estimated technology alone took about 137 basis points off the S&P 500, close to half of its 291 basis-point fall. Investors sold almost everything that carries risk ({{risk-off|risk-off}}).",
+    "The {{vix|VIX}} jumped 5.50 points, or 26.51%, to 26.23, from 20.73 on Wednesday, Vista Partners and Swingfolio said. Rate-sensitive stocks fell hard too: homebuilders Builders FirstSource and Lennar fell 6.7% and 4.3%, AP said, and the KBW bank fund (KBWB) fell 3% and is more than 20% below its recent high, CNBC said ({{bear-market|bear market}} territory)."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "A paused data center revives the question of who pays for AI",
+   "paragraphs": [
+    "Nscale paused construction of a West Virginia data-center campus tied to Anthropic, CNBC said, and Stock Market Watch said AI enthusiasm stalled on the news. Caterpillar, which Vista Partners said was slated to supply power to the site, fell 7.77%, Swingfolio said (CNBC's live page gives almost 8% and, in a later update, almost 6%). Nebius fell 9.87%, Swingfolio said. Vista Partners said the pause puts Anthropic's roughly $45 billion commitment in question; Anthropic fell 1.92% to $116.20, Stock Analysis showed. Elon Musk said on X that the AI debt crisis was \"Already here,\" CNBC said, and Vista Partners said the cost of insuring Oracle's debt against default ({{credit-default-swap|credit default swaps}}) now exceeds the extra yield on the average {{high-yield-bond|junk bond}}. Oracle fell 2.61% to $96.76, Stock Analysis showed.",
+    "The PHLX Semiconductor Index fell 4.69% to 8,794.95, Yahoo Finance showed, giving back Wednesday's 3.29% gain and more. Nvidia fell 5.46% to $125.57, Stock Analysis showed, and CNBC said it is near a new low for 2026. Vista Partners said its delayed {{form-10q|10-Q}} listed the loss of CEO Jensen Huang as a risk and disclosed SEC and Justice Department investigations; AP pointed to concerns that advanced AI chips are ending up in China. AMD fell 6.94% and Intel 7.42%, Swingfolio said, and Micron gave back 3.97% to $709.77 after Wednesday's 11% jump, Stock Analysis showed.",
+    "Broadcom was the exception. It rose 1.99% to $322.66 after results that AP said beat profit and revenue expectations, though it had traded as high as $345.70, about 9% above Wednesday's close, before the market turned, Stock Analysis showed; it fell 1.44% to $318.00 in {{after-hours-trading|after-hours trading}} by 7:17 p.m. ET. Adobe, which CNBC said was down 6.5% before the open on a disappointing revenue forecast, recovered to close down 1.96% at $204.02. Microsoft fell 3.56% to $441.60, a second straight drop, Stock Analysis showed."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "Bonds sit still while stocks fall",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} was unchanged at 4.78%, the 10-year {{treasury-yield|Treasury yield}} rose 1 {{basis-point|basis point}} to 4.93% and the 30-year fell 1 basis point to 5.30%. The gap between the 10-year and 2-year yields widened slightly to 0.15 percentage point from 0.14 ({{yield-curve|yield curve}}). During the day the 10-year rose as high as 4.99%, AP said (Swingfolio, citing Decrypt, says 4.97%), before easing back.",
+    "The Treasury sold $22 billion of 30-year bonds at a high yield of 5.300%, with bids worth 2.57 times the amount on offer, TreasuryDirect shows ({{treasury-auction|Treasury auction}}; {{bid-to-cover|bid-to-cover ratio}}). On a day when stocks fall 3%, investors usually buy Treasurys and push yields down, so the flat close is one of the day's puzzles (see \"How it all connects\")."
+   ]
+  },
+  {
+   "kicker": "Commodities, crypto & the dollar",
+   "title": "The dollar jumps; gold and bitcoin fall with stocks",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose about 1% to about 105.5 to 105.7 (Swingfolio, citing UPI, +1.04% to 105.74; Investrade +0.9% to about 105.5), its highest since March 2025, both said. Investrade said the euro fell more than 1% to 1.0765.",
+    "Gold fell instead of acting as a {{safe-haven|safe haven}}: February gold futures fell about 2.3% to 2.5% to about $3,710 (Swingfolio $3,710.70, −2.40%; Vista Partners $3,713.10, −2.33%; Stock Market Watch $3,708.40, −2.46%). Investrade's −1.47% to $3,745.80 disagrees with the others and is not used. {{bitcoin|Bitcoin}} fell about 5% to 6% to about $47,300 to $47,400 (Swingfolio $47,313, −5.37%; Vista Partners $47,357.06, −5.28%; investingLive $47,374, −6.06%), after topping $50,000 on Wednesday, AP said. Coinbase fell 6.33% to $100.59, Stock Analysis showed.",
+    "{{brent|Brent}} crude settled up 0.5% at $90.18, AP said (Investrade also shows $90.18). Sources differ on {{wti|WTI}}: Vista Partners put the January contract at $81.40, down $0.61 or 0.74%, and investingLive and Stock Market Watch give about $81.43 to $81.45, while Investrade's $81.91 is the outlier and is not used."
+   ]
+  },
+  {
+   "kicker": "Earnings & deals",
+   "title": "Ciena and Birkenstock sink; Costco reports after the bell",
+   "paragraphs": [
+    "Ciena fell 11.6% after quarterly profit missed expectations, AP said. Birkenstock fell 23.05% on {{earnings-guidance|guidance}} below estimates, and Coty fell 16.82% and Target 3.95% after Goldman Sachs downgrades to sell ({{analyst-downgrade|downgrades}}), Swingfolio said. Viking Therapeutics rose 15.57% on unconfirmed reports of a takeover by AbbVie, Swingfolio said, and Bristol-Myers Squibb agreed to buy Halia Therapeutics for $1.8 billion in cash, Vista Partners said.",
+    "Costco reported its quarterly results after the close; its shares, which fell 1.38% to $1,066.32 in regular trading, rose 0.35% to $1,070.05 after hours by 7:11 p.m. ET, Stock Analysis showed. The results themselves were not checked against a company release in this run, so they are not reported here."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "November CPI matched forecasts: 3.7% a year headline, 2.9% core",
+    "asset": "US stocks (S&P 500)",
+    "expected": "Little change. When data match the forecast, prices already reflect them ({{priced-in|priced in}}), so only a surprise should move markets much.",
+    "actual": "The S&P 500 fell 2.91% and the Dow 3.13%, the Dow's worst day since early November, CNBC said.",
+    "why": "The CPI was not the shock. AP stressed that 3.7% is still high a day after the Fed signaled two more hikes, Vista Partners said futures priced about an 80% chance of a January hike, and CNBC and Stock Market Watch pointed to Nscale's paused data-center project reviving worries about AI funding.",
+    "puzzle": true
+   },
+   {
+    "driver": "Nscale paused construction of a data-center campus tied to Anthropic",
+    "asset": "AI suppliers (Caterpillar, chip stocks)",
+    "expected": "Fall. Companies that sell power equipment and chips to data centers depend on that {{capital-expenditure|spending}}, so a paused project threatens their future orders.",
+    "actual": "Caterpillar fell 7.77%, the chip index 4.69%, Nvidia 5.46% and Nebius 9.87%.",
+    "why": "The link held. CNBC said Caterpillar was slated to provide natural gas power to the data center, and Stock Market Watch said AI enthusiasm stalled after the pause. Nvidia also had its own news: Vista Partners said its 10-Q disclosed SEC and Justice Department investigations.",
+    "puzzle": false
+   },
+   {
+    "driver": "Stocks fell about 3% and the VIX jumped 26.51%",
+    "asset": "10-year Treasury yield",
+    "expected": "Fall. In a {{risk-off|risk-off}} sell-off, investors usually move money into Treasurys, and higher bond prices mean lower yields.",
+    "actual": "The 10-year yield rose 1 basis point to 4.93% and the 2-year was unchanged at 4.78%; the 10-year touched about 4.97% to 4.99% during the day.",
+    "why": "The sources read do not explain this. AP said only that the 10-year yield climbed as high as 4.99% before easing back.",
+    "puzzle": true
+   },
+   {
+    "driver": "Fear spiked: the VIX rose to 26.23",
+    "asset": "Gold",
+    "expected": "Rise. Gold is a classic {{safe-haven|safe haven}} that investors buy when they are worried.",
+    "actual": "Gold futures fell about 2.3% to 2.5%, to about $3,710.",
+    "why": "The dollar index rose about 1% to its highest since March 2025, and a stronger dollar makes gold dearer for buyers using other currencies, but the sources read do not tie gold's fall to the dollar directly.",
+    "puzzle": true
+   },
+   {
+    "driver": "Broadcom reported results that beat profit and revenue expectations",
+    "asset": "Broadcom shares",
+    "expected": "Rise. Better-than-expected profit and revenue raise what investors think the company will earn.",
+    "actual": "Broadcom rose 1.99%, one of the few gainers, after trading as much as about 9% higher.",
+    "why": "The link held, but the market-wide sell-off took most of the gain away during the day; AP tied the rise to the results.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US operating company has priced an IPO since Anthropic began trading on November 19, and Stock Analysis shows no IPOs scheduled this week, next week or after. Anthropic fell 1.92% to $116.20, still 40% above its $83 IPO price, Stock Analysis showed; Vista Partners said about 303 million shares, about 21% of its {{public-float|float}}, can be sold from December 15, when a {{lock-up|lock-up}} ends. IPO watch revisits two October deals last covered on December 1 and 2: one healthcare, one industrial.",
+  "items": [
+   {
+    "company": "Aspen Neuroscience, Inc.",
+    "ticker": "ASPE",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-29",
+    "price": "$15.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "bottom",
+    "raised": "$140.6 million, before the underwriters' option",
+    "about": "Aspen Neuroscience is a clinical-stage biotech developing sasineprocel, a single-dose cell therapy for Parkinson's disease made from each patient's own skin cells, its final prospectus says. It has no product revenue: it lost $62.1 million in 2025 and $36.5 million in the first half of 2026, and held $72.4 million of cash and securities at June 30, 2026.",
+    "pricing": "It marketed shares at $15 to $17 ({{ipo-price-range|price range}}) and priced 9,375,000 shares at $15, the bottom, raising about $140.6 million, the prospectus and IPOScoop say; IPOScoop put its market value at pricing at $436.18 million. A bottom-of-range price means there was enough demand to sell the deal, but not enough to charge more. The banks have an {{underwriters-option|option}} on 1,406,250 more shares.",
+    "proceeds": "All the shares were new, so the money goes to the company: about $125.8 million after costs, or about $145.4 million if the banks use their option, the prospectus says ({{use-of-proceeds|use of proceeds}}). It plans to spend it on sasineprocel, including the ongoing Phase 1/2a ASPIRO trial and a Phase 3 trial in Parkinson's disease ({{clinical-trial-phases|trial phases}}), on research into other candidates, and on working capital.",
+    "performance": "The first trade was at $14.70, 2% below the IPO price, Massive and IPOScoop said. Sources differ on the first-day close: IPOScoop and Stock Analysis show $14.89, while Massive's last regular-session trade, used in the December 1 brief, was $13.93. It rose 4.20% to $15.14 on Wednesday, just above the IPO price, then fell 3.37% to $14.63 on Thursday, 2.47% below it, Stock Analysis showed. The sources read do not explain the moves.",
+    "take": "Since December 1, when it was about 10% below its offer price, the stock has climbed back to around $15, so the bottom-of-range price now looks close to what buyers will pay. That is a fair result for both sides, though at $14.63 it is again a {{broken-ipo|broken IPO}}, trading below its offer price. The company loses more than $60 million a year and the IPO money is what funds the Phase 3 trial, so trial news will drive the price. Watch for ASPIRO data and the end of the lock-up."
+   },
+   {
+    "company": "Amaero Inc.",
+    "ticker": "AMRO",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-15",
+    "price": "$4.25",
+    "range": "priced off ASX shares",
+    "vsRange": "none",
+    "raised": "$20.0 million, before the underwriters' option",
+    "about": "Amaero is a US producer of titanium and other heat-resistant metal powders, and makes large metal parts from powder by a pressing process called PM-HIP, its final prospectus says. It is also listed on the Australian Securities Exchange. Revenue was $6.3 million in 2025 and $7.4 million in the first half of 2026, with net losses of $18.4 million and $13.4 million.",
+    "pricing": "Because its shares already trade on the Australian Securities Exchange, it set no range; the price was about a 1.8% discount to its last Australian close, Finance News Network said. Its October 8 draft offered 3,883,496 shares, when the Australian price was worth about $5.15 a share; the final prospectus, dated October 14, sold 4,705,883 shares at $4.25, for about $20.0 million. Selling more shares at a lower price for the same sum suggests buyers pushed back on price.",
+    "proceeds": "All the shares were sold by the company, which expects about $15.7 million after costs, or about $18.5 million if the banks use their option on 705,882 more shares. Up to about $10 million will buy equipment over the next 12 months, and the rest goes to working capital, operating costs and research, the prospectus says.",
+    "performance": "The first trade was at $4.10, 3.53% below the IPO price, and the first day ended at $4.50, up 5.88%, Massive said. It fell 0.71% to $5.60 on Wednesday and rose 3.57% to $5.80 on Thursday, a day when the Russell 2000 fell 2.99%, Stock Analysis showed: about 36.5% above the IPO price. The sources read do not explain Thursday's gain.",
+    "take": "The deal still looks priced in buyers' favor: the company accepted a lower price than its Australian shares implied, and IPO buyers are up more than a third. Holding up on a day of heavy selling is a good sign, but with a small {{public-float|float}}, one day's move says little. The business still loses more than it sells, so the test is whether the new equipment turns growth into profit."
+   }
+  ],
+  "pipeline": [
+   "Tracx Logis set terms for a $20 million IPO at $18 to $22 a share, listed by IPOScoop for the week of December 7, but Massive shows it has not priced.",
+   "Primagrove set terms for a $30.5 million IPO at $4 to $6 a share, listed by IPOScoop for the week of December 21.",
+   "SPAC Judys Acquisition filed on December 9 to sell 10,500,000 units at $10, Stock Analysis shows."
+  ]
+ },
+ "headlines": [
+  "Apple fell 3.08%, Swingfolio said, and lost more than $100 billion in market value, Vista Partners said.",
+  "Skydance shares rose about 8% on an exclusive partnership with James Cameron's Lightstorm, Vista Partners said.",
+  "The Treasury sold $22 billion of 30-year bonds at 5.300%, and four-week bills at a 4.105% discount rate, TreasuryDirect shows.",
+  "Microsoft fell for a second day, down 3.56% to $441.60, Stock Analysis showed; the sources read give no reason."
+ ],
+ "watch": {
+  "when": "Fri, Dec. 11 to Thu, Dec. 17",
+  "title": "A funding deadline, Oracle, PPI and Anthropic's unlock",
+  "text": "Government funding runs out on Friday, December 11, Stock Market Watch said; no source read says whether Congress has a deal. Oracle reports on Monday, December 14, Stock Market Watch said. On Tuesday, December 15, November {{ppi|producer prices}} come out at 8:30 a.m. ET, Swingfolio said and up to about 303 million Anthropic shares leave their {{lock-up|lock-up}}, Vista Partners said. Retail sales follow on Wednesday, and Micron, Nike and Accenture report on Thursday, December 17, Stock Market Watch said. The next CPI report is on January 13, before the Fed's decision on January 27."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "Bureau of Labor Statistics",
+   "title": "Consumer Price Index Summary - 2026 M11 Results",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+   "name": "TreasuryDirect",
+   "title": "Auctioned securities, last 7 days (JSON)",
+   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=7"
+  },
+  {
+   "name": "AP via WSVN",
+   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "url": "https://wsvn.com/news/us-world/us-stocks-tumble-inflation-worries/"
+  },
+  {
+   "name": "CNBC",
+   "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Stock Market Today, December 10, 2026: Dow Falls 1,587 Points as Sticky CPI, a Hawkish Fed and AI Funding Worries Rattle Wall Street",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "S&P 500 -2.91% on AI data center pause and CPI",
+   "url": "https://swingfolio.com/daily/us/2026-12-10/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 10, 2026",
+   "url": "https://investrade.com/market-review-december-10-2026/"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Thursday, December 10, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-10"
+  },
+  {
+   "name": "investingLive",
+   "title": "Broad selloff in US stocks and other asset classes as markets digest higher rates",
+   "url": "https://investinglive.com/stocks/broad-selloff-in-stocks-and-other-asset-classes-as-market-digest-higher-rates/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "US inflation holds at 3.7% in November as gasoline prices fall",
+   "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "US jobless claims rise from 181,000 to 193,000",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-10-2026/"
+  },
+  {
+   "name": "Forex Fundamentals",
+   "title": "US Inflation Rate (CPI) 10 December 2026: 3.7% vs 3.7% Forecast",
+   "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10"
+  },
+  {
+   "name": "Forex Fundamentals",
+   "title": "US Core Inflation Rate (Core CPI) 10 December 2026: 2.9% vs 2.9% Forecast",
+   "url": "https://forexfundamentals.com/economic-calendar/us-core-cpi/2026-12-10"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX)",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Broadcom (AVGO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/avgo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Broadcom (AVGO) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/avgo/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Adobe (ADBE) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/adbe/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Oracle (ORCL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/orcl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Costco Wholesale (COST) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cost/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Costco Wholesale (COST) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/cost/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Coinbase Global (COIN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/coin/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Filings",
+   "url": "https://stockanalysis.com/ipos/filings/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "IPO Calendar",
+   "url": "https://www.iposcoop.com/ipo-calendar/"
+  },
+  {
+   "name": "Massive",
+   "title": "Tracx Logis IPO (TRCX): price, date and first-day trading",
+   "url": "https://massive.com/quote/trcx/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Aspen Neuroscience final prospectus (424B4), October 29, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526441782/elevation_424b4.htm"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "The IPO Buzz: Aspen Neuroscience (ASPE) Prices IPO at $15 – Low End",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-aspen-neuroscience-prices-ipo-at-15-low-end/"
+  },
+  {
+   "name": "Massive",
+   "title": "Aspen Neuroscience IPO (ASPE): price, date and first-day trading",
+   "url": "https://massive.com/quote/ASPE/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Aspen Neuroscience (ASPE) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/aspe/history/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Amaero Inc. final prospectus (424B4), October 14, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002141616/000119312526422334/project_alchemy_-_424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Amaero Inc. preliminary prospectus, October 8, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002141616/000119312526417950/ck0002141616-20261008.htm"
+  },
+  {
+   "name": "Finance News Network",
+   "title": "Amaero Inc. Prices U.S. Initial Public Offering at US$4.25 Per Share",
+   "url": "https://www.finnewsnetwork.com.au/archives/finance_news_network5933337.html"
+  },
+  {
+   "name": "Massive",
+   "title": "Amaero IPO (AMRO): price, date and first-day trading",
+   "url": "https://massive.com/quote/AMRO/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Amaero (AMRO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/amro/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "November CPI matched forecasts exactly (3.7% headline, 2.9% core). Why does an in-line report usually move markets little?",
+   "options": [
+    "Inflation data matter to traders only in months when the Fed holds a meeting",
+    "Prices already reflect the forecast, so only a surprise changes the outlook",
+    "Traders now ignore the CPI and watch only the PCE index the Fed targets",
+    "An in-line report forces the Fed to leave rates where they are next month"
+   ],
+   "answer": 1,
+   "explain": "Markets trade on expectations, so a forecast that comes true is already {{priced-in|priced in}}. That is why the sources looked elsewhere for today's 3% fall: inflation still high after Wednesday's {{rate-hike|hike}}, and AI funding worries."
+  },
+  {
+   "q": "Fear jumped (the VIX rose 26.51%), yet gold fell about 2.4% while the dollar index hit its highest since March 2025. Which textbook link fits gold's fall?",
+   "options": [
+    "Higher fear cuts demand for safe havens such as gold and Treasury bonds",
+    "A stronger dollar makes gold cheaper for buyers using other currencies",
+    "A stronger dollar makes gold dearer for buyers using other currencies",
+    "Gold usually falls on days when the Treasury sells new 30-year bonds"
+   ],
+   "answer": 2,
+   "explain": "Gold is priced in dollars, so a rising {{dollar-index|dollar}} raises its cost abroad and can cut demand. Fear normally lifts a {{safe-haven|safe haven}} like gold, which is why the day was a puzzle; the sources read do not confirm the dollar as the cause."
+  },
+  {
+   "q": "Vista Partners said the cost of insuring Oracle's debt against default now exceeds the extra yield on the average junk bond. What does a rising cost of that insurance signal?",
+   "options": [
+    "Investors expect Oracle to buy back much more of its own stock this year",
+    "Investors expect Oracle's existing bonds to pay lower interest from now on",
+    "Investors expect Oracle's share count to rise after a new stock offering",
+    "Investors see a higher chance that Oracle fails to repay what it borrowed"
+   ],
+   "answer": 3,
+   "explain": "A {{credit-default-swap|credit default swap}} pays out if a borrower defaults, so its price rises when investors think default is more likely. Comparing it with {{high-yield-bond|junk bond}} spreads shows the market now treats Oracle's debt as riskier than the average junk issuer's."
+  },
+  {
+   "type": "short",
+   "q": "Stocks fell about 3% on a day when CPI matched forecasts. What do the sources say drove the sell-off, and why was the CPI itself not the main shock?",
+   "model": "The CPI matched forecasts, so it was already {{priced-in|priced in}}; what mattered was that 3.7% inflation is still high a day after the Fed signaled two more {{rate-hike|hikes}}, with futures pricing about an 80% chance of a January hike. On top of that, Nscale paused a data-center project tied to Anthropic, reviving worries about paying for AI and hitting chip stocks and suppliers like Caterpillar.",
+   "points": [
+    "The CPI was in line, so it held no surprise",
+    "Inflation still high after a hawkish Fed kept hike fears alive",
+    "Nscale's paused data center revived AI funding worries"
+   ]
+  }
+ ]
+}

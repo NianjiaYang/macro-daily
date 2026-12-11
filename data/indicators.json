@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:00-06:00",
+ "updated": "2026-12-10T18:19-06:00",
  "problems": [
   "hy-oas: skipped (no FRED key)"
  ],
@@ -17,10 +17,6 @@
    "source": "New York Fed",
    "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "history": [
-    [
-     "2025-12-04",
-     3.89
-    ],
     [
      "2025-12-05",
      3.89
@@ -1032,10 +1028,14 @@
     [
      "2026-12-08",
      3.89
+    ],
+    [
+     "2026-12-09",
+     3.89
     ]
    ],
    "value": 3.89,
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "change": 0.0,
    "stale": false
   },
@@ -1053,10 +1053,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-04",
-     3.52
-    ],
     [
      "2025-12-05",
      3.56
@@ -2068,11 +2064,15 @@
     [
      "2026-12-09",
      4.78
+    ],
+    [
+     "2026-12-10",
+     4.78
     ]
    ],
    "value": 4.78,
-   "asOf": "2026-12-09",
-   "change": -0.05,
+   "asOf": "2026-12-10",
+   "change": 0.0,
    "stale": false
   },
   {
@@ -2089,10 +2089,6 @@
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-04",
-     4.11
-    ],
     [
      "2025-12-05",
      4.14
@@ -3104,11 +3100,15 @@
     [
      "2026-12-09",
      4.92
+    ],
+    [
+     "2026-12-10",
+     4.93
     ]
    ],
-   "value": 4.92,
-   "asOf": "2026-12-09",
-   "change": -0.09,
+   "value": 4.93,
+   "asOf": "2026-12-10",
+   "change": 0.01,
    "stale": false
   },
   {
@@ -3125,10 +3125,6 @@
    "source": "Bureau of Labor Statistics",
    "sourceUrl": "https://www.bls.gov/cpi/",
    "history": [
-    [
-     "2025-08-01",
-     2.92
-    ],
     [
      "2025-09-01",
      3.01
@@ -3176,11 +3172,15 @@
     [
      "2026-09-01",
      3.74
+    ],
+    [
+     "2026-11-01",
+     3.68
     ]
    ],
-   "value": 3.74,
-   "asOf": "2026-09-01",
-   "change": 0.34,
+   "value": 3.68,
+   "asOf": "2026-11-01",
+   "change": -0.06,
    "stale": false
   }
  ]
