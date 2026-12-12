@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-11",
+ "weekday": "Friday",
+ "title": "Chips bounce and oil sinks 6%, but stocks still lose 3% on the week as Fed officials talk up more hikes",
+ "oneLiner": "Stocks steadied after Thursday's rout: the Nasdaq rose 1.09% and the S&P 500 0.28%, while the Dow slipped 0.31%, as chip stocks bounced 4.24% led by Broadcom's 8.72% gain. Oil fell about 6% after a House vote to curb the Iran war and Benjamin Netanyahu's ouster as Israel's prime minister eased fears for supply, which sent airlines up as much as 10.81% and energy stocks down 4.81%. Four Fed officials said inflation is still too high and more {{rate-hike|hikes}} may be needed, yet Treasury yields fell (2-year 4.74%, 10-year 4.88%). For the week, the S&P 500 lost 3.2%, the Dow 3.5% and the Russell 2000 4.6%. AI cloud operators ({{neocloud|neoclouds}}) fell a second day, and GameStop sank 17.56% after filing to sell up to 600 million new shares.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.31%",
+   "note": "48,993.88; −3.5% for the week",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.28%",
+   "note": "7,066.17; −3.2% for the week",
+   "dir": "up",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+1.09%",
+   "note": "23,587.96; −2.5% for the week",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−0.26%",
+   "note": "2,646.16; −4.6% for the week",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+4.24%",
+   "note": "9,167.84; after −4.69% Thursday",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Broadcom",
+   "value": "+8.72%",
+   "note": "$350.80; AI chip sales up 245%",
+   "dir": "up"
+  },
+  {
+   "label": "Nvidia",
+   "value": "+1.56%",
+   "note": "$127.53; touched a 52-week low first",
+   "dir": "up"
+  },
+  {
+   "label": "United Airlines",
+   "value": "+10.81%",
+   "note": "$113.19; cheaper fuel",
+   "dir": "up"
+  },
+  {
+   "label": "Energy (XLE)",
+   "value": "−4.81%",
+   "note": "worst sector as oil fell",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "≈ 23.3",
+   "note": "about −11%; 23.25 to 23.31",
+   "dir": "down",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.88%",
+   "note": "−5 bp; −13 bp for the week",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.74%",
+   "note": "−4 bp",
+   "dir": "down",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$77.20",
+   "note": "−5.75% at settlement",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,744–3,754",
+   "note": "about flat; −0.06% to +0.21%",
+   "dir": "flat",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "≈ $46,600–46,750",
+   "note": "about −0.3% to −1.5%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "105.49",
+   "note": "−0.17%; still up for the week",
+   "dir": "down",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A narrow bounce after Thursday's rout, and a second losing week",
+   "paragraphs": [
+    "The S&P 500 rose 19.60 points, or 0.28%, to 7,066.17 and the Nasdaq rose 253.62 points, or 1.09%, to 23,587.96, while the Dow fell 154.71 points, or 0.31%, to 48,993.88, AP said (investingLive, Swingfolio, Stock Market Watch and Vista Partners give the same closes). The Russell 2000 index of {{small-cap|small-cap}} stocks fell 6.87 points, or 0.26%, to 2,646.16. AP said easing oil prices and steadier AI data-center stocks helped the market hold firmer after Thursday's 2.9% fall in the S&P 500.",
+    "The bounce was narrow ({{market-breadth|market breadth}}): among the S&P 500's stocks, 234 rose and 265 fell, Swingfolio said, and Vista Partners noted that the Russell 2000 and the Dow lagged. The S&P 500 was up as much as 1.04%, at 7,119.84, near 11:30 a.m. ET, then gave back most of that gain, Swingfolio said; Investrade said stocks were higher in the morning before \"a parade of Fed speakers\" talked up inflation and rate hikes. Communication services (XLC +1.32%) and technology (XLK +1.21%) were the best sectors, and energy (XLE −4.81%) and utilities (XLU −2.50%) the worst, Swingfolio said by its sector funds. Meta rose 5.85% to $687.34 after JPMorgan named it one of its top internet picks for 2027, Swingfolio and Vista Partners said. The {{vix|VIX}} fell about 11%, to 23.25 by Swingfolio's and Stock Market Watch's figure (−11.36%) and 23.31 by Vista Partners'.",
+    "It was still a bad week. The S&P 500 fell 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the Russell 2000 4.6%, AP said; Swingfolio, citing CNBC, said it was the second straight weekly fall for the S&P 500 and the Dow. For the year the S&P 500 is up 3.2% and the Russell 2000 6.6%, AP said. Investrade noted that the S&P 500 entered December after four straight monthly losses, its longest losing streak since 2011."
+   ]
+  },
+  {
+   "kicker": "The Fed",
+   "title": "Four Fed officials say inflation is not beaten and more hikes may come",
+   "paragraphs": [
+    "The Fed's quiet period after Wednesday's hike ended ({{fed-blackout|blackout period}}), and four officials kept the focus on inflation, investingLive said. Chicago Fed President Austan Goolsbee said \"At best inflation progress has stalled out,\" Swingfolio said, citing CNBC; Investrade said he warned the Fed may already be late. Governor Lisa Cook said the hikes so far have not been \"enough\" and that at least two or three more are in order, and that her biggest fear is {{inflation-expectations|inflation expectations}} becoming unanchored, though she sees no sign of that yet, investingLive said.",
+    "Governor Christopher Waller said he backed a quarter-point hike rather than a half point because the {{dot-plot|dot plot}} sent an \"appropriately hawkish\" signal, and that monthly job growth of 0 to 50,000 could be the new normal, investingLive said. Richmond Fed President Tom Barkin said businesses face cost pressures across many industries and intend to pass them on to customers ({{cost-pass-through|cost pass-through}}), which he expects to show up early next year, but he favors a gradual approach and is watching whether the stock sell-off changes what consumers spend, investingLive said. Goolsbee named {{services-inflation|services prices}} as his biggest concern.",
+    "Traders price about a 71% chance of another hike in January, Investrade said; investingLive put it at 80%, with a 50% chance for March. Neither names the tool used, so the brief gives both."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Broadcom leads a chip rebound, but AI cloud operators keep falling",
+   "paragraphs": [
+    "The PHLX Semiconductor Index rose 372.89 points, or 4.24%, to 9,167.84, Yahoo Finance showed, after losing 4.69% on Thursday. Broadcom rose 8.72% to $350.80, a fourth straight gain, after its fourth-quarter AI chip sales rose 245% to $22.3 billion, Swingfolio said, citing CNBC. Micron rose 6.62% to $756.75 and Nvidia 1.56% to $127.53, Stock Analysis showed, though Nvidia first touched a 52-week low of $123.88, Swingfolio said, and is still down more than 8% for the week, investingLive said. Swingfolio estimated that Broadcom, Micron and Nvidia together added about 41 basis points to the S&P 500, more than its whole 28 basis-point gain.",
+    "The rebound left out the companies that rent AI computing power ({{neocloud|neoclouds}}). CoreWeave fell 7.24% and Nebius 6.58%, a second day of losses after Nscale paused a data center linked to Anthropic, Swingfolio said, citing CNBC, and IREN fell 12.23%. Dell fell 8.85% on its exposure to Nscale, Swingfolio said, citing Reuters. Investrade said higher interest rates make financing more expensive for these companies, which borrow heavily to build data centers ({{capital-expenditure|capital spending}}).",
+    "Anthropic rose 4.68% to $121.64 on heavy volume of about 137.6 million shares, Stock Analysis showed, three days before up to 303 million of its shares leave their {{lock-up|lock-up}} (see IPO watch)."
+   ]
+  },
+  {
+   "kicker": "Oil & energy",
+   "title": "Oil drops about 6% as war fears ease; airlines soar and energy stocks sink",
+   "paragraphs": [
+    "January {{wti|WTI}} crude fell $4.71, or 5.75%, to settle at $77.20 a barrel, and {{brent|Brent}} fell $5.41, or 6%, to $84.77, its lowest since August, Investrade said; AP said Brent touched a four-month low. Late quotes put WTI at about $76.93 to $77.01 (Stock Market Watch, Vista Partners, Swingfolio, investingLive), and Vista Partners had Brent near $82, which disagrees with Investrade's settlement.",
+    "Two political events cut the {{risk-premium|risk premium}} built into oil prices, Investrade and investingLive said: the US House voted 213–208 for a measure to curb the war with Iran, and Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. Vista Partners also pointed to more tanker traffic through the Strait of Hormuz and to demand worries after the stock sell-off. The International Energy Agency still expects an {{oil-surplus|oil surplus}} in 2027 but cut its estimate by more than a third, Investrade said.",
+    "Cheaper oil split the stock market in two. Fuel is a major cost for airlines, investingLive said, and United Airlines rose 10.81% to $113.19, American 9.31%, Southwest 6.84% and Delta 6.76%. Oil producers earn less per barrel, and Exxon Mobil fell 5.26% to $152.54, Chevron 5.53% and ConocoPhillips 5.05%, Swingfolio and Stock Analysis showed."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "Yields fall despite the hawkish talk",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} fell 4 {{basis-point|basis points}} to 4.74%, the 10-year {{treasury-yield|Treasury yield}} fell 5 basis points to 4.88% and the 30-year fell 4 basis points to 5.26%. The gap between the 10-year and 2-year yields narrowed to 0.14 percentage point from 0.15 ({{yield-curve|yield curve}}). For the week the 10-year fell 13 basis points, from 5.01% on December 4, and the 2-year fell 5 basis points, from 4.79%. News quotes differ slightly (Investrade's 10-year 4.882%, investingLive's 4.8971%); the official figures are used here.",
+    "Fed officials calling for more hikes would usually push short-term yields up, so the fall is the day's puzzle (see \"How it all connects\"). investingLive said cheaper oil took some pressure off longer-term yields, and that the 2-year's smaller fall fits a Fed still talking about more tightening."
+   ]
+  },
+  {
+   "kicker": "Gold, crypto & the dollar",
+   "title": "The dollar dips but keeps its weekly winning streak; bitcoin sits out the rebound",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} fell 0.17% to 105.49, Swingfolio said, and investingLive said the dollar was lower against all seven major currencies on its late screen; the euro was about 1.0783 to 1.0785 (investingLive, Investrade). Even so, Investrade said the dollar index rose for a seventh straight week (the same page also says eighth) after touching its highest since March 2025 earlier in the week, helped by expectations of higher US interest rates.",
+    "Sources disagree on gold's direction, so it is shown as about flat: February gold futures settled down $2.10, or 0.06%, at $3,743.70, Investrade said, after a one-week low earlier in the session, while later quotes show small gains (Stock Market Watch $3,753.50, +0.21%; Vista Partners $3,747.70, +0.05%). investingLive's spot price rose 1.27% to $3,730.05, which it tied to a softer dollar and lower yields. {{bitcoin|Bitcoin}} slipped to about $46,600 to $46,750 (Swingfolio $46,679, −1.37%; Vista Partners $46,632.38, −1.47%; investingLive $46,751, −0.26%), and Strategy fell 6.48%, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Companies & Washington",
+   "title": "GameStop and RH plunge; a funding bill moves toward a vote",
+   "paragraphs": [
+    "GameStop fell 17.56% after filing to sell up to 600 million new shares ({{at-the-market-offering|at-the-market offering}}), Swingfolio said, citing CNBC; Investrade said it plans to use the money for general purposes including a proposed eBay acquisition. RH fell 22.61% to $64.46 after cutting its fourth-quarter revenue growth outlook to 7% to 9% from 16.1% to 21.2%, Swingfolio said, citing CNBC. Principal Financial fell 8.63%, a third straight drop, after a multiday outage of its 401(k) website, Swingfolio said. Airbnb rose 3.01% after JPMorgan {{analyst-upgrade|upgraded}} it to overweight.",
+    "Costco fell 1.64% to $1,048.88, Stock Analysis showed, even though its first-quarter profit of $5.66 a share beat the $4.95 estimate, Investrade said; Investrade added that the figure included a 26-cent benefit from tariff refunds, which makes the beat smaller than it looks.",
+    "In Washington, the Senate cleared a procedural vote on a {{continuing-resolution|stopgap funding bill}} that the House passed 344–74 on Wednesday; it would fund most agencies at roughly fiscal 2026 levels through March 19, 2027, investingLive said. A final Senate vote and President Trump's signature were needed before the midnight ET deadline; no source read confirms the outcome."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Oil fell about 6% (WTI settled at $77.20) as war fears eased",
+    "asset": "Airline stocks",
+    "expected": "Rise. Jet fuel is one of an airline's biggest costs, so cheaper oil should raise expected profits.",
+    "actual": "United Airlines rose 10.81%, American 9.31%, Southwest 6.84% and Delta 6.76%.",
+    "why": "The link held. Swingfolio tied United's gain to the fall in crude, and investingLive said fuel is a major operating cost, so a lasting drop can ease pressure on margins.",
+    "puzzle": false
+   },
+   {
+    "driver": "Oil fell about 6%",
+    "asset": "Energy stocks",
+    "expected": "Fall. Oil producers earn less on each barrel when prices drop.",
+    "actual": "The energy sector fund fell 4.81%, the worst sector; Exxon Mobil fell 5.26% and Chevron 5.53%.",
+    "why": "The link held. Swingfolio said energy stocks dropped with crude, and Investrade said oil producers and oilfield-service names led the slide.",
+    "puzzle": false
+   },
+   {
+    "driver": "Four Fed officials said inflation is not beaten and more hikes may be needed",
+    "asset": "2-year Treasury yield",
+    "expected": "Rise. The 2-year yield tracks where traders expect the Fed's rate to go, so {{hawkish|hawkish}} talk should push it up.",
+    "actual": "The 2-year yield fell 4 basis points to 4.74%, and the 10-year fell 5 basis points to 4.88%.",
+    "why": "The sources read explain only part of it: investingLive said cheaper oil eased pressure on longer-term yields and that the 2-year fell less, which fits a Fed still talking about tightening. They do not explain why the 2-year fell at all.",
+    "puzzle": true
+   },
+   {
+    "driver": "Broadcom's AI chip sales rose 245% to $22.3 billion",
+    "asset": "Chip stocks (SOX)",
+    "expected": "Rise. Strong sales at one big chipmaker suggest AI spending on chips is holding up, which helps the whole group.",
+    "actual": "Broadcom rose 8.72%, Micron 6.62% and the chip index 4.24%, recovering most of Thursday's 4.69% fall.",
+    "why": "The link held, helped by the bounce after Thursday's sell-off: Trading Economics said chipmakers rebounded from the previous session's rout and that Broadcom extended gains after strong results.",
+    "puzzle": false
+   },
+   {
+    "driver": "The Nasdaq rose 1.09% while the dollar and Treasury yields fell",
+    "asset": "Bitcoin",
+    "expected": "Rise. Bitcoin often moves with risky tech stocks, and a weaker dollar and lower yields usually help it too.",
+    "actual": "Bitcoin slipped about 0.3% to 1.5%, to about $46,600 to $46,750, and Strategy fell 6.48%.",
+    "why": "The sources read do not explain this. investingLive noted only that bitcoin sat out the Nasdaq rebound even as the dollar and yields moved lower.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US operating company has priced an IPO since Anthropic began trading on November 19; the only deals since were two blank-check companies on December 2 and 4, and Stock Analysis shows no IPOs scheduled this week or next. Anthropic rose 4.68% to $121.64, 46.55% above its $83 IPO price, Stock Analysis showed. On December 15, up to 303 million of its shares, 174 million Class A and 129 million Class N, become free to sell as a {{lock-up|lock-up}} ends, worth about $26.9 billion at recent prices, Crypto Briefing said. IPO watch revisits two healthcare deals last covered on December 2, both of which rose on heavy volume today.",
+  "items": [
+   {
+    "company": "Lycia Therapeutics, Inc.",
+    "ticker": "LYCA",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-22",
+    "price": "$18.00",
+    "range": "$16.00–$18.00",
+    "vsRange": "top",
+    "raised": "$317.5 million, before the underwriters' option",
+    "about": "Lycia is a South San Francisco biotech developing drugs designed to destroy disease-causing proteins outside cells, for autoimmune, inflammatory and allergic diseases, Renaissance Capital and its prospectus say. Its lead drug, LCA-0061, targets IgE, the antibody behind allergies, and is in a Phase 1 trial that includes patients with food allergy. It has no product sales: it lost $36.5 million in 2025 and $19.2 million in the first half of 2026, and $12.2 million in the third quarter.",
+    "pricing": "It priced 17,640,000 shares at $18, the top of its $16 to $18 {{ipo-price-range|range}}, after planning to sell 14.7 million, so the deal was 27% bigger than planned at the midpoint ({{upsized-offering|upsized}}), Renaissance Capital said, which put its fully diluted market value at $1.1 billion. Selling more shares at the top price means buyers wanted more stock than the company first offered. The banks had an {{underwriters-option|option}} on 2,646,000 more shares; the company later reported about $335.0 million of net IPO proceeds and $365.2 million gross, which matches the prospectus's figure if that option was used in full.",
+    "proceeds": "All the shares were new, so the money goes to the company: about $290.7 million after costs before the option, the prospectus says ({{use-of-proceeds|use of proceeds}}). It plans about $80 million for LCA-0061, $70 million for LCA-0062 and $90 million for LCA-0321, its Graves' disease drug, each through a planned Phase 2 trial ({{clinical-trial-phases|trial phases}}), with the rest for research and general purposes. In its third-quarter report it extended its expected cash runway to into 2030, from the second half of 2029 in the prospectus.",
+    "performance": "The first trade was at $28.55, 58.61% above the IPO price, and the first day ended at $29.56, up 64.22%, Massive said. It rose 5.18% to $40.81 on Thursday and 5.83% to $43.19 on Friday, Stock Analysis showed: 139.94% above the IPO price. Friday's volume was about 3.5 million shares, against about 295,000 on Thursday. The sources read do not explain the rise or the jump in volume.",
+    "take": "This deal was priced for buyers: a stock that is up 140% in seven weeks means Lycia left a lot of money on the table, though the upsized raise and the full option still funded it into 2030. The price now rests on early data, with all three drugs still before their planned Phase 2 trials, so a disappointing readout could cut it sharply. A sudden surge in volume with no news to explain it is worth watching too. The {{lock-up|lock-up}} ends 180 days after the October 22 prospectus, around April 2027."
+   },
+   {
+    "company": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX",
+    "exchange": "Nasdaq",
+    "priced": "2026-10-29",
+    "price": "$16.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "within",
+    "raised": "$168.9 million, before the underwriters' option",
+    "about": "Bambusa is a Boston biotech developing long-acting antibodies that block two disease signals at once, for immune and inflammatory diseases, its prospectus says. Its lead drug, BBT001, targets two pathways behind inflammation and itch in atopic dermatitis (eczema), and both lead drugs came from a Chinese subsidiary of BioNTech. It has no revenue from product sales; it lost $41.1 million in 2025 and $22.4 million in the first half of 2026.",
+    "pricing": "It sold 10,555,555 shares at $16, the midpoint of its $15 to $17 {{ipo-price-range|range}}, raising about $168.9 million before the banks' {{underwriters-option|option}} on 1,583,333 more shares, the prospectus and Massive say. A midpoint price means demand was solid but not strong enough for the company to charge more.",
+    "proceeds": "All the shares were new, so the money goes to the company: about $152.4 million after costs, the prospectus says. About $90 million goes to BBT001, including a planned Phase 2b eczema trial, and about $40 million to BBT002, including a planned Phase 2b trial in a respiratory disease, with the rest for other research. It expects its cash to last into late 2028.",
+    "performance": "It fell on its first day, closing at $14.99, 6.31% below the IPO price, Stock Analysis's data imply (its November 2 row shows a 6.74% rise to $16.00), and the December 2 brief reported a first trade 7% below the offer. It has since recovered: it rose 1.45% to $17.46 on Thursday and 2.46% to $17.89 on Friday, 11.81% above the IPO price, on about 1.4 million shares against about 179,000 on Thursday, Stock Analysis showed. The sources read do not explain the moves.",
+    "take": "Priced about right: a small first-day loss followed by a steady climb to about 12% above the offer price is what a fairly priced deal looks like, and buyers who held are now ahead. Its value still depends on early-stage drugs bought from another company, whose Phase 2b trials have yet to start, so trial news will drive the price. As with Lycia, today's jump in volume has no explanation in the sources read. The {{lock-up|lock-up}} ends 180 days after the October 29 prospectus, around late April 2027."
+   }
+  ],
+  "pipeline": [
+   "Primagrove set terms for a $30.5 million IPO at $4 to $6 a share, listed by IPOScoop for the week of December 21.",
+   "RegenLab USA, a Jersey City maker of devices that prepare platelet-rich plasma, set terms on October 27 for an $18 million Nasdaq IPO at $6 to $8 a share, Renaissance Capital said; it had $54 million of revenue in the 12 months to June 2026 and has not appeared among priced deals on Stock Analysis."
+  ]
+ },
+ "headlines": [
+  "Meta rose 5.85% to $687.34 after JPMorgan named it a top internet pick for 2027, Swingfolio and Stock Analysis showed.",
+  "Costco beat profit forecasts ($5.66 a share vs. a $4.95 estimate, Investrade) but its shares fell 1.64%.",
+  "Gadi Eisenkot's government won approval in Israel's parliament, ending Benjamin Netanyahu's term, Swingfolio said, citing CNBC.",
+  "Europe's STOXX 600 fell 0.64% after being down more than 2% early, investingLive said."
+ ],
+ "watch": {
+  "when": "Mon, Dec. 14 to Fri, Dec. 18",
+  "title": "Oracle, PPI, Anthropic's unlock and three central banks",
+  "text": "Oracle reports on Monday, December 14, and OPEC publishes its monthly oil report, Stock Market Watch said; the G20 summit runs December 14–15 in Florida. On Tuesday, November {{ppi|producer prices}} come out at 8:30 a.m. ET, Swingfolio said, and up to 303 million Anthropic shares leave their {{lock-up|lock-up}}. Retail sales and flash {{pmi|PMIs}} follow. On Thursday, December 17, the European Central Bank is expected to raise rates by a quarter point to 2.75%, and traders price an 89% chance of a Bank of England hike, Investrade said; Micron reports the same day, Stock Market Watch said. The Bank of Japan meets December 17–18, and Goldman Sachs expects a hike to 1.50%, investingLive said. Monthly options expire on Friday, December 18, the day of the final University of Michigan sentiment reading, Swingfolio said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Friday 12/11/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "S&P 500 +0.28% as chips rebound and oil falls 6%",
+   "url": "https://swingfolio.com/daily/us/2026-12-11/afternoon"
+  },
+  {
+   "name": "Stock Market Watch",
+   "title": "Market Digest — Friday, December 11, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-11"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 11, 2026",
+   "url": "https://investrade.com/market-review-december-11-2026/"
+  },
+  {
+   "name": "Vista Partners",
+   "title": "Weekly Market Summary: Wall Street Ends a Turbulent Week as the Fed's Rate Hike, AI Funding Worries and an Oil Plunge Dominate – Friday, December 11, 2026",
+   "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+  },
+  {
+   "name": "investingLive",
+   "title": "Americas FX news wrap 11 Dec: Fed talks hikes as oil slides 6%",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+  },
+  {
+   "name": "investingLive",
+   "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
+   "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+  },
+  {
+   "name": "investingLive",
+   "title": "Fed's Cook says at least two or three more rate hikes are in order",
+   "url": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/"
+  },
+  {
+   "name": "investingLive",
+   "title": "US Senate advances funding bill to avert government shutdown",
+   "url": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Wall Street Rebounds as Chipmakers Recover",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX)",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Broadcom (AVGO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/avgo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Meta Platforms (META) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/meta/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Costco Wholesale (COST) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cost/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "United Airlines (UAL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ual/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Exxon Mobil (XOM) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/xom/history/"
+  },
+  {
+   "name": "Crypto Briefing",
+   "title": "Anthropic faces its first major share unlock as 303 million shares become sellable December 15",
+   "url": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "IPO Calendar",
+   "url": "https://www.iposcoop.com/ipo-calendar/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "RegenLab USA sets terms for $18 million IPO",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122434/regenerative-medicine-device-provider-regenlab-usa-sets-terms-for-18"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lycia Therapeutics final prospectus (424B4), October 22, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026067048/lyciatherapeutics-424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lycia Therapeutics third-quarter 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001806540/000162828026076810/lyciaex991.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Lycia Therapeutics prices upsized IPO at $18, the high end of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122368/lycia-therapeutics-prices-upsized-ipo-at-18-the-high-end-of-the-range"
+  },
+  {
+   "name": "Massive",
+   "title": "Lycia Therapeutics IPO (LYCA): price, date and first-day trading",
+   "url": "https://massive.com/quote/lyca/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lycia Therapeutics (LYCA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/lyca/history/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Bambusa Therapeutics final prospectus (424B4), October 29, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002044950/000162828026068563/bambusa-424b4.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Bambusa Therapeutics IPO (BBTX): price, date and first-day trading",
+   "url": "https://massive.com/quote/bbtx/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Bambusa Therapeutics (BBTX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/bbtx/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Oil fell about 6% on Friday, and United Airlines rose 10.81% while Exxon Mobil fell 5.26%. What best explains why the two moved in opposite directions?",
+   "options": [
+    "Fuel is a big cost for airlines but the product that oil producers sell",
+    "Airlines hedge all their fuel, so only oil producers feel a change in price",
+    "Lower oil prices push up interest rates, which helps airlines more than oil firms",
+    "Oil producers own most airline shares and sold them to cover their losses"
+   ],
+   "answer": 0,
+   "explain": "An oil price is a cost to an airline and revenue to a producer, so the same move helps one and hurts the other. The drop came as a House vote and a change of government in Israel cut the {{risk-premium|risk premium}} in oil."
+  },
+  {
+   "q": "GameStop fell 17.56% after filing to sell up to 600 million new shares in an at-the-market offering. Why does such a filing usually push a stock down?",
+   "options": [
+    "The company must buy back the shares later at a higher price than today",
+    "Existing holders must buy the new shares or lose their right to vote",
+    "New shares spread future profits over more owners and add supply to the market",
+    "The exchange suspends trading in the stock until all the new shares are sold"
+   ],
+   "answer": 2,
+   "explain": "In an {{at-the-market-offering|at-the-market offering}} a company sells new shares gradually at the market price. Each existing share then owns a smaller slice of the company (dilution), and the steady extra supply can weigh on the price. A {{stock-buyback|buyback}} is the opposite: it removes shares."
+  },
+  {
+   "q": "Chip stocks rebounded 4.24%, yet CoreWeave fell 7.24% and Nebius 6.58%. What reason do the sources give for the AI cloud operators falling again?",
+   "options": [
+    "They compete with Broadcom in making chips, so its strong results took sales from them",
+    "Higher rates make their borrowing dearer and Nscale's pause raised funding doubts",
+    "They own oil fields on the side, so the 6% fall in crude cut their revenue directly",
+    "They pay large dividends, which look less attractive when yields are falling"
+   ],
+   "answer": 1,
+   "explain": "{{neocloud|Neoclouds}} rent out AI computing power and borrow heavily to build data centers. Investrade said rising rates make that financing more expensive, and Swingfolio tied their second day of losses to Nscale's paused data center."
+  },
+  {
+   "type": "short",
+   "q": "Four Fed officials talked up more rate hikes on Friday, yet Treasury yields fell. What do the sources say helped push yields down, and what part of the move do they leave unexplained?",
+   "model": "Oil fell about 6% after the House vote on the Iran war and Netanyahu's ouster, and investingLive said cheaper oil took pressure off longer-term yields, which fell more (10-year −5 bp). The {{two-year-yield|2-year yield}}, which tracks expected Fed policy, fell less, consistent with {{hawkish|hawkish}} Fed talk, but the sources read do not explain why it fell at all.",
+   "points": [
+    "Cheaper oil eased pressure on longer-term yields",
+    "The 2-year fell less, in line with hawkish Fed talk",
+    "Why the 2-year fell at all is not explained"
+   ]
+  }
+ ]
+}

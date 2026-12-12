@@ -1,0 +1,130 @@
+{
+ "week": "2026-12-11",
+ "range": "Dec. 7–11, 2026",
+ "title": "A hawkish hike, an AI funding scare and a 3% weekly loss",
+ "questions": [
+  {
+   "kind": "term",
+   "q": "On Wednesday the median Fed official's projection for the end of 2027 rose to 4.6% from 4.1%. Why did Edward Jones call it a hawkish hike, even though the hike itself was expected?",
+   "options": [
+    "The vote showed most officials wanted a half-point hike, not a quarter",
+    "Futures traders raised their own odds of a rate cut at the January meeting",
+    "The dot plot pointed to about two more quarter-point hikes next year",
+    "The Fed stopped paying interest on the reserves that banks keep with it"
+   ],
+   "answer": 2,
+   "explain": "The {{dot-plot|dot plot}}, part of the {{summary-of-economic-projections|economic projections}}, shows where each official expects the rate to be. A 2027 median of 4.6%, against a new range of 4.00%–4.25%, implies two more quarter-point {{rate-hike|hikes}}; nine officials expected two and eight expected three. The vote was 12-0, and the Fed raised the rate it pays on reserves to 4.15%.",
+   "days": [
+    "2026-12-09"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "Nvidia fell 5.72% on Monday after disclosing material weaknesses in its internal controls, even though it found no misstatements in its published statements. Why can such a disclosure hurt a stock?",
+   "options": [
+    "It means the company has already restated and lowered its past earnings",
+    "Investors can no longer be sure the company's future figures are reliable",
+    "It forces the company to halt product sales until its auditors approve them",
+    "It makes all of the company's bonds due for repayment straight away"
+   ],
+   "answer": 1,
+   "explain": "A {{material-weakness|material weakness}} is a flaw in the checks a company uses to get its financial reports right, so errors could slip through even if none has been found yet. Nvidia also said it would file its {{form-10q|10-Q}} late, which added to the doubt.",
+   "days": [
+    "2026-12-07"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "Micron rose 11.11% on Wednesday when a two-year limit on its share buybacks expired and its board raised its authorization to more than $35 billion. Why can a buyback lift a share price?",
+   "options": [
+    "The company issues new shares to staff, so profits are spread more widely",
+    "The company pays its spare cash out as dividends, which are taxed less",
+    "The company borrows from the government, which lowers its interest bill",
+    "The company buys back its own shares, so each one left owns more profit"
+   ],
+   "answer": 3,
+   "explain": "In a {{stock-buyback|buyback}} the company becomes a buyer of its own stock, and with fewer shares left, each owns a bigger slice of future profits. Issuing new shares does the opposite, as GameStop's {{at-the-market-offering|at-the-market offering}} showed on Friday.",
+   "days": [
+    "2026-12-09",
+    "2026-12-11"
+   ]
+  },
+  {
+   "kind": "term",
+   "type": "short",
+   "q": "Thursday, December 10, was described as a risk-off day. What does risk-off mean, and which of that day's moves fit the pattern and which did not?",
+   "model": "{{risk-off|Risk-off}} is a mood in which investors sell risky assets and move toward safer ones. Stocks fell about 3% with nearly 95% of S&P 500 stocks down, bitcoin fell about 5% and the dollar rose to its highest since March 2025, which fits. But Treasury yields barely moved and gold fell about 2.4%, so two usual {{safe-haven|safe havens}} did not rise.",
+   "points": [
+    "Risk-off means selling risky assets for safer ones",
+    "Stocks and bitcoin fell and the dollar rose, which fits",
+    "Treasurys did not rally and gold fell, which does not"
+   ],
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "On Monday GE Vernova and Vertiv fell 6.85% and 8.76% after Bloomberg Intelligence cut its data-center spending forecast; on Thursday Caterpillar fell 7.77% after Nscale paused a data center. What links the two days?",
+   "options": [
+    "Doubts that AI data-center spending will grow as fast as was planned",
+    "Higher oil prices raising the cost of running their own factories",
+    "New export rules banning sales of their equipment to buyers in China",
+    "Rate hikes making their dividends look weaker than Treasury yields"
+   ],
+   "answer": 0,
+   "explain": "All three sell power equipment to data centers, so their orders depend on AI {{capital-expenditure|capital spending}}. Monday's forecast cut (about 40%, to $754.8 billion for 2027 to 2030) and Thursday's paused project, which Caterpillar was slated to power, both raised doubts about that spending.",
+   "days": [
+    "2026-12-07",
+    "2026-12-10"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "The 2-year yield rose 4 basis points to 4.83% on Tuesday, then fell 5 basis points to 4.78% on Wednesday when the Fed raised rates. Why did the hike itself not push the 2-year yield up?",
+   "options": [
+    "The Fed surprised traders by raising rates by half a point, not a quarter",
+    "Traders had expected a rate cut, so any hike at all came as good news",
+    "A hike was about 95% priced in by Tuesday, so the decision held no surprise",
+    "The Treasury stopped selling 2-year notes for the rest of the year"
+   ],
+   "answer": 2,
+   "explain": "Short-term yields track where traders expect the Fed's rate to go, so they drift up before an expected hike, as on Tuesday. Once a move is {{priced-in|priced in}}, the decision itself adds little. Why the 2-year then fell on Wednesday, despite the hawkish forecast, was the day's puzzle: the sources read did not fully explain it.",
+   "days": [
+    "2026-12-08",
+    "2026-12-09"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "Bitcoin rose about 6% on Wednesday after a Google report eased quantum-computing fears, then fell about 5% on Thursday as stocks dropped about 3%. What does Thursday's move suggest about bitcoin?",
+   "options": [
+    "It acted as a safe haven, gaining value while the stock market fell",
+    "It traded like a risky asset, falling when investors sold stocks",
+    "It tracked gold, which rose sharply on Thursday as fear spiked",
+    "It fell because the Google report was withdrawn on Thursday"
+   ],
+   "answer": 1,
+   "explain": "On Thursday's {{risk-off|risk-off}} day the {{vix|VIX}} jumped 26.51% and {{bitcoin|bitcoin}} fell with stocks, so it behaved like a risky asset, not a {{safe-haven|safe haven}}. Gold fell too that day, about 2.4%.",
+   "days": [
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "kind": "connect",
+   "type": "short",
+   "q": "On Monday Toll Brothers' CEO cited a slowdown in buyer demand as mortgage rates rose, and on Wednesday existing home sales fell to the slowest pace since 2010. Explain the chain from Treasury yields to these housing figures.",
+   "model": "Mortgage rates follow long-term Treasury yields, and the 10-year yield had been above 5%. Higher {{mortgage-rate|mortgage rates}} raise monthly payments, so fewer buyers can afford a home: Toll's new signed contracts fell to $2.11 billion from $2.53 billion, and {{existing-home-sales|existing home sales}} fell 6.2% to an annual rate of 3.49 million.",
+   "points": [
+    "Long-term Treasury yields above 5% pushed mortgage rates up",
+    "Higher payments mean fewer buyers can afford homes",
+    "Toll's contracts and existing home sales both fell"
+   ],
+   "days": [
+    "2026-12-07",
+    "2026-12-09"
+   ]
+  }
+ ]
+}
