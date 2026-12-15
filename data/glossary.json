@@ -2369,6 +2369,74 @@
       "related": [
         "stimulus"
       ]
+    },
+    "free-cash-flow": {
+      "term": "Free cash flow",
+      "category": "Corporate finance",
+      "firstSeen": "2026-12-14",
+      "definition": "The cash a company brings in from its business minus what it spends on buildings, equipment and other long-lived assets (capital spending). Negative free cash flow means the company spent more than its business generated.",
+      "why": "On December 14, 2026, Oracle reported free cash flow of −$24.4 billion for its quarter, against about −$14.4 billion expected, after spending $30.8 billion on capital projects, Stock Analysis and Swingfolio said.",
+      "chain": [
+        "A company invests heavily, for example in AI data centers.",
+        "If that spending is bigger than the cash its business makes, free cash flow turns negative.",
+        "The gap must be filled by borrowing, selling shares or using savings.",
+        "When interest rates rise, that funding costs more, so investors watch free cash flow closely."
+      ],
+      "related": [
+        "capital-expenditure",
+        "revenue-backlog"
+      ]
+    },
+    "initiation-of-coverage": {
+      "term": "Initiation of coverage",
+      "category": "Market structure",
+      "firstSeen": "2026-12-14",
+      "definition": "The first research report a bank's stock analysts publish on a company, usually with a rating (such as buy, hold or sell) and a price target. After an IPO, the banks that sold the shares must wait for a quiet period to end before they can start coverage.",
+      "why": "On December 14, 2026, JPMorgan, Morgan Stanley, Citigroup and TD Cowen began coverage of Anthropic with buy-equivalent ratings after its post-IPO quiet period, Reuters said, and the stock rose 1.29% the day before a lock-up ended.",
+      "chain": [
+        "A company lists its shares through an IPO.",
+        "The underwriting banks' analysts stay silent for a set quiet period.",
+        "When it ends, many publish their first ratings at about the same time.",
+        "A wave of buy ratings can lift the stock, even against other pressures."
+      ],
+      "related": [
+        "analyst-upgrade",
+        "price-target",
+        "ipo"
+      ]
+    },
+    "concurrent-private-placement": {
+      "term": "Concurrent private placement",
+      "category": "Corporate finance",
+      "firstSeen": "2026-12-14",
+      "definition": "A sale of shares directly to one chosen investor, often a partner company, at the same time and usually at the same price as a public offering. The shares are not sold through the public offering itself.",
+      "why": "In ADARx Pharmaceuticals' September 2026 IPO, AbbVie agreed to buy up to $100 million of shares in a concurrent private placement, giving it about 4.9% of the company, the prospectus says.",
+      "chain": [
+        "A company plans an IPO.",
+        "A partner agrees to buy a block of shares privately alongside it.",
+        "That adds money and signals the partner's confidence to IPO buyers.",
+        "It also leaves the partner with a stake and a reason to keep working with the company."
+      ],
+      "related": [
+        "ipo",
+        "use-of-proceeds"
+      ]
+    },
+    "primary-endpoint": {
+      "term": "Primary endpoint",
+      "category": "Healthcare",
+      "firstSeen": "2026-12-14",
+      "definition": "The main result a clinical trial is designed to measure, chosen before the trial starts, such as whether a drug reduces strokes compared with a placebo. A trial that misses it has failed its main test.",
+      "why": "On December 14, 2026, Bristol-Myers Squibb fell 8.40% after a late-stage trial of its stroke drug milvexian missed its primary endpoint, Swingfolio and Investrade said.",
+      "chain": [
+        "A drug company runs a large trial to win approval.",
+        "Regulators judge it mainly on the primary endpoint.",
+        "A miss lowers the chance the drug reaches the market.",
+        "Investors cut the value of its expected future sales, and the stock falls."
+      ],
+      "related": [
+        "clinical-trial-phases"
+      ]
     }
   }
 }

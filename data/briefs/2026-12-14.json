@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-14",
+ "weekday": "Monday",
+ "title": "Banks and chips pull stocks down 1.2% as rate worries return; Oracle beats after the bell",
+ "oneLiner": "A morning gain of nearly 1% turned into a fall of 1.2% for the S&P 500 and the Nasdaq and 1% for the Dow, closing at the day's low, as chipmakers, the biggest tech stocks and banks sold off on worries about AI financing and higher interest rates. The chip index fell 3.07% and Nvidia 3.07%; banks fell on fears that higher rates will slow the economy. Traders price an 85% chance of another Fed {{rate-hike|hike}} in January ({{fedwatch|FedWatch}}), the dollar rose to its highest since March 2025 and gold fell about 1.5%, while Treasury yields slipped 2 basis points (2-year 4.72%, 10-year 4.86%). Anthropic rose 1.29% as big banks began coverage with buy ratings, the day before up to 303 million of its shares leave their {{lock-up|lock-up}}. After the close Oracle beat revenue forecasts, but its {{free-cash-flow|free cash flow}} was −$24.4 billion.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−1.01%",
+   "note": "48,499.55; −494.33 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−1.15%",
+   "note": "6,984.58; closed at the day's low",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−1.18%",
+   "note": "23,308.75",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−0.97%",
+   "note": "2,620.58",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−3.07%",
+   "note": "8,886.08; after +4.24% Friday",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−3.07%",
+   "note": "$123.62; AI financing risks flagged",
+   "dir": "down"
+  },
+  {
+   "label": "Anthropic",
+   "value": "+1.29%",
+   "note": "$123.21; lock-up ends Tuesday",
+   "dir": "up",
+   "term": "lock-up"
+  },
+  {
+   "label": "JPMorgan",
+   "value": "−2.91%",
+   "note": "nearly 19% below its August record",
+   "dir": "down"
+  },
+  {
+   "label": "Oracle (after hours)",
+   "value": "≈ +3% to +7%",
+   "note": "closed +1.46% at $98.60; revenue beat",
+   "dir": "up",
+   "term": "after-hours-trading"
+  },
+  {
+   "label": "VIX",
+   "value": "24.61",
+   "note": "+5.86%",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.86%",
+   "note": "−2 bp",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.72%",
+   "note": "−2 bp",
+   "dir": "down",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$77.52",
+   "note": "+$0.32 at settlement",
+   "dir": "up",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,684–3,690",
+   "note": "−1.45% to −1.59%",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$46,410",
+   "note": "−3.05%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "105.92",
+   "note": "+0.39%; highest since March 2025",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A morning rally fades into a 1.2% fall, closing at the lows",
+   "paragraphs": [
+    "The S&P 500 fell 81.59 points, or 1.15%, to 6,984.58, the Dow fell 494.33 points, or 1.01%, to 48,499.55, and the Nasdaq composite fell 279.21 points, or 1.18%, to 23,308.75, AP and Swingfolio said (Trading Economics gives the same percentages; Investrade's S&P 500 figure is 1.16%). The Russell 2000 index of {{small-cap|small-cap}} stocks fell 25.58 points, or 0.97%, to 2,620.58. AP said the market sank after erasing a morning gain of nearly 1%; Swingfolio said the S&P 500 reached 7,121.74 in the first hour and closed at its session low, and Investrade said futures were up overnight but stocks could not hold the gains.",
+    "The selling was broad ({{market-breadth|market breadth}}): 182 of 250 large stocks fell, Swingfolio said. Swingfolio estimated that chipmakers took about 28 basis points off the S&P 500 and Apple, Microsoft, Meta and Alphabet about 35, more than half of the index's 115 basis-point fall. Communication services (XLC −1.92%), technology (XLK −1.85%) and materials (XLB −1.52%, as copper fell 2.88%) were the worst sectors, and utilities (XLU +0.81%) the best, by Swingfolio's sector funds. Trading Economics said investors shifted money into bonds at the start of a busy week ({{risk-off|risk-off}}). The {{vix|VIX}} rose 5.86% to 24.61.",
+    "Investrade gave three reasons for the gloom: expectations of more rate hikes after last week's Fed move, doubts about how AI projects will be financed as rates rise, and a fresh wave of AI-powered hacks that hit NASA, the Energy Department, the Patent Office and nearly 80 other government agencies through a weakness in Microsoft software, according to data reviewed by Reuters. Microsoft fell 2.66% to $428.19, Stock Analysis showed. Investrade added that the S&P 500 is down 10% from its October 6 high and on track for a fourth straight monthly fall. For the year, the S&P 500 is up 2%, the Dow 0.9%, the Nasdaq 0.3% and the Russell 2000 5.6%, AP said."
+   ]
+  },
+  {
+   "kicker": "Banks & the Fed",
+   "title": "Banks slide on fears that higher rates will slow the economy",
+   "paragraphs": [
+    "Banks were among the heaviest weights on the market, AP said, on worries that higher interest rates will slow the economy. JPMorgan Chase fell 2.91% and now sits nearly 19% below its August record, Swingfolio said, citing AP; the financial sector fund (XLF) fell 1.20%. Investrade said XLF broke below its 200-day {{moving-average|moving average}} and that the KRE regional-bank and KBE bank funds both fell for an 11th straight session. Swingfolio said Kiplinger also tied the bank selling to cybersecurity worries after Principal Financial's multiday outage; Principal itself rose 5.00% after restoring customer access.",
+    "On Monday, St. Louis Fed President Alberto Musalem said more tightening would be needed to bring inflation back to the 2% target and that the economy is strong enough to handle higher borrowing costs, Trading Economics said. Traders price an 85% chance of another {{rate-hike|rate hike}} in January, according to CME's {{fedwatch|FedWatch}} tool, Trading Economics said. Investrade said it feels \"tough to fight the Fed\" and that higher rates hurt rate-sensitive groups such as banks, homebuilders and dividend payers."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Chips give back Friday's bounce; Anthropic rises before its lock-up ends",
+   "paragraphs": [
+    "The PHLX Semiconductor Index fell 281.76 points, or 3.07%, to 8,886.08, Yahoo Finance showed, giving back most of Friday's 4.24% rebound. Nvidia fell 3.07% to $123.62, Stock Analysis showed, below the $123.88 low it touched on Friday. Wisevoter said Nvidia flagged AI financing risks in a delayed filing released shortly before the open, the first time it has officially acknowledged them, and faces more scrutiny of its export compliance. Swingfolio said Nscale, an Nvidia-backed data-center developer, stopped work at its West Virginia site while it looks for financing. Intel fell 5.11% and Texas Instruments 5.08%, Swingfolio said; Broadcom slipped 0.76% to $348.12 after Friday's 8.72% jump.",
+    "Anthropic rose 1.29% to $123.21, Stock Analysis showed, after trading between $117.25 and $131.18. JPMorgan, Morgan Stanley and Citigroup began coverage with buy-equivalent ratings, Swingfolio said ({{initiation-of-coverage|initiation of coverage}}); Reuters, via WNCY, added TD Cowen, said Morgan Stanley named Anthropic its top pick and said Barclays was more cautious. Up to 303 million shares, 2.2% of the company's stock, become free to sell on Tuesday as a {{lock-up|lock-up}} ends, Reuters said, while the largest holders, including the co-founders, stay locked up until late 2027. Reuters said the shares are set to join the Nasdaq-100 later this month under fast-track rules ({{index-inclusion|index inclusion}}); Investrade listed Anthropic among stocks added to the index at the weekend, replacing names including CoreWeave."
+   ]
+  },
+  {
+   "kicker": "Earnings",
+   "title": "Oracle beats on revenue, but spends far more cash than it brings in",
+   "paragraphs": [
+    "After the close Oracle reported fiscal second-quarter revenue up 38% to $22.1 billion, against the $21.32 billion analysts expected, and adjusted earnings of $2.04 a share against a $1.89 forecast, Stock Analysis said; the company's release, carried by TradingView, gives the same figures. Cloud infrastructure revenue rose 146% to $10.04 billion. The shares, which closed up 1.46% at $98.60, rose 3.2% {{after-hours-trading|after hours}} by Stock Analysis's figure and about 4% by Swingfolio's, and Trading Economics said they rose as much as 7%.",
+    "The catch is cash. Oracle spent $30.8 billion on data centers and equipment in the quarter ({{capital-expenditure|capital spending}}), against $20.2 billion expected, Swingfolio said, and its {{free-cash-flow|free cash flow}} was −$24.4 billion, against about −$14.4 billion expected, Stock Analysis said. It kept its fiscal 2027 capital spending plan at $90 billion to $95 billion. Its contracted future revenue ({{revenue-backlog|remaining performance obligations}}) slipped to $638 billion from $664 billion in August, even though it signed $42 billion of new cloud contracts with Google, Meta and others; Stock Analysis said the release does not explain the drop. Oracle said a $20 billion share and bond sale during the quarter leaves it fully funded through fiscal 2030."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "Yields edge lower as money moves into bonds",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} fell 2 {{basis-point|basis points}} to 4.72%, the 10-year {{treasury-yield|Treasury yield}} fell 2 basis points to 4.86% and the 30-year fell 2 basis points to 5.24%. The gap between the 10-year and 2-year yields held at 0.14 percentage point ({{yield-curve|yield curve}}). Investrade's 10-year quote of 4.859% agrees with the official close.",
+    "Lower yields fit a {{flight-to-safety|flight to safety}}: when stocks fall, some investors buy Treasurys, and higher bond prices mean lower yields. Trading Economics said investors shifted funds into bonds on Monday. The sources read do not say why the move was so small."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold, oil & crypto",
+   "title": "The dollar hits a 21-month high and gold falls; oil steadies",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose 0.39% to 105.92, Swingfolio said, and Trading Economics said it touched 105.95, its highest since March 2025, supported by expectations of more Fed hikes. The euro fell to 1.0743 dollars and the dollar rose to 161.79 yen, Investrade said. A stronger dollar and higher expected rates weigh on gold, which pays no interest: February gold futures fell $54.10, or 1.45%, to settle at $3,689.60, Investrade said, and Swingfolio gave −1.59% to $3,684.10. March silver fell 3.58% to $42.12.",
+    "January {{wti|WTI}} crude rose $0.32 to settle at $77.52 a barrel, bouncing slightly off the four-month low reached last week, and {{brent|Brent}} rose 1 cent to $84.78, Investrade and Swingfolio said. Trading Economics said oil steadied after Friday's drop: flows from the Persian Gulf have recovered toward pre-war levels, pushing producers to cut prices, but fresh attacks on tankers in the Strait of Hormuz and near the UAE's Fujairah hub kept shipping fears alive. {{bitcoin|Bitcoin}} fell 3.05% to $46,410, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Companies & Washington",
+   "title": "A failed drug trial, a game delay and a shutdown averted",
+   "paragraphs": [
+    "Bristol-Myers Squibb fell 8.40% to $54.87 after a late-stage trial of its stroke drug milvexian, run with Johnson & Johnson, missed its main goal ({{primary-endpoint|primary endpoint}}), Swingfolio and Investrade said. Take-Two Interactive fell 9.40% after a Kotaku report that the online mode of Grand Theft Auto VI may slip to summer 2027 or later, and Stellantis fell 8.08% after saying it will idle nine plants to cut inventory, Swingfolio said; Investrade said RBC also cut it to underperform ({{analyst-downgrade|downgrade}}). Boeing fell 5.44% after GE Aerospace said tests failed to validate its fix for an engine seal issue on the 777-9. Tesla rose 3.84% after China was added to the markets offering monthly payments for its self-driving software, Trading Economics said, and Meta fell about 4% (Swingfolio −4.03%) on a rival AI shopping agent from Google and weekend outages at its apps.",
+    "In Washington, the {{continuing-resolution|stopgap funding bill}} became law: the Senate passed it 82 to 14 on Friday night, hours before the midnight deadline, KPBS (NPR) said, and President Trump signed it on Saturday, AP said. It funds most agencies through March 19, so the budget fight resumes then. Friday's brief said no source then confirmed the outcome."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Traders price an 85% chance of another Fed hike in January",
+    "asset": "US dollar",
+    "expected": "Rise. Higher expected US interest rates make dollar savings and bonds pay more, which draws money into the currency.",
+    "actual": "The dollar index rose 0.39% to 105.92, its highest since March 2025.",
+    "why": "The link held. Trading Economics and Investrade both tied the dollar's strength to a {{hawkish|hawkish}} Fed that has raised rates and signaled more hikes in 2027.",
+    "puzzle": false
+   },
+   {
+    "driver": "A stronger dollar and expectations of more rate hikes",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher rates make it less attractive, and a stronger dollar makes it dearer for buyers using other currencies.",
+    "actual": "February gold fell 1.45% to settle at $3,689.60, and silver fell 3.58%.",
+    "why": "The link held. Investrade said gold fell amid another bounce in the dollar, and Trading Economics said bets on further hikes weighed on precious metals.",
+    "puzzle": false
+   },
+   {
+    "driver": "Stocks fell 1.2% in a risk-off session",
+    "asset": "Treasury yields",
+    "expected": "Fall. When investors sell stocks, some buy safe Treasurys, which raises bond prices and lowers yields.",
+    "actual": "The 2-year and 10-year yields each fell 2 basis points, to 4.72% and 4.86%.",
+    "why": "The link held, if only slightly: Trading Economics said investors shifted funds into bonds at the start of a busy week.",
+    "puzzle": false
+   },
+   {
+    "driver": "Worries about higher interest rates",
+    "asset": "Bank stocks",
+    "expected": "Rise. Banks often earn more when rates are higher, because they can charge more on loans than they pay on deposits.",
+    "actual": "The financial sector fund fell 1.20%, JPMorgan 2.91%, and regional-bank funds fell for an 11th straight session.",
+    "why": "A second link outweighed the first: AP said investors worried that higher rates will slow the economy, which means fewer loans and more borrowers who cannot repay. Kiplinger, via Swingfolio, also cited cybersecurity worries after Principal Financial's outage.",
+    "puzzle": true
+   },
+   {
+    "driver": "Up to 303 million Anthropic shares become free to sell on Tuesday",
+    "asset": "Anthropic stock",
+    "expected": "Fall. When a lock-up ends, early holders can sell, so traders often sell ahead of the extra supply.",
+    "actual": "Anthropic rose 1.29% to $123.21, after swinging between $117.25 and $131.18.",
+    "why": "Fresh demand outweighed the supply worry: Reuters said JPMorgan, Morgan Stanley, Citigroup and TD Cowen began coverage with buy-equivalent ratings, and the shares being freed are only 2.2% of the company's stock.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US operating company has priced an IPO since Anthropic began trading on November 19; the only deals since were two blank-check companies on December 2 and 4, and Stock Analysis shows no IPOs scheduled this week, next week or later. Anthropic closed at $123.21, 48.45% above its $83 IPO price, Stock Analysis showed, the day before its first big {{lock-up|lock-up}} ends. With no new deals, IPO watch turns to two healthcare IPOs from September that it has not covered before, both of which now trade below their IPO prices ({{broken-ipo|broken IPOs}}).",
+  "items": [
+   {
+    "company": "ADARx Pharmaceuticals, Inc.",
+    "ticker": "ADRX",
+    "exchange": "Nasdaq",
+    "priced": "2026-09-24",
+    "price": "$17.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "top",
+    "raised": "$446.25 million, before the underwriters' option",
+    "about": "ADARx is a San Diego biotech developing siRNA drugs, which switch off the genes that make disease-causing proteins, for complement-mediated kidney and blood diseases, hereditary angioedema (HAE) and stroke prevention, IPOScoop and its prospectus say. Its most advanced drug, onvuzosiran, is in a Phase 3 trial in HAE with results expected by the end of 2027 ({{clinical-trial-phases|trial phases}}). It earned $3.4 million of collaboration revenue in 2025 and lost $73.1 million that year and $48.4 million in the first half of 2026; AbbVie paid it $335 million upfront under a 2025 partnership, IPOScoop said.",
+    "pricing": "It priced 26.25 million shares at $17, the top of its $15 to $17 {{ipo-price-range|range}}, after planning to sell 21.88 million ({{upsized-offering|upsized}}), raising $446.25 million and valuing it at $1.81 billion, IPOScoop said. Selling more shares at the top price signals that buyers wanted more stock than offered. AbbVie agreed to buy up to $100 million of shares at the same time, for about 4.9% of the company ({{concurrent-private-placement|concurrent private placement}}), and the banks had an {{underwriters-option|option}} on 3,937,500 more shares, the prospectus says.",
+    "proceeds": "All the shares were new, so the money goes to the company: about $495.3 million after costs, including AbbVie's purchase, the prospectus says ({{use-of-proceeds|use of proceeds}}). It plans to spend it on its drugs agazisiran, onvuzosiran, ADX-626, ADX-077 and ADX-199, with the rest for other research. OrbiMed, its largest holder, sees its stake fall from 30.8% to 22.7% because of the new shares, IPOScoop said.",
+    "performance": "It opened at $22.10 on September 25, 30% above the IPO price, and closed its first day at $19.35, up 13.82%, IPOScoop said ({{ipo-pop|IPO pop}}). It has since slid: it fell 7.99% to $13.81 on Friday on about 5.4 million shares, against about 709,000 on Thursday, and rose 6.37% to $14.69 on Monday, Stock Analysis showed, 13.59% below the IPO price. The sources read do not explain the moves.",
+    "take": "The deal looked well priced at first: an upsized raise at the top of the range, a big partner buying alongside and a first-day pop. Buyers who held have since lost about 14%, which shows how fast biotech sentiment can turn. The company is well funded, with AbbVie's backing and $3.4 million of partner revenue last year, but its value rests on drugs whose main trial results are a year away. Friday's heavy, unexplained selling is worth watching."
+   },
+   {
+    "company": "Electra Therapeutics, Inc.",
+    "ticker": "ETRA",
+    "exchange": "Nasdaq",
+    "priced": "2026-09-17",
+    "price": "$15.00",
+    "range": "$14.00–$16.00",
+    "vsRange": "within",
+    "raised": "$350 million, before the underwriters' option",
+    "about": "Electra is a South San Francisco biotech developing antibodies that remove the overactive immune cells behind some immune diseases and cancers, its prospectus says. Its lead drug, ipsoprubart, is in a global Phase 2/3 trial meant to support approval in secondary HLH, a rare condition of severe immune overactivation. It has no revenue and lost $62.0 million in 2025 and $48.9 million in the first half of 2026.",
+    "pricing": "It sold 23,333,334 shares at $15, the midpoint of its $14 to $16 {{ipo-price-range|range}}, after planning to sell 21.67 million ({{upsized-offering|upsized}}), for a market value of $941.4 million at pricing, IPOScoop and the prospectus say. A midpoint price with more shares means solid demand, but not enough to push the price up. The banks had an {{underwriters-option|option}} on 3.5 million more shares.",
+    "proceeds": "The company sold all the shares, for about $319.9 million after costs, the prospectus says ({{use-of-proceeds|use of proceeds}}). About $220 million, most of the money, goes to the Phase 2/3 trial of ipsoprubart, IPOScoop said, with the rest for a trial in T/NK-cell cancers, a second drug, ELA822, and general purposes, the prospectus says.",
+    "performance": "It opened flat at $15.00 on September 18 and closed its first day down 11.67% at $13.25, IPOScoop said; Massive gives a last regular-session trade of $13.51 (−9.93%). Monday it rose 12.14% to $9.42, Stock Analysis showed, about 37% below the IPO price, after falling 3.11% on Friday on about 3 million shares. The sources read do not explain the moves.",
+    "take": "Priced too high for buyers: a stock that slipped below its offer price on day one and now sits about 37% lower shows demand was thinner than the upsizing suggested. The company got its money, about $320 million, enough to fund its main trial, so the risk now sits with shareholders. Everything rides on one drug in one rare disease, so the trial results will decide the stock. Like ADARx, it saw heavy, unexplained trading on Friday."
+   }
+  ],
+  "pipeline": [
+   "Primagrove set terms for a $30.5 million IPO at $4 to $6 a share, listed by IPOScoop for the week of December 21."
+  ]
+ },
+ "headlines": [
+  "Canada's consumer prices fell 0.6% in November before seasonal adjustment, the largest monthly drop since December 2022, and inflation slowed to 2.4% from 3.1% on cheaper gasoline, Statistics Canada said; investingLive's preview expected a 0.4% fall.",
+  "Europe's Stoxx 600 fell 0.23% as investors waited for this week's European Central Bank decision, DPA via Yahoo Finance said; Germany's DAX rose 0.17%.",
+  "Data company ClickHouse raised $500 million at a $25 billion valuation, up 66.7% from January, Investrade said.",
+  "Datadog rose 6.44% as security software stocks gained after recent hacks, Swingfolio said."
+ ],
+ "watch": {
+  "when": "Tue, Dec. 15 to Fri, Dec. 18",
+  "title": "PPI, retail sales, Micron and three central bank hikes",
+  "text": "On Tuesday, November {{ppi|producer prices}} come out at 8:30 a.m. ET, expected to fall 0.2% with core prices up 0.2%, investingLive said; Anthropic's {{lock-up|lock-up}} ends, and Fed Vice Chair for Supervision Michelle Bowman testifies to the Senate Banking Committee at 10 a.m., the Fed's calendar shows. On Wednesday, November {{retail-sales|retail sales}} are expected to be flat. On Thursday, the Bank of England is expected to raise its rate to 4.25% from 4.00% and the European Central Bank to raise its deposit rate to 2.75%, Newsquawk and investingLive said; Micron reports after the close, Swingfolio said, and Commerce Secretary Howard Lutnick appears before senators on Nvidia chip exports, Wisevoter said. On Friday, Tokyo time, the Bank of Japan is expected to raise its rate to 1.50% from 1.25%; all 70 economists in a Reuters poll expect it, Newsquawk said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Monday 12/14/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 14 December 2026: S&P 500 -1.15% as Chips and Banks Slide; ORCL.US Rises After Hours on a Revenue Beat",
+   "url": "https://swingfolio.com/daily/us/2026-12-14/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 14, 2026",
+   "url": "https://investrade.com/market-review-december-14-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US Stocks Slip as AI Names Lag",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil: Oil Steadies After Sharp Decline",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Gold: Gold Remains Under Pressure",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar: Dollar Hits 21-month High",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Wisevoter",
+   "title": "US stocks close lower on AI chip losses",
+   "url": "https://wisevoter.com/world/us/2026/12/14/us-stocks-close-lower-ai-chip-losses"
+  },
+  {
+   "name": "Reuters via WNCY",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "url": "https://wncy.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B",
+   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
+  },
+  {
+   "name": "Oracle via TradingView (PR Newswire)",
+   "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+   "url": "https://www.tradingview.com/news/prnewswire:0a41fc5b3bd08:0-oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Broadcom (AVGO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/avgo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Oracle (ORCL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/orcl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "KPBS (NPR)",
+   "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+   "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+  },
+  {
+   "name": "AP via WBTV",
+   "title": "Trump signs bill that keeps government open, averts shutdown",
+   "url": "https://www.wbtv.com/2026/12/12/trump-signs-bill-that-keeps-government-open-averts-shutdown/?outputType=amp"
+  },
+  {
+   "name": "Statistics Canada",
+   "title": "The Daily — Consumer Price Index, November 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+  },
+  {
+   "name": "Yahoo Finance (DPA)",
+   "title": "European stocks close weak after cautious session",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"
+  },
+  {
+   "name": "investingLive",
+   "title": "What's on tap next week? US retail sales and three big central bank decisions",
+   "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+  },
+  {
+   "name": "Newsquawk",
+   "title": "Week in Focus 14-18th Dec 2026",
+   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "December 2026 calendar",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "IPO Calendar",
+   "url": "https://www.iposcoop.com/ipo-calendar/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "ADARx Pharmaceuticals final prospectus (424B4), September 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802369/000119312526403094/d903461d424b4.htm"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "ADARx Pharmaceuticals Prices Upsized IPO at $17 – High End – & Stock Pops",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-adarx-pharmaceuticals-upsizes-ipo-prices-it-at-17-high-end/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "siRNA biotech ADARx Pharmaceuticals prices upsized IPO at $17, the high end of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/121878/sirna-biotech-adarx-pharmaceuticals-prices-upsized-ipo-at-17-the-high-end"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "ADARx Pharmaceuticals (ADRX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/adrx/history/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Electra Therapeutics final prospectus (424B4), September 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "Electra Therapeutics (ETRA) Upsizes IPO & Prices it at $15 Mid-Point",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-electra-therapeutics-etra-upsizes-ipo-prices-it-at-15-mid-point/"
+  },
+  {
+   "name": "Massive",
+   "title": "Electra Therapeutics IPO (ETRA): price, date and first-day trading",
+   "url": "https://massive.com/quote/etra/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Electra Therapeutics (ETRA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/etra/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The dollar index rose to its highest since March 2025 and gold futures fell 1.45%. What best explains gold's fall?",
+   "options": [
+    "Expected Fed hikes lift the dollar and make interest-paying assets more attractive",
+    "Gold miners raised output, so traders sold futures ahead of an expected glut",
+    "Fear fell sharply in markets, so investors moved out of gold and into stocks",
+    "A weaker dollar made gold cheaper abroad, which pulled its dollar price down"
+   ],
+   "answer": 0,
+   "explain": "Gold pays no interest, so expectations of more {{rate-hike|rate hikes}} (an 85% chance in January by {{fedwatch|FedWatch}}) make it less attractive, and a stronger {{dollar-index|dollar}} makes it dearer for foreign buyers. Fear rose, not fell: the {{vix|VIX}} climbed 5.86%."
+  },
+  {
+   "q": "Higher interest rates often help banks earn more on loans, yet bank stocks fell on rate worries. What reason did AP give?",
+   "options": [
+    "Banks hold mostly cash, so higher rates cut the interest they collect",
+    "Falling Treasury yields cut the value of the bonds that banks hold",
+    "Higher rates could slow the economy, which hurts lending and borrowers",
+    "The Fed capped bank dividends at last week's meeting to cool inflation"
+   ],
+   "answer": 2,
+   "explain": "AP said banks fell on worries that higher rates will slow the economy, which can mean fewer loans and more defaults. That outweighed the textbook link that higher rates widen lending margins. Falling yields would raise, not cut, the value of bonds banks hold."
+  },
+  {
+   "q": "Anthropic rose 1.29% the day before up to 303 million of its shares left their lock-up. What do the sources say helped the stock?",
+   "options": [
+    "The lock-up was cancelled, so no shares can be sold until late 2027",
+    "Big banks began coverage with buy-equivalent ratings after the IPO",
+    "The company bought back the 303 million shares before the unlock",
+    "Lock-up endings always lift a stock by adding to its trading volume"
+   ],
+   "answer": 1,
+   "explain": "Reuters said JPMorgan, Morgan Stanley, Citigroup and TD Cowen began coverage with buy-equivalent ratings ({{initiation-of-coverage|initiation of coverage}}), which offset fears of selling as the {{lock-up|lock-up}} ends. The freed shares are only 2.2% of the stock, and the largest holders stay locked up until late 2027."
+  },
+  {
+   "type": "short",
+   "q": "Oracle beat revenue forecasts, yet its free cash flow was −$24.4 billion. Why was free cash flow negative, and why does that matter to investors worried about AI spending?",
+   "model": "{{free-cash-flow|Free cash flow}} is the cash a business makes minus what it spends on equipment; Oracle spent $30.8 billion on data centers in the quarter ({{capital-expenditure|capital spending}}), far more than it brought in. That means the AI build-out is paid for with borrowed or newly raised money (Oracle raised $20 billion in the quarter), which costs more as interest rates rise, the AI financing worry that also hit chip stocks on Monday.",
+   "points": [
+    "Capital spending of $30.8 billion exceeded the cash the business generated",
+    "The gap has to be funded by borrowing or selling shares",
+    "Higher rates make that funding dearer, feeding AI financing doubts"
+   ]
+  }
+ ]
+}
