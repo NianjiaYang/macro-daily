@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-15",
+ "weekday": "Tuesday",
+ "title": "Hot core producer prices lift January hike odds and stocks fall 1.3%, as Anthropic rises on its unlock day",
+ "oneLiner": "The S&P 500 fell 1.30%, the Dow 1.62% and the Nasdaq 0.87%, closing at the day's lows with all 11 sectors down, after November {{ppi|producer prices}} came in hotter than expected under the surface: the headline fell 0.1% on a 15.6% drop in gasoline, but prices excluding food and energy rose 0.4% against a 0.2% forecast ({{core-inflation|core}}). Traders raised the odds of a January Fed {{rate-hike|hike}} to 82.7% to 85% ({{fedwatch|FedWatch}}). Treasury yields still fell as investors bought bonds for safety (2-year −5 bp to 4.67%, 10-year −2 bp to 4.84%), gold rose about 1.3% and oil fell 1.9% to a four-month low. Nvidia fell 3.56% after pausing some AI chip deliveries to China, Oracle jumped 9.86% on its results, and Anthropic rose 4.88% on the day up to 303 million of its shares left their {{lock-up|lock-up}}.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−1.62%",
+   "note": "47,713.51; −786.04 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−1.30%",
+   "note": "6,893.46; all 11 sectors down",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−0.87%",
+   "note": "23,106.43",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−1.34%",
+   "note": "2,585.55",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−0.52%",
+   "note": "8,840.19; was up as much as 2.7% early",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−3.56%",
+   "note": "$119.22; paused some China chip deliveries",
+   "dir": "down",
+   "term": "export-controls"
+  },
+  {
+   "label": "Anthropic",
+   "value": "+4.88%",
+   "note": "$129.22; lock-up ended today",
+   "dir": "up",
+   "term": "lock-up"
+  },
+  {
+   "label": "Oracle",
+   "value": "+9.86%",
+   "note": "$108.32; day after its results",
+   "dir": "up"
+  },
+  {
+   "label": "Financials (XLF)",
+   "value": "−1.58%",
+   "note": "fifth straight fall",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "25.40",
+   "note": "+3.21%",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.84%",
+   "note": "−2 bp",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.67%",
+   "note": "−5 bp",
+   "dir": "down",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$76.08",
+   "note": "−1.86%; four-month low",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,738.10",
+   "note": "+1.31% at settlement",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$45,241",
+   "note": "−2.39%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "≈ 105.8",
+   "note": "−0.09% to −0.11%",
+   "dir": "down",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "An early bounce fades and every sector closes lower",
+   "paragraphs": [
+    "The S&P 500 fell 91.12 points, or 1.30%, to 6,893.46, the Dow fell 786.04 points, or 1.62%, to 47,713.51, and the Nasdaq composite fell 202.32 points, or 0.87%, to 23,106.43, AP and Swingfolio said; Investrade gives the same percentages. The Russell 2000 index of {{small-cap|small-cap}} stocks fell 35.03 points, or 1.34%, to 2,585.55. Investrade said futures rose early on Oracle's results but the rally faded and stocks ended at the lows. The S&P 500 is down 2.4% in the first two days of the week and up only 0.7% for the year, while the Dow is now down 0.7% for the year, AP said.",
+    "The selling was broad ({{market-breadth|market breadth}}): all 11 sectors fell, decliners beat advancers 3.2 to 1 on the NYSE and 207 of 250 large stocks fell, Swingfolio said. Real estate (XLRE −0.07%) held up best and energy (XLE −2.26%) fell most, by Swingfolio's sector funds. Nvidia, Apple, Alphabet and Microsoft together took about 36 basis points off the S&P 500, Swingfolio estimated. Trading Economics blamed persistent pressure from the outlook for higher interest rates after the hot core producer-price figure. The {{vix|VIX}} rose 3.21% to 25.40, Yahoo Finance showed, and Investrade said CNN's Fear & Greed index stood at 24, \"Extreme Fear\"."
+   ]
+  },
+  {
+   "kicker": "Inflation & the Fed",
+   "title": "Producer prices fall on gasoline, but the core runs hot",
+   "paragraphs": [
+    "The {{ppi|Producer Price Index}} for final demand fell 0.1% in November and rose 5.7% from a year earlier, the BLS said. Energy prices fell 6.8%, and CNBC said a 15.6% drop in gasoline explained more than 80% of the easing. Underneath, prices were firm: services rose 0.5%, prices excluding food, energy and trade services rose 0.4% (4.9% over 12 months), and prices excluding food and energy rose 0.4% against the 0.2% forecast in a Dow Jones poll, CNBC said; Investrade put the forecast at 0.3% ({{core-inflation|core inflation}}). Nearly half of the 0.5% rise in services prices came from a 0.8% jump in the {{trade-margins|margins of wholesalers and retailers}}, the BLS said.",
+    "Core producer prices feed into the consumer prices the Fed targets, so a hot reading strengthens the case for more {{rate-hike|rate hikes}}. CME's {{fedwatch|FedWatch}} tool put the chance of a January hike at 85%, CNBC said, and Swingfolio, citing Reuters, gave 82.7%, up from about 67% a week ago; Investrade put the odds at a new high of 78%. New York Fed President John Williams said \"some further tightening\" will likely be appropriate next year and that he expects inflation to reach the 2% goal in 2029, according to his speech on the New York Fed's website.",
+    "Factories in New York State also reported a pickup: the New York Fed's {{empire-state-survey|Empire State survey}} rose eight points to 15.9 in December, against 10.0 expected, Investrade said. The employment index reached 25.0, an all-time high, and the {{prices-paid-index|prices paid index}} jumped 12 points to 58.0. In the Senate, Fed Vice Chair for Supervision Michelle Bowman's prepared testimony covered bank rules, including capital rules and a change that averages stress-test results to make capital requirements less jumpy; it did not discuss interest rates."
+   ]
+  },
+  {
+   "kicker": "Rates",
+   "title": "Yields fall as investors buy bonds for safety",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} fell 5 {{basis-point|basis points}} to 4.67%, the 10-year {{treasury-yield|Treasury yield}} fell 2 basis points to 4.84% and the 30-year was unchanged at 5.24%. Trading Economics said the 10-year was at its lowest since September. Because the 2-year fell more, the gap between the 10-year and 2-year yields widened to 0.17 percentage point from 0.14 ({{curve-steepening|a steeper yield curve}}).",
+    "CNBC said the 10-year was higher earlier, after the report showed core wholesale inflation is still elevated, but a {{flight-to-safety|safe-haven}} bid took over as stocks fell for another day. Trading Economics said doubts about AI spending pushed investors into government debt, while the expected {{hawkish|hawkish}} Fed response limited the buying. The sources read do not explain why the 2-year, which usually tracks Fed expectations most closely, fell the most on a day when hike odds rose."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Nvidia pauses some China deliveries; Oracle and Cloudflare jump",
+   "paragraphs": [
+    "Nvidia fell 3.56% to $119.22, Stock Analysis showed, its lowest since May 2025, Trading Economics said. Investrade said Nvidia told Chinese customers it has paused delivery of several AI chips to comply with US {{export-controls|export rules}}, and Swingfolio, citing Reuters, said the stock is 50.2% below its October record close. The PHLX Semiconductor Index rose as much as 2.7% early and closed down 0.52% at 8,840.19, Yahoo Finance and Swingfolio showed.",
+    "Oracle rose 9.86% to $108.32 the day after its results, Stock Analysis showed; Swingfolio pointed to its revenue beat and $42 billion of new contracts with Google and Meta. Cloudflare rose 10.27% to $343.54 after a seven-year AI computing agreement worth more than $8.6 billion, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Anthropic",
+   "title": "Anthropic rises on the day its first lock-up ends",
+   "paragraphs": [
+    "Anthropic rose 4.88% to $129.22 on Tuesday, the day up to 303 million of its shares became free to sell as its first {{lock-up|lock-up}} ended, Swingfolio said. It traded between $123.31 and $131.84 on about 172 million shares, Stock Analysis showed, and closed 55.7% above its $83 IPO price. Investrade listed Anthropic among the few gainers heading into the final hour and noted its planned inclusion in the Nasdaq-100 on December 21 ({{index-inclusion|index inclusion}}). The sources read give no direct reason for the gain."
+   ]
+  },
+  {
+   "kicker": "Banks",
+   "title": "Financials fall a fifth straight day",
+   "paragraphs": [
+    "The financial sector fund (XLF) fell 1.58%, its fifth straight fall, Stock Analysis's history shows, and the KRE regional-bank fund fell 2.13%. JPMorgan Chase fell 1.25% to $290.41, and the card companies fell harder: Visa 2.71%, Mastercard 2.55% and American Express 3.51%, Swingfolio said. Investrade tied the bank selling to the hot inflation data and worries about growth."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold, oil & crypto",
+   "title": "Gold rebounds on lower yields; oil sinks to a four-month low",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} eased to about 105.8, down 0.09% by Trading Economics' figure and 0.11% by Swingfolio's, just below the previous session's 20-month high. The euro rose 0.16% to 1.0759 dollars and the dollar held near 161.8 yen, Trading Economics said. February gold rose $48.50, or 1.31%, to settle at $3,738.10, and Investrade said declining yields and an easing dollar both supported it; Swingfolio's earlier figure was +1.01%. March silver rose 2.88% to $43.33.",
+    "January {{wti|WTI}} crude fell $1.44, or 1.86%, to settle at $76.08 a barrel, and {{brent|Brent}} fell $1.61, or 1.9%, to $83.17, Investrade said; Swingfolio, citing Reuters, called WTI's level a four-month low. Trading Economics said crude flows through the Strait of Hormuz are improving and Gulf producers including Saudi Arabia and Abu Dhabi have cut prices, and Investrade said traders worry that rising rates will slow growth. {{bitcoin|Bitcoin}} fell 2.39% to $45,241, Swingfolio said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Core producer prices rose 0.4% in November, against a 0.2% forecast",
+    "asset": "Odds of a January Fed hike",
+    "expected": "Rise. Hot inflation upstream tends to pass through to consumer prices, so traders expect the Fed to keep raising rates.",
+    "actual": "FedWatch odds of a January hike reached 82.7% to 85%, up from about 67% a week ago.",
+    "why": "The link held. Swingfolio, citing Reuters, said the PPI report lifted the odds, and Investrade called its 78% figure a new high.",
+    "puzzle": false
+   },
+   {
+    "driver": "Hot core inflation and higher odds of a January hike",
+    "asset": "2-year Treasury yield",
+    "expected": "Rise. The 2-year yield mostly tracks where traders expect the Fed's rate to be over the next two years.",
+    "actual": "The 2-year yield fell 5 basis points to 4.67%, more than the 10-year's 2 basis points.",
+    "why": "A second force outweighed it: CNBC said a safe-haven bid took over as stocks fell. The sources read do not explain why the 2-year fell the most.",
+    "puzzle": true
+   },
+   {
+    "driver": "Treasury yields fell and the dollar eased",
+    "asset": "Gold",
+    "expected": "Rise. Gold pays no interest, so lower yields make it relatively more attractive, and a weaker dollar makes it cheaper for foreign buyers.",
+    "actual": "February gold rose 1.31% to settle at $3,738.10, and silver rose 2.88%.",
+    "why": "The link held. Investrade said declining yields and an easing dollar both supported the move.",
+    "puzzle": false
+   },
+   {
+    "driver": "Worries that rising rates will slow growth, and improving Gulf oil flows",
+    "asset": "Crude oil",
+    "expected": "Fall. Slower growth means less demand for fuel, and more supply reaching the market pushes prices down.",
+    "actual": "WTI fell 1.86% to $76.08, a four-month low, and Brent 1.9% to $83.17.",
+    "why": "The link held. Investrade cited growth worries, and Trading Economics cited better flows through the Strait of Hormuz and price cuts by Gulf producers.",
+    "puzzle": false
+   },
+   {
+    "driver": "Up to 303 million Anthropic shares became free to sell",
+    "asset": "Anthropic stock",
+    "expected": "Fall. When a lock-up ends, early holders can sell, so the supply of shares for sale jumps.",
+    "actual": "Anthropic rose 4.88% to $129.22.",
+    "why": "The sources read do not explain this. Investrade noted the stock's planned Nasdaq-100 inclusion on December 21, which brings buying by index funds, but did not say it drove today's gain.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US operating company has priced an IPO since Anthropic on November 19; only two blank-check companies have, on December 2 and 4. One small deal is on the calendar: LIS Technologies is expected to trade on Wednesday, and Stock Analysis shows nothing scheduled next week. Every technology, industrials and healthcare IPO of the last 90 days has been covered here in the past two weeks, so IPO watch turns to two older deals it has not covered, both of which priced below their {{ipo-price-range|ranges}} and now trade below their IPO prices ({{broken-ipo|broken IPOs}}).",
+  "items": [
+   {
+    "company": "Lyntris Inc.",
+    "ticker": "LYNX",
+    "exchange": "NYSE",
+    "priced": "2026-08-18",
+    "price": "$17.50",
+    "range": "$19.00–$22.00",
+    "vsRange": "below",
+    "raised": "about $298 million, before the underwriters' option",
+    "about": "Lyntris is a defense technology company in Falls Church, Virginia, that sells \"sense-to-act\" connectivity systems, which link sensors to the people and weapons that act on their data, to US and allied militaries; it supported more than 200 programs in 2025, its prospectus says. Renaissance Capital describes it as a roll-up of two businesses, Accelint and Vitesse, controlled by the private equity firm Trive Capital. It had revenue of $388.9 million and a net loss of $8.5 million in 2025, and revenue of $241.0 million with a $13.0 million loss in the first half of 2026.",
+    "pricing": "It priced 17 million shares at $17.50, below its $19 to $22 {{ipo-price-range|range}}, after planning to sell 24 million ({{downsized-offering|downsized}}), its pricing release and prospectus say; Renaissance Capital puts the deal at $298 million. Cutting both the price and the share count means buyers would not take the planned amount of stock at the planned price. The banks had an {{underwriters-option|option}} on 2,550,000 more shares.",
+    "proceeds": "Most of the money did not go to the company: existing stockholders sold 11,285,714 shares, about two-thirds of the deal, and Lyntris sold 5,714,286 ({{secondary-shares|secondary shares}}). Lyntris said it would use its part to repay about $60.0 million owed under its new revolving credit facility, with the rest for general purposes ({{use-of-proceeds|use of proceeds}}). Trive is handing its shares to its own investors, who will own about 59% of the company; a quarter of those shares unlock 180 days after the IPO, about mid-February 2027, and the rest in steps through 720 days, the prospectus says.",
+    "performance": "It first traded at $15.50 on August 19, 11.43% below the IPO price, and its last regular-session trade that day was $15.07, down 13.89%, Massive shows (Renaissance gives −14.2%). On Tuesday it closed at $14.05, up 0.36% on the day and 19.7% below the IPO price, Stock Analysis showed. The company's third-quarter release on November 4 was headlined \"Revenue Surges 90% As Backlog More Than Doubles\" (Business Wire via Finviz); the sources read do not give the figures.",
+    "take": "Priced generously for buyers who waited: a downsized deal below the range still fell on day one, a sign demand was weak. The company is growing fast and its losses are small next to its revenue, but two-thirds of the money went to selling holders rather than the business. The main risk to watch is supply: about 59% of the stock is moving to Trive's investors, and a quarter of that can be sold from mid-February."
+   },
+   {
+    "company": "Orion180 Insurance Group Inc.",
+    "ticker": "OIG",
+    "exchange": "Nasdaq",
+    "priced": "2026-09-17",
+    "price": "$12.00",
+    "range": "$15.00–$17.00",
+    "vsRange": "below",
+    "raised": "$240 million, before the underwriters' option",
+    "about": "Orion180 is a Melbourne, Florida, insurer that writes {{excess-surplus-insurance|excess and surplus (E&S)}} home insurance, concentrated in the US Southeast across 14 states, Renaissance Capital says. Homeowners pay it premiums for cover that standard insurers will not write. It had revenue of $123.5 million and net income of $16.3 million in 2025, and revenue of $80.1 million with $13.5 million of profit in the first half of 2026, its prospectus says.",
+    "pricing": "It sold 20 million shares at $12, below its $15 to $17 {{ipo-price-range|range}}, raising $240 million and giving it a diluted market value of $1.2 billion, Renaissance Capital said. Reinsurance News said it had targeted $300 million to $340 million. Pricing $3 below the bottom of the range shows buyers were only willing to pay much less than the company and its banks had hoped. The banks had an {{underwriters-option|option}} on 3 million more shares, worth up to $36 million.",
+    "proceeds": "All the shares were new, so the money went to the company: about $220 million after costs, the prospectus says ({{use-of-proceeds|use of proceeds}}). It may use part of it to repay some of the $282 million it owes under its new credit facility. Founder and chief executive Kenneth Gregg holds about 93.9% of the votes after the IPO ({{dual-class-shares|dual-class shares}}).",
+    "performance": "It first traded at $11.50 on September 18, 4.17% below the IPO price, and its last regular-session trade that day was $11.77, Massive shows; Renaissance gives a first-day return of −2.8%, a source disagreement. On Tuesday it closed at $9.91, up 1.64% on the day and 17.4% below the IPO price, Stock Analysis showed. The sources read do not explain the slide.",
+    "take": "Priced well for buyers at the time, since it is profitable and growing, but the stock has still lost 17% as the market sold off. A cut of $3 below the range and a weak debut say investors doubted the valuation of a home insurer concentrated in hurricane-exposed states. The founder's 93.9% of the votes means outside shareholders have little say. Watch the 180-day {{lock-up|lock-up}} for insiders, which ends around mid-March 2027."
+   }
+  ],
+  "pipeline": [
+   "LIS Technologies, an Oak Ridge, Tennessee, developer of laser-based uranium enrichment with no revenue, plans to sell 3.1 million shares at $5 to $7 on Nasdaq and is expected to trade on Wednesday, Stock Analysis and IPOScoop say.",
+   "Primagrove set terms of 6.25 million shares at $4 to $6, about $31.25 million, with no date set, Stock Analysis says.",
+   "RegenLab USA, a regenerative medicine company founded in Switzerland, set terms of 2.5 million shares at $6 to $8 on Nasdaq, with no date set, Stock Analysis says."
+  ]
+ },
+ "headlines": [
+  "China's industrial output rose 4.6% from a year earlier in November and retail sales only 0.5%, while fixed-asset investment fell 8.9% in January to November and property investment 22.1%, China's statistics bureau said.",
+  "UK unemployment was 4.7% in August to October and regular pay grew 3.4% from a year earlier, the Office for National Statistics said.",
+  "Germany's DAX fell about 0.9% to its lowest since November 25 after the ZEW survey of investor expectations fell more than expected, and Japan's Nikkei 225 fell 0.83% to 58,198, Trading Economics said.",
+  "After the close, Worthington Enterprises rose more than 12% after adjusted earnings of 90 cents a share beat the 71 cents expected, and Trimble rose almost 2% after agreeing to sell its transportation and logistics unit for $2.2 billion, Swingfolio said."
+ ],
+ "watch": {
+  "when": "Wed, Dec. 16 to Fri, Dec. 18",
+  "title": "Retail sales, Micron and three central banks",
+  "text": "On Wednesday at 8:30 a.m. ET, November {{retail-sales|retail sales}} come out (Swingfolio); Wells Fargo expects them to be flat as lower gasoline prices weigh on sales, FXStreet said, and LIS Technologies is expected to start trading. On Thursday, Wells Fargo expects the European Central Bank to raise its deposit rate to 2.75% and the Bank of England to hold at 4.00%, though it says the consensus now favors a BoE hike; it also expects November housing starts to fall 2.1%. Micron reports after Thursday's close, Swingfolio said. On Friday, Wells Fargo expects the Bank of Japan to raise its rate to 1.50%, its third hike of the year."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Tuesday 12/15/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 15 Dec 2026: S&P 500 -1.30%, Oracle +9.86%",
+   "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 15, 2026",
+   "url": "https://investrade.com/market-review-december-15-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US Stocks Close Lower",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Bureau of Labor Statistics",
+   "title": "Producer Price Index News Release summary, November 2026",
+   "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+  },
+  {
+   "name": "CNBC",
+   "title": "PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4%",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+  },
+  {
+   "name": "CNBC",
+   "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10-Year Yield Eases Slightly",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Federal Reserve Bank of New York",
+   "title": "Empire State Manufacturing Survey, December 2026",
+   "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview"
+  },
+  {
+   "name": "Federal Reserve Bank of New York",
+   "title": "Undiscovered Country (John C. Williams), December 15, 2026",
+   "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "Supervision and Regulation: testimony of Vice Chair for Supervision Michelle W. Bowman, December 15, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Oracle (ORCL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/orcl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Cloudflare (NET) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/net/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "JPMorgan Chase (JPM) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/jpm/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Financial Select Sector SPDR Fund (XLF) Price History",
+   "url": "https://stockanalysis.com/etf/xlf/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "SPDR S&P Regional Banking ETF (KRE) Price History",
+   "url": "https://stockanalysis.com/etf/kre/history/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar: Dollar Eases After Eight-Week Rally",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Euro",
+   "url": "https://tradingeconomics.com/euro-area/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Japanese Yen",
+   "url": "https://tradingeconomics.com/japan/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil: Oil Holds at Four-Month Low",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Germany Stock Market (DAX)",
+   "url": "https://tradingeconomics.com/germany/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Japan Stock Market (Nikkei 225)",
+   "url": "https://tradingeconomics.com/japan/stock-market"
+  },
+  {
+   "name": "National Bureau of Statistics of China",
+   "title": "National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November",
+   "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"
+  },
+  {
+   "name": "Office for National Statistics",
+   "title": "Labour market overview, UK: December 2026",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/Latest"
+  },
+  {
+   "name": "FXStreet (Wells Fargo)",
+   "title": "Economics Week Ahead",
+   "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "IPO Calendar",
+   "url": "https://www.iposcoop.com/ipo-calendar/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lyntris Inc. Announces Pricing of its Initial Public Offering (8-K exhibit 99.1), August 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002132582/000119312526359991/d821382dex991.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Lyntris Inc. registration statement (S-1/A), August 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002132582/000119312526346328/d23330ds1a.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Lyntris IPO profile",
+   "url": "https://www.renaissancecapital.com/Profile/LYNX/Lyntris/IPO"
+  },
+  {
+   "name": "Massive",
+   "title": "Lyntris IPO (LYNX): price, date and first-day trading",
+   "url": "https://massive.com/quote/LYNX/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lyntris (LYNX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/lynx/history/"
+  },
+  {
+   "name": "Business Wire via Finviz",
+   "title": "Lyntris Announces Third Quarter Fiscal 2026 Results",
+   "url": "https://finviz.com/news/416041/lyntris-announces-third-quarter-fiscal-2026-results"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "E&S home insurer Orion180 Insurance Group prices IPO at $12, below the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/121731/eands-home-insurer-orion180-insurance-group-prices-ipo-at-12-below"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Orion180 Insurance IPO profile",
+   "url": "https://www.renaissancecapital.com/Profile/OIG/Orion180-Insurance/IPO"
+  },
+  {
+   "name": "Reinsurance News",
+   "title": "Orion180 prices IPO at $12 a share, raises $240m",
+   "url": "https://www.reinsurancene.ws/orion180-prices-ipo-at-12-a-share-raises-240m/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Orion180 Insurance Group final prospectus (424B4), September 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026062794/orion180-424b4.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Orion180 Insurance IPO (OIG): price, date and first-day trading",
+   "url": "https://massive.com/quote/OIG/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Orion180 Insurance Group (OIG) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/oig/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS)",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Primagrove (YHTE)",
+   "url": "https://stockanalysis.com/stocks/yhte/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "RegenLab USA (RGNA)",
+   "url": "https://stockanalysis.com/stocks/rgna/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Headline producer prices fell 0.1% in November, yet traders raised the odds of a January Fed hike. Why?",
+   "options": [
+    "Producer prices outside food and energy rose faster than forecast",
+    "The headline drop came from services, which the Fed watches most",
+    "A falling PPI means firms will pass bigger price cuts to shoppers",
+    "Gasoline prices rose, which feeds directly into consumer inflation"
+   ],
+   "answer": 0,
+   "explain": "The headline fell because gasoline dropped 15.6%. Underneath, {{core-inflation|core}} {{ppi|producer prices}} rose 0.4% against a 0.2% forecast and services rose 0.5%, which points to sticky inflation, so {{fedwatch|FedWatch}} odds of a January {{rate-hike|hike}} rose to 82.7% to 85%."
+  },
+  {
+   "q": "The 2-year yield fell 5 basis points and the 10-year only 2. What happened to the yield curve?",
+   "options": [
+    "It flattened, because long-term yields fell further than short ones",
+    "It inverted, because the 2-year yield moved above the 10-year yield",
+    "It steepened, because the gap between 10-year and 2-year widened",
+    "It was unchanged, because both yields fell on the same trading day"
+   ],
+   "answer": 2,
+   "explain": "The 10-year minus 2-year gap widened from 0.14 to 0.17 percentage point. A wider gap is a {{curve-steepening|steeper}} {{yield-curve|yield curve}}; here it came from short-term yields falling faster."
+  },
+  {
+   "q": "Up to 303 million Anthropic shares left their lock-up on Tuesday. What does the textbook predict, and what happened?",
+   "options": [
+    "A rise as new buyers arrive; the stock fell 4.88% as holders sold",
+    "A fall as supply of shares rises; the stock instead rose 4.88%",
+    "No change, since unlocked shares can't be sold for another year",
+    "A fall as the company issues new stock; the stock fell sharply"
+   ],
+   "answer": 1,
+   "explain": "When a {{lock-up|lock-up}} ends, early holders can sell, so the textbook expects a fall. Anthropic instead rose 4.88% to $129.22. The sources read give no direct reason; Investrade noted its planned Nasdaq-100 {{index-inclusion|inclusion}} on December 21."
+  },
+  {
+   "type": "short",
+   "q": "Gold rose 1.31% on a day when inflation news was hawkish. What explains the rise?",
+   "model": "Gold pays no interest, so it gains when yields fall, and it gets cheaper for foreign buyers when the {{dollar-index|dollar}} weakens. On Tuesday Treasury yields fell as investors bought bonds for safety during the stock sell-off ({{flight-to-safety|flight to safety}}), and the dollar eased, which Investrade said supported gold.",
+   "points": [
+    "Treasury yields fell, which lowers the cost of holding gold",
+    "The dollar eased, which makes gold cheaper abroad",
+    "Both came from safety buying as stocks fell, outweighing the hawkish data"
+   ]
+  }
+ ]
+}

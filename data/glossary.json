@@ -2437,6 +2437,75 @@
       "related": [
         "clinical-trial-phases"
       ]
+    },
+    "trade-margins": {
+      "term": "Trade services margins (PPI)",
+      "category": "Economic data",
+      "firstSeen": "2026-12-15",
+      "definition": "In the Producer Price Index, the part that measures the markup wholesalers and retailers earn: the price they sell at minus what they paid for the goods. When margins widen, the PPI rises even if the goods themselves cost the same.",
+      "why": "On December 15, 2026, the BLS said nearly half of November's rise in services prices came from a 0.8% advance in margins for trade services.",
+      "chain": [
+        "A store buys a product from a supplier and sells it at a markup.",
+        "The BLS counts a wider markup as a higher price for the store's service.",
+        "Wider margins push up the PPI and can show firms passing on costs.",
+        "Because margins swing a lot, economists also watch a core measure that leaves them out."
+      ],
+      "related": [
+        "ppi",
+        "core-inflation"
+      ]
+    },
+    "curve-steepening": {
+      "term": "Yield curve steepening",
+      "category": "Rates",
+      "firstSeen": "2026-12-15",
+      "definition": "A widening of the gap between long-term and short-term Treasury yields, for example the 10-year minus the 2-year. It can happen because short-term yields fall faster (a \"bull steepener\") or long-term yields rise faster (a \"bear steepener\").",
+      "why": "On December 15, 2026, the 2-year yield fell 5 basis points and the 10-year 2, so the 10-year minus 2-year gap widened to 0.17 percentage point from 0.14.",
+      "chain": [
+        "Short-term yields mostly follow expected Fed policy.",
+        "Long-term yields also reflect growth, inflation and the extra pay for lending longer.",
+        "When short-term yields fall faster, the curve steepens.",
+        "Traders read the shape of the curve for clues about the economy and the Fed."
+      ],
+      "related": [
+        "yield-curve",
+        "two-year-yield",
+        "treasury-yield"
+      ]
+    },
+    "downsized-offering": {
+      "term": "Downsized offering",
+      "category": "Market structure",
+      "firstSeen": "2026-12-15",
+      "definition": "A share sale in which fewer shares are sold than first planned, often at a lower price too. It usually means buyers would not take the full amount at the planned price.",
+      "why": "Lyntris planned to sell 24 million shares at $19 to $22 but sold 17 million at $17.50 in its August 2026 IPO, and the stock fell on its first day.",
+      "chain": [
+        "Banks gather orders at different prices before an IPO.",
+        "If orders are thin, the company sells fewer shares, a lower price, or both.",
+        "A downsized deal signals weak demand.",
+        "Weak demand often means a weak first day of trading."
+      ],
+      "related": [
+        "upsized-offering",
+        "ipo-price-range",
+        "ipo"
+      ]
+    },
+    "excess-surplus-insurance": {
+      "term": "Excess and surplus (E&S) insurance",
+      "category": "Companies",
+      "firstSeen": "2026-12-15",
+      "definition": "Insurance for risks that standard insurers will not cover, such as homes in areas exposed to hurricanes. E&S insurers face fewer state rules on prices and policy terms, so they can charge more for harder risks.",
+      "why": "Orion180, which priced its IPO at $12 in September 2026, below its $15 to $17 range, writes E&S home insurance concentrated in the US Southeast, Renaissance Capital says.",
+      "chain": [
+        "Standard insurers pull back from risky areas.",
+        "Homeowners there turn to E&S insurers.",
+        "E&S insurers can set higher prices, which can mean higher profits.",
+        "But a large storm in one region can cause big losses at once."
+      ],
+      "related": [
+        "ipo"
+      ]
     }
   }
 }
