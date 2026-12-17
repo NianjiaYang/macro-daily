@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-16",
+ "weekday": "Wednesday",
+ "title": "Chip stocks surge 6% on talk of more China sales, lifting the S&P 500 1.2% as yields and the dollar climb",
+ "oneLiner": "The S&P 500 rose 1.17%, the Nasdaq 1.48% and the Dow 0.42%, the biggest gain since the day after Thanksgiving, AP said, as the PHLX Semiconductor Index jumped 5.99% after reports that President Trump told Xi Jinping the US would sell more chips to China; Micron rose 7.87% on an Apple memory deal and Jabil 20.99% after raising its forecast. November {{retail-sales|retail sales}} were flat, but the {{control-group|control group}} that feeds GDP rose 0.7% against 0.4% expected. That pushed Treasury yields up (2-year +4 bp to 4.71%, 10-year +6 bp to 4.90%) and the dollar index to its highest since March 2025, which sank gold 2.66%. Oil rose about 3% on a surprise fall in US crude stocks. LIS Technologies, a uranium enrichment start-up, rose 17.17% in its {{ipo|IPO}} debut.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+0.42%",
+   "note": "47,916.42; +202.91 points",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+1.17%",
+   "note": "6,974.08; best day since Nov. 27",
+   "dir": "up",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+1.48%",
+   "note": "23,448.50; back up for the year",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "+0.82%",
+   "note": "2,606.77",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+5.99%",
+   "note": "9,369.93; China export reports",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "+3.41%",
+   "note": "$123.28",
+   "dir": "up",
+   "term": "export-controls"
+  },
+  {
+   "label": "Micron",
+   "value": "+7.87%",
+   "note": "$801.79; Apple memory deal",
+   "dir": "up"
+  },
+  {
+   "label": "Jabil",
+   "value": "+20.99%",
+   "note": "$287.42; raised its forecast",
+   "dir": "up",
+   "term": "earnings-guidance"
+  },
+  {
+   "label": "Anthropic",
+   "value": "+1.69%",
+   "note": "$131.40",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "23.77",
+   "note": "−6.42%",
+   "dir": "down",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.90%",
+   "note": "+6 bp",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.71%",
+   "note": "+4 bp",
+   "dir": "up",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$78.34",
+   "note": "+2.97% at settlement",
+   "dir": "up",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,638.80",
+   "note": "−2.66% at settlement",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$43,998",
+   "note": "−2.61%",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "≈ 106.6",
+   "note": "+0.80% to +0.82%; highest since March 2025",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "Chipmakers lead the biggest gain since Thanksgiving week",
+   "paragraphs": [
+    "The S&P 500 rose 80.62 points, or 1.17%, to 6,974.08, the Dow rose 202.91 points, or 0.42%, to 47,916.42, and the Nasdaq composite rose 342.07 points, or 1.48%, to 23,448.50, AP and Swingfolio said; Trading Economics gives the same percentages. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 21.22 points, or 0.82%, to 2,606.77. AP called it the biggest gain since the day after Thanksgiving and said the Nasdaq is back above where it started the year, while the Dow is still down for 2026. Stocks flipped between small gains and losses early, AP said, and Investrade said they spiked late with no single headline behind it.",
+    "The gain was led by a few groups ({{market-breadth|market breadth}}): 146 of 250 large stocks rose, and the equal-weight S&P 500 fund rose only 0.73%, Swingfolio said. Swingfolio estimated that 12 chipmakers added about 53 of the S&P 500's 117 basis points. Technology (XLK +2.99%) was the best sector and consumer discretionary (XLY −0.29%) the worst, by Swingfolio's sector funds. The rally was a {{risk-on|risk-on}} day: the {{vix|VIX}} fell 6.42% to 23.77, Yahoo Finance showed. Airlines fell as oil rose, and stocks fell across much of Europe and Asia, AP said."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Talk of more chip sales to China, an Apple deal for Micron and a Jabil beat",
+   "paragraphs": [
+    "The PHLX Semiconductor Index rose 529.74 points, or 5.99%, to 9,369.93, Yahoo Finance showed. Investrade said chips jumped after reports that Trump and Xi agreed to cooperate on chips at their dinner after the G20 meeting, with Trump open to selling more chips to China; Swingfolio, citing Benzinga, said the White House had not confirmed the Chinese state media account. Later, Treasury Secretary Scott Bessent said Nvidia chips up to and including the H200 will be sold to China but more advanced chips will stay restricted, Investrade said ({{export-controls|export controls}}). Nvidia rose 3.41% to $123.28 and AMD 9.30% to $454.45, Stock Analysis showed.",
+    "Micron rose 7.87% to $801.79 after agreements with Apple to develop memory for Apple's own 5G modems, with about $8.5 billion of financial commitments, Investrade and Swingfolio said; Micron reports results on Thursday. Jabil, which makes electronics for other companies, rose 20.99% to $287.42, its best day since March 2009, Swingfolio said, citing Kiplinger. Its first-quarter earnings of $4.96 a share beat the $4.05 expected, and it raised its full-year forecast to $22.25 a share from $17.75 ({{earnings-guidance|guidance}}), Investrade said. Data-center stocks also rose after Chevron and a partner won Texas permits for a gas-fired power plant to serve a Microsoft data center, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "Retail sales are flat, but the core of spending beats forecasts",
+   "paragraphs": [
+    "{{retail-sales|Retail sales}} were unchanged in November, as expected, after a 0.3% rise in October that was revised up from 0.2%, Investrade and Trading Economics said, citing the Census Bureau. Gas station sales fell 5.3%, largely because pump prices fell, and the figures are not adjusted for inflation, Trading Economics said. Excluding autos and gasoline, sales rose 0.7% against 0.6% expected, Investrade said, and the {{control-group|control group}}, which feeds into the GDP figures for consumer spending, rose 0.7% against 0.4% expected, Trading Economics said. Clothing stores (+1.8%) and restaurants and bars (+0.8%) were among the gainers.",
+    "Other data were weaker. {{industrial-production|Industrial production}} fell 0.1% in November against a 0.1% rise expected, manufacturing output fell 0.2%, and {{capacity-utilization|capacity utilization}} slipped to 76.7%, Investrade said. S&P Global's December flash {{pmi|PMIs}} missed forecasts: services 51.7 against 54.4 expected and manufacturing 52.2 against 54, with the composite down to 51.3 from 53.7. The {{nahb-index|NAHB builders' index}} fell to 24 from 25."
+   ]
+  },
+  {
+   "kicker": "Rates & the Fed",
+   "title": "Yields climb as hike bets hold and safety buying fades",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} rose 4 {{basis-point|basis points}} to 4.71%, the 10-year {{treasury-yield|Treasury yield}} rose 6 basis points to 4.90% and the 30-year rose 6 basis points to 5.30%. Trading Economics said the 10-year rebounded from a three-month low as risk appetite recovered, halting the buying of safe Treasurys, and pointed to the strong control-group figure. Because the 10-year rose more, the gap between 10-year and 2-year yields widened to 0.19 percentage point from 0.17 ({{curve-steepening|a steeper curve}}).",
+    "Traders put the chance of a January Fed {{rate-hike|hike}} at 83%, by CME's {{fedwatch|FedWatch}} tool as cited by Trading Economics on its gold page; its currency page gives about 78%, with odds of a March hike near 49%. Fed Vice Chair for Supervision Michelle Bowman said inflation \"remains elevated and more persistent than I expected\" and that she is \"prepared to adjust my views on the appropriate path of policy as conditions require,\" according to her speech on the Fed's website. She said she will watch whether recent declines in energy prices continue."
+   ]
+  },
+  {
+   "kicker": "Anthropic",
+   "title": "Anthropic adds to its unlock-day gain amid lawsuits and debt talk",
+   "paragraphs": [
+    "Anthropic rose 1.69% to $131.40, Stock Analysis showed, a day after up to 303 million of its shares left their {{lock-up|lock-up}}; it is now 58.3% above its $83 IPO price, Massive shows. Investrade passed on two reports: Axios said Rhode Island, New Mexico, Kentucky and New Hampshire sued AI companies including OpenAI, Anthropic, Alphabet and Meta seeking to halt their new models, and Bloomberg said Goldman Sachs and Apollo are considering a chip debt deal for Anthropic. The sources read do not say how either affected the stock."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold, oil & crypto",
+   "title": "A 21-month high for the dollar sinks gold; a crude draw lifts oil",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose 0.80% to about 106.56, its highest since March 2025, Trading Economics said (Swingfolio: +0.82% to 106.58), as the retail sales data strengthened expectations of more Fed hikes. Investrade said the index has gained about 1.5% since last week's Fed meeting, and the euro fell about 0.7% to around $1.067. February gold fell $99.30, or 2.66%, to settle at $3,638.80, a two-week low, and March silver fell 3.61% to $41.77, as the stronger dollar and hike expectations weighed, Investrade said.",
+    "January {{wti|WTI}} crude rose $2.26, or 2.97%, to settle at $78.34 a barrel, and {{brent|Brent}} rose $3.01, or 3.62%, to $86.18, Investrade said. The Energy Information Administration said US {{crude-inventories|crude stocks}} fell 2.1 million barrels in the week to December 11, against a 860,000-barrel rise expected in a Reuters poll, Investrade said; Trading Economics called it the first weekly fall in six weeks and also cited a second Qatari LNG tanker reported damaged near the Strait of Hormuz. {{bitcoin|Bitcoin}} fell 2.61% to $43,998, Swingfolio said; Investrade said it touched $42,501 and is down 28% so far in December."
+   ]
+  },
+  {
+   "kicker": "Banks",
+   "title": "Bank funds snap 12-day losing streaks",
+   "paragraphs": [
+    "The financial sector fund (XLF) rose 0.68% and the KRE regional-bank fund 0.50%, Stock Analysis showed, and Investrade said KRE and the KBE bank fund both ended 12-day losing streaks. Stephens upgraded seven regional banks after the sell-off ({{analyst-upgrade|upgrade}}), Investrade said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Reports that the US will sell more chips to China",
+    "asset": "Chip stocks",
+    "expected": "Rise. Looser export limits open a large market again, so chipmakers' expected sales go up.",
+    "actual": "The PHLX Semiconductor Index rose 5.99%, AMD 9.30% and Nvidia 3.41%.",
+    "why": "The link held. Investrade and Trading Economics tied the chip rally to the Trump–Xi reports, and Bessent later said chips up to Nvidia's H200 will be sold to China.",
+    "puzzle": false
+   },
+   {
+    "driver": "The retail sales control group rose 0.7%, against 0.4% expected",
+    "asset": "The dollar",
+    "expected": "Rise. Strong spending keeps the Fed hiking, and higher US rates attract money into dollars.",
+    "actual": "The dollar index rose 0.80% to about 106.56, its highest since March 2025.",
+    "why": "The link held. Trading Economics said the data strengthened expectations of further Fed rate hikes.",
+    "puzzle": false
+   },
+   {
+    "driver": "A stronger dollar and higher Treasury yields",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher yields make it less attractive, and a stronger dollar makes it dearer for foreign buyers.",
+    "actual": "February gold fell 2.66% to settle at $3,638.80, a two-week low, and silver fell 3.61%.",
+    "why": "The link held. Investrade and Trading Economics both blamed the stronger dollar and expectations of more hikes.",
+    "puzzle": false
+   },
+   {
+    "driver": "The dollar rose to a 21-month high",
+    "asset": "Crude oil",
+    "expected": "Fall. Oil is priced in dollars, so a stronger dollar makes it dearer for other countries and tends to weigh on its price.",
+    "actual": "WTI rose 2.97% to $78.34 and Brent 3.62% to $86.18.",
+    "why": "Supply news outweighed the dollar: US crude stocks fell 2.1 million barrels when a rise was expected, Investrade said, and Trading Economics cited a damaged LNG tanker near the Strait of Hormuz.",
+    "puzzle": true
+   },
+   {
+    "driver": "The 10-year Treasury yield rose 6 basis points to 4.90%",
+    "asset": "Technology stocks",
+    "expected": "Fall. Higher yields shrink today's value of profits far in the future, which hurts growth stocks most.",
+    "actual": "The technology sector fund rose 2.99% and the Nasdaq 1.48%.",
+    "why": "Company news outweighed rates: the China chip reports, Micron's Apple deal and Jabil's raised forecast drove the gains, Investrade said. Trading Economics said yields rose partly because investors stopped buying bonds for safety as stocks recovered.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "One small operating company went public this week: LIS Technologies priced at $6 on Tuesday night and began trading on Wednesday, the first operating-company IPO since Anthropic on November 19; a blank-check company, Kartoon Studios Acquisition, also set a $115 million deal for Wednesday, Stock Analysis shows. Stock Analysis shows no IPOs scheduled for next week. IPO watch covers LIS and revisits Anthropic, which is back in the news.",
+  "items": [
+   {
+    "company": "LIS Technologies Inc.",
+    "ticker": "LIS",
+    "exchange": "Nasdaq",
+    "priced": "2026-12-15",
+    "price": "$6.00",
+    "range": "$5.00–$7.00",
+    "vsRange": "within",
+    "raised": "$18.6 million, before the underwriters' option",
+    "about": "LIS Technologies, based in Oak Ridge, Tennessee, is an early-stage company developing laser-based uranium enrichment, a process called CRISLA, to make fuel for nuclear power plants, including small modular reactors, its prospectus says. It has no revenue yet and needs a Nuclear Regulatory Commission licence before it can build a commercial plant. It lost $29.7 million in the nine months to July 31, 2026 and $21.5 million in the year to October 31, 2025, and had 29 employees, IPOScoop says.",
+    "pricing": "It sold 3.1 million shares at $6, the midpoint of its $5 to $7 {{ipo-price-range|range}}, raising $18.6 million, TheFly and IPOScoop said; it had raised the share count from 2.83 million in its first filing while keeping the range ({{upsized-offering|upsized}}). At $6 the company was worth about $449 million, IPOScoop says. A midpoint price means demand matched expectations: not strong enough to push the price up, not weak enough to cut it. The banks, led by Titan Partners, have a 30-day {{underwriters-option|option}} on 465,000 more shares.",
+    "proceeds": "All the shares were new, so the money goes to the company: about $16.4 million after costs at $6, or $19.0 million if the banks use their option, its prospectus says ({{use-of-proceeds|use of proceeds}}). It plans to spend it on research and development of its enrichment technology, including site work at its LIST Island site and test work, on marketing and business development, and on working capital. It had $18.8 million of cash at July 31, 2026.",
+    "performance": "It first traded at $6.50 at 11:45 a.m. ET on Wednesday, was briefly halted for volatility minutes later ({{trading-halt|trading halt}}), TheFly reported on Stock Analysis, and traded between $6.50 and $8.08, Massive shows. It closed at $7.03, up 17.17% from the IPO price, Stock Analysis showed, on volume of 1.52 million shares, about half the shares sold. The sources read give no specific reason for the rise beyond interest in its plan to cut US reliance on China and Russia for enriched uranium, the subject of a Fox Business interview with its chief executive listed on Stock Analysis.",
+    "take": "Priced fairly for the company and well for buyers, who made 17% on day one, though a midpoint price on an upsized deal suggests demand was solid rather than hot. The risks are large: no revenue, a licence still to win, and a nine-month loss bigger than the money raised, so more fundraising is likely. Only 3.1 million of about 74.8 million shares were sold, a small {{public-float|float}} that makes the price jumpy, as the halt showed. Watch the 180-day {{lock-up|lock-up}} for officers and directors, which ends in mid-June 2027."
+   },
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "about $81.3 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models; its Class A shares trade on the Nasdaq. Stock Analysis puts its market value at about $1.80 trillion and its revenue over the last 12 months at $35.28 billion.",
+    "pricing": "It sold 980 million shares at $83, above its $70 to $78 {{ipo-price-range|range}}, Anthropic's release and Massive say. Pricing above the range means orders far exceeded the shares on offer, so the company could ask more. The banks had a 30-day {{underwriters-option|option}} on up to 147 million more shares, and Anthropic's news page lists a November 20 announcement of the closing \"including full exercise\" of it.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose money goes to them, not the company, Anthropic's release says ({{secondary-shares|secondary shares}}). The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It closed its first day, November 19, at $97.17, Stock Analysis showed. On Wednesday it rose 1.69% to $131.40, trading between $125.36 and $134.57 on about 143 million shares, and it is now 58.3% above the IPO price, Stock Analysis and Massive show. Investrade relayed reports that four states sued AI companies including Anthropic to halt new models and that Goldman Sachs and Apollo are considering a chip debt deal for it; Stock Analysis lists a report that it is joining the Nasdaq-100 under a fast-entry rule ({{index-inclusion|index inclusion}}). The sources read do not say what drove Wednesday's gain.",
+    "take": "The deal still looks priced well for the company and generously for buyers, who are up about 58%. The first lock-up test has passed without a fall: the stock rose on Tuesday and again on Wednesday as up to 303 million shares became free to sell. The new risks are legal and financial: state lawsuits aimed at halting new models, and talk of borrowing to pay for chips, which would add debt to a company spending heavily on AI. Watch the Nasdaq-100 entry, which brings buying by index funds."
+   }
+  ],
+  "pipeline": [
+   "Kartoon Studios Acquisition, a blank-check company, set a $115 million NYSE deal of 11.5 million shares at $10 for Wednesday, Stock Analysis shows.",
+   "Stock Analysis shows no IPOs scheduled for next week."
+  ]
+ },
+ "headlines": [
+  "First Majestic Silver agreed to buy Endeavour Silver in a stock-and-cash deal valued at about $2.6 billion; Endeavour rose 16.27% and First Majestic fell 10.96%, Swingfolio said.",
+  "Stellantis fell 9.60% to a record low below $3 after reports that payments to suppliers will slip into 2027, Swingfolio said, citing CNBC.",
+  "Fervo Energy rose 22.59% on a conditional Department of Energy loan of up to $4.8 billion for its Utah geothermal site, and Praxis Precision Medicines fell 8.57% after the FDA declined to approve its epilepsy drug, Swingfolio said.",
+  "After the close, Lennar fell 7.00% in extended trading after fourth-quarter earnings of 79 cents a share excluding one-time items missed the $1.42 expected, and MillerKnoll slid more than 17% after cutting its forecast, Swingfolio said, citing CNBC.",
+  "Trump and Xi did not announce an extension of their tariff truce, which expires on January 10, Swingfolio said, citing Kiplinger."
+ ],
+ "watch": {
+  "when": "Thu, Dec. 17 to Fri, Dec. 18",
+  "title": "Micron, Nike and a wave of central bank decisions",
+  "text": "On Thursday, six central banks announce rate decisions, Investrade said, with the European Central Bank expected to hike; the Bank of England also decides Thursday and the Bank of Japan on Friday, Trading Economics said. Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee amid scrutiny of Nvidia's chip export limits. Micron, Accenture, Cintas, Nike, General Mills, FactSet, CarMax and BlackBerry report earnings, Investrade said; Micron's results after Thursday's close are expected to give another key reading on the AI trade, Trading Economics said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Wednesday 12/16/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 16 Dec 2026: S&P 500 +1.17%, AMD +9.30%",
+   "url": "https://swingfolio.com/daily/us/2026-12-16/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 16, 2026",
+   "url": "https://investrade.com/market-review-december-16-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Stock Market",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10-Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Retail Sales",
+   "url": "https://tradingeconomics.com/united-states/retail-sales"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Federal Reserve",
+   "title": "Speech by Vice Chair for Supervision Bowman on cross currents in the U.S. economy and outlook for monetary policy, December 16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Advanced Micro Devices (AMD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/amd/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Jabil (JBL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/jbl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Financial Select Sector SPDR Fund (XLF) Price History",
+   "url": "https://stockanalysis.com/etf/xlf/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "SPDR S&P Regional Banking ETF (KRE) Price History",
+   "url": "https://stockanalysis.com/etf/kre/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Stellantis (STLA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/stla/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Fervo Energy (FRVO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/frvo/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Praxis Precision Medicines (PRAX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/prax/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Lennar (LEN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/len/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Statistics",
+   "url": "https://stockanalysis.com/stocks/lis/statistics/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "LIS Technologies Inc. registration statement (S-1/A, Amendment No. 2), November 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "LIS Technologies IPO (LIS): price, date and first-day trading",
+   "url": "https://massive.com/quote/LIS/ipo"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Headline retail sales were flat in November, yet the dollar hit a 21-month high. Which detail of the report explains that?",
+   "options": [
+    "Gas station sales fell 5.3%, which lowers inflation and invites Fed cuts",
+    "October's sales were revised down, so spending is weaker than thought",
+    "The control group that feeds GDP rose 0.7%, beating the 0.4% forecast",
+    "Auto dealer sales jumped, the part of spending the Fed watches most"
+   ],
+   "answer": 2,
+   "explain": "The headline was held down by cheaper gasoline, which is not adjusted for inflation. The {{control-group|control group}} rose 0.7% against 0.4% expected, a sign of strong spending, so traders expected more Fed {{rate-hike|hikes}} and the {{dollar-index|dollar}} rose."
+  },
+  {
+   "q": "The 10-year yield rose 6 basis points and the 2-year 4. What happened to the yield curve?",
+   "options": [
+    "It steepened, as the 10-year minus 2-year gap widened",
+    "It flattened, as the short end rose faster than the long",
+    "It inverted, as the 2-year yield rose above the 10-year",
+    "It held steady, since both yields rose on the same day"
+   ],
+   "answer": 0,
+   "explain": "The gap between the 10-year and 2-year yields widened from 0.17 to 0.19 percentage point, a {{curve-steepening|steeper}} {{yield-curve|yield curve}}. This time it came from long-term yields rising faster."
+  },
+  {
+   "q": "Oil rose about 3% on a day the dollar reached a 21-month high. What does the textbook predict, and what won out?",
+   "options": [
+    "A rise, since a strong dollar lifts US demand; inventories confirmed it",
+    "No effect, since oil is priced in euros; Gulf supply news drove it",
+    "A fall, since higher yields cut fuel demand; a Fed hike outweighed it",
+    "A fall, since oil gets dearer abroad; a surprise crude draw outweighed it"
+   ],
+   "answer": 3,
+   "explain": "Oil is priced in dollars, so a stronger {{dollar-index|dollar}} usually weighs on it. But US {{crude-inventories|crude stocks}} fell 2.1 million barrels when a rise was expected, and a tanker was reported damaged near the Strait of Hormuz, so supply worries won."
+  },
+  {
+   "type": "short",
+   "q": "LIS Technologies priced its IPO at the midpoint of its range, then rose 17% on its first day and was halted for volatility. What do these facts say about the deal and the stock?",
+   "model": "A midpoint price within the {{ipo-price-range|range}} means demand matched expectations, neither strong enough to raise the price nor weak enough to cut it. The first-day rise meant buyers at $6 did well. Only 3.1 million of about 74.8 million shares were sold, a small {{public-float|float}}, so modest buying can move the price sharply, which is why it was {{trading-halt|halted}}.",
+   "points": [
+    "Midpoint pricing signals demand in line with expectations",
+    "A small float makes the price move sharply",
+    "The 17% gain favored IPO buyers over the company"
+   ]
+  }
+ ]
+}

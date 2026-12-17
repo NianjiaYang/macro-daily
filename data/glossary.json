@@ -2506,6 +2506,74 @@
       "related": [
         "ipo"
       ]
+    },
+    "control-group": {
+      "term": "Retail sales control group",
+      "category": "Economy",
+      "firstSeen": "2026-12-16",
+      "definition": "The part of the monthly retail sales report that leaves out car dealers, gas stations, building materials stores and restaurants. The government uses it to estimate consumer spending on goods in GDP, so economists watch it more closely than the headline.",
+      "why": "In November 2026 headline retail sales were flat, but the control group rose 0.7% against 0.4% expected, Trading Economics said, and the dollar rose to its highest since March 2025.",
+      "chain": [
+        "Cars and gasoline swing with prices and are left out.",
+        "The control group shows the steadier core of spending.",
+        "A strong reading means faster GDP growth.",
+        "Traders expect more Fed hikes, so yields and the dollar rise."
+      ],
+      "related": [
+        "retail-sales",
+        "gdp"
+      ]
+    },
+    "capacity-utilization": {
+      "term": "Capacity utilization",
+      "category": "Economy",
+      "firstSeen": "2026-12-16",
+      "definition": "The share of the country's factories, mines and utilities' possible output that is actually being used, published monthly by the Federal Reserve with industrial production. A high rate means little spare room, which can push up prices; a falling rate signals slack.",
+      "why": "Capacity utilization slipped to 76.7% in November 2026 as industrial production fell 0.1%, Investrade said.",
+      "chain": [
+        "Demand for goods slows.",
+        "Factories run fewer shifts and capacity utilization falls.",
+        "Spare capacity eases pressure on prices.",
+        "That can make the Fed less worried about inflation."
+      ],
+      "related": [
+        "industrial-production"
+      ]
+    },
+    "risk-on": {
+      "term": "Risk-on",
+      "category": "Markets",
+      "firstSeen": "2026-12-16",
+      "definition": "A market mood in which investors buy riskier assets, such as stocks and especially growth stocks, and sell safe ones, such as Treasurys. It is the opposite of risk-off.",
+      "why": "On December 16, 2026, chip stocks jumped 5.99% and the VIX fell 6.42%, and Trading Economics said Treasury yields rose as a recovery in risk appetite halted the buying of safe bonds.",
+      "chain": [
+        "Good news arrives, such as a strong earnings report.",
+        "Investors buy stocks and sell safe bonds.",
+        "Stock prices rise and Treasury yields rise.",
+        "The VIX, a gauge of expected swings, falls."
+      ],
+      "related": [
+        "risk-off",
+        "vix",
+        "flight-to-safety"
+      ]
+    },
+    "trading-halt": {
+      "term": "Trading halt (volatility pause)",
+      "category": "Markets",
+      "firstSeen": "2026-12-16",
+      "definition": "A short stop in trading in one stock, set off automatically when its price moves too far too fast. In the US a volatility pause usually lasts five minutes, giving buyers and sellers time to catch up before trading resumes.",
+      "why": "LIS Technologies was halted for a volatility pause at 11:49 a.m. ET on its first day, minutes after it first traded at $6.50, TheFly reported on Stock Analysis; it closed at $7.03.",
+      "chain": [
+        "A stock's price jumps or drops sharply in minutes.",
+        "The exchange pauses trading automatically.",
+        "Orders build up and traders reassess the price.",
+        "Trading resumes, often in a calmer way."
+      ],
+      "related": [
+        "public-float",
+        "ipo"
+      ]
     }
   }
 }
