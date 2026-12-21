@@ -2574,6 +2574,75 @@
         "public-float",
         "ipo"
       ]
+    },
+    "triple-witching": {
+      "term": "Triple witching",
+      "category": "Markets",
+      "firstSeen": "2026-12-18",
+      "definition": "The day, four times a year on the third Friday of March, June, September and December, when index futures, index options and stock options all expire together. Traders close or roll over large positions, so trading volume jumps and prices can swing near the close.",
+      "why": "December 18, 2026 was a triple-witching day; Investrade called it the largest options expiration ever, with about $7.6 trillion of contracts in notional value, and the VIX fell 14.67% to 17.39.",
+      "chain": [
+        "Futures and options contracts reach their expiry date together.",
+        "Traders close, settle or roll over their positions.",
+        "Volume jumps and prices can swing, especially near the close.",
+        "Hedges that expire stop supporting or pressing on prices."
+      ],
+      "related": [
+        "vix",
+        "index-inclusion"
+      ]
+    },
+    "nasdaq-100": {
+      "term": "Nasdaq-100",
+      "category": "Markets",
+      "firstSeen": "2026-12-18",
+      "definition": "An index of about 100 of the largest non-financial companies listed on the Nasdaq exchange, weighted by market value. Large funds such as the Invesco QQQ track it, so a company joining the index is bought by those funds.",
+      "why": "Anthropic rose 12.78% to a record $155.07 on December 18, 2026, its last session before joining the Nasdaq-100 with GM, Hilton and Kimberly-Clark, Swingfolio said.",
+      "chain": [
+        "A company is added to the Nasdaq-100.",
+        "Index funds must buy its shares when the change takes effect.",
+        "Traders buy ahead of that demand.",
+        "The price often rises before the change, and the support can fade after."
+      ],
+      "related": [
+        "index-inclusion",
+        "cap-weighting"
+      ]
+    },
+    "nand-flash": {
+      "term": "NAND flash memory",
+      "category": "Companies & sectors",
+      "firstSeen": "2026-12-18",
+      "definition": "The type of memory chip that stores data when the power is off, used in phones, laptops and the solid-state drives in data centers. It is a separate business from DRAM, the fast working memory that AI chips use, so demand and prices for the two can move differently.",
+      "why": "On December 18, 2026 Micron fell 6.22% after it warned of near-term NAND demand weakness from Southeast Asian export restrictions, data-center financing problems and weak consumers, Investrade said, and Sandisk fell 4.38%.",
+      "chain": [
+        "Demand for phones, PCs or data-center storage slows.",
+        "Orders for NAND chips fall and prices soften.",
+        "Memory makers' expected profits drop.",
+        "Their shares fall, even if other parts of the business are strong."
+      ],
+      "related": [
+        "earnings-guidance",
+        "semiconductor-etf"
+      ]
+    },
+    "current-account": {
+      "term": "Current account deficit",
+      "category": "Economic data",
+      "firstSeen": "2026-12-18",
+      "definition": "The broadest measure of a country's trade with the world: goods and services trade plus income earned on investments abroad and money transfers. A deficit means the country pays more to the rest of the world than it earns, and it must borrow from or sell assets to foreigners to cover the gap.",
+      "why": "The US current account deficit widened 39.0% to $361.4 billion in the third quarter of 2026, or 4.4% of GDP, against $320 billion expected, mostly because goods exports fell and goods imports rose, Investrade said.",
+      "chain": [
+        "Imports rise or exports fall.",
+        "The current account deficit widens.",
+        "The country relies more on foreign buyers of its bonds and other assets.",
+        "That can weigh on the currency over time if foreign demand weakens."
+      ],
+      "related": [
+        "trade-deficit",
+        "gdp",
+        "dollar-index"
+      ]
     }
   }
 }

@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-18",
+ "weekday": "Friday",
+ "title": "Tech and cyber stocks cap the best three days since April 2025, and Anthropic jumps 13% before joining the Nasdaq-100",
+ "oneLiner": "The S&P 500 rose 1.46%, the Nasdaq 1.92% and the Dow 1.23%, a third straight gain that gave the S&P 500 its best three-day run since April 2025 and a 3.3% weekly rise, as the biggest tech stocks and cybersecurity shares led and 204 of 250 large stocks rose ({{market-breadth|market breadth}}). Anthropic jumped 12.78% to a record $155.07 on its last day before joining the {{nasdaq-100|Nasdaq-100}}, while Micron fell 6.22% despite beating forecasts, after warning about weak demand for {{nand-flash|NAND memory}}. The {{vix|VIX}} fell 14.67% to 17.39 on a {{triple-witching|triple-witching}} day. Treasury yields barely moved (2-year 4.81%, unchanged; 10-year 4.98%, \u22121 bp), gold fell 1.52% on a stronger dollar, and the Bank of Japan raised its rate to 1.5%, the highest since 1995, yet the yen weakened.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+1.23%",
+   "note": "49,574.63; +600.84 points",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+1.46%",
+   "note": "7,301.33; +3.3% on the week",
+   "dir": "up",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+1.92%",
+   "note": "24,888.18; +5.5% on the week",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "+0.72%",
+   "note": "2,687.17",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+0.14%",
+   "note": "10,194.41; +11.20% on the week",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "+2.50%",
+   "note": "$141.22",
+   "dir": "up",
+   "term": "export-controls"
+  },
+  {
+   "label": "Micron",
+   "value": "\u22126.22%",
+   "note": "$806.37; NAND warning",
+   "dir": "down",
+   "term": "nand-flash"
+  },
+  {
+   "label": "Anthropic",
+   "value": "+12.78%",
+   "note": "$155.07; record close",
+   "dir": "up",
+   "term": "index-inclusion"
+  },
+  {
+   "label": "Nike",
+   "value": "\u22126.65%",
+   "note": "$31.75; sales fell 11%",
+   "dir": "down"
+  },
+  {
+   "label": "VIX",
+   "value": "17.39",
+   "note": "\u221214.67%",
+   "dir": "down",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "4.98%",
+   "note": "\u22121 bp; +10 bp on the week",
+   "dir": "down",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.81%",
+   "note": "unchanged; +7 bp on the week",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$81.25",
+   "note": "\u2212$0.26 at settlement; about +5% on the week",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,677.90",
+   "note": "\u22121.52% at settlement",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$45,562",
+   "note": "\u22120.79% over 24 hours",
+   "dir": "down",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "106.43",
+   "note": "+0.36%",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A third straight gain caps the best three days since April 2025",
+   "paragraphs": [
+    "The S&P 500 rose 104.73 points, or 1.46%, to 7,301.33, the Dow rose 600.84 points, or 1.23%, to 49,574.63, and the Nasdaq composite rose 468 points, or 1.92%, to 24,888.18, AP and Swingfolio said. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 19.31 points, or 0.72%, to 2,687.17. It was the S&P 500's third straight gain and its best three-day stretch since April 2025, AP said; Swingfolio, citing CNBC, put the rise from Tuesday's close at 5.9%. AP said the index is back within 6.6% of its all-time high after falling nearly 12% below it earlier in the week.",
+    "For the week the S&P 500 rose 3.3%, the Nasdaq 5.5%, the Dow 1.2% and the Russell 2000 1.5%, AP said, so all four are now up for 2026: the S&P 500 by 6.7%, the Nasdaq 7.1%, the Dow 3.1% and the Russell 2000 8.3%. Friday's gain was broad ({{market-breadth|market breadth}}): 204 of 250 large stocks rose and the equal-weight S&P 500 fund gained 1.16%, Swingfolio said, and all 11 sector funds rose. Communication services (XLC +2.58%) led and health care (XLV +0.13%) lagged. Swingfolio estimated that the eight biggest tech stocks added about 68 of the S&P 500's 146 basis points: Apple rose 2.75%, Microsoft 2.95% and Tesla 4.60%."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "After Thursday's chip surge, Micron slips on a memory warning",
+   "paragraphs": [
+    "Thursday, which has no brief of its own, did most of the week's work. The S&P 500 jumped 222.52 points, or 3.19%, to 7,196.60 and the Nasdaq 4.14%, after President Trump said he would welcome US sales of less advanced AI chips to China, Swingfolio said, citing Benzinga ({{export-controls|export controls}}). Nvidia rose 11.75% to $137.77 that day, as Yahoo Finance reported that Anthropic is in talks to buy about $17 billion of Nvidia hardware, and the PHLX Semiconductor Index rose 8.65%, Yahoo Finance's figures show. Investrade relayed Barchart's count that chip stocks rose more than 14% over Wednesday and Thursday, their largest two-day gain in 24 years.",
+    "On Friday the chip index added only 0.14% to 10,194.41, by Yahoo Finance's figures (Investrade described it as slightly lower), leaving it up 11.20% on the week. Nvidia rose 2.50% to $141.22, Stock Analysis showed. Micron fell 6.22% to $806.37 even though its results after Thursday's close beat forecasts: adjusted earnings of $39.93 a share against $38.34 expected and revenue of $63.61 billion against $62.12 billion, Swingfolio said, citing CNBC and LSEG. It guided to about $68 billion of revenue next quarter, against $67.64 billion expected but below some forecasts above $70 billion, and Investrade said its warning of near-term weakness in {{nand-flash|NAND}} demand, from Southeast Asian export restrictions, data-center financing problems and weak consumers, hit the shares after a roughly 45% run into the report. Sandisk fell 4.38% and Western Digital 3.93%, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Cyber & quantum",
+   "title": "AI-driven cyberattacks lift security and quantum stocks",
+   "paragraphs": [
+    "Cybersecurity stocks rose on a run of AI-driven cyberattacks on banks and government agencies, Swingfolio said, citing CNBC: CrowdStrike gained 5.82% to $255.14, Fortinet 5.76% and Palo Alto Networks 4.61%, which Investrade said traded at a record high. Cisco rose 4.59%, led the Dow and touched an all-time high, Investrade said. Software funds (IGV) rose 3.19%, against 0.50% for chip funds (SMH), Swingfolio said.",
+    "Quantum-computing stocks joined in: Rigetti rose 17.42%, Quantinuum 16.24% and IonQ 11.10%, as companies working on {{post-quantum-cryptography|post-quantum security}} gained alongside cybersecurity, Swingfolio said, citing CNBC. Swingfolio cited MLQ.ai for a report that JPMorgan has set a target for moving to post-quantum encryption."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "Consumers feel a little better and expect a little less inflation",
+   "paragraphs": [
+    "The University of Michigan's final December {{consumer-sentiment|consumer sentiment}} index rose to 56.4, above the 55.7 consensus and the preliminary reading, and up from 51.5 in November, Investrade said. Consumers expect prices to rise 3.5% over the next year, down from 3.7% in November, and 3.2% a year over the next five years, down from 3.3% ({{inflation-expectations|inflation expectations}}). That matters to the Fed: when people expect less inflation, they are less likely to demand the higher wages and prices that keep it going.",
+    "The US {{current-account|current account}} deficit widened 39.0% to $361.4 billion in the third quarter, well past the $320 billion economists expected, Investrade said; it equalled 4.4% of GDP, up from 3.2%, mostly because goods exports fell and goods imports rose. On Thursday, {{jobless-claims|initial jobless claims}} fell to 181,000 against 195,000 expected, while November {{import-prices|import prices}} rose 0.8% against an expected 0.4% fall and the {{philly-fed-index|Philadelphia Fed index}} dropped to 2.3 against 12 expected, Swingfolio said, citing Benzinga."
+   ]
+  },
+  {
+   "kicker": "Rates & central banks",
+   "title": "Yields hold near their weekly highs as Japan hikes and England holds",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} was unchanged at 4.81%, the 10-year {{treasury-yield|Treasury yield}} slipped 1 {{basis-point|basis point}} to 4.98% and the 30-year 1 basis point to 5.37%. Most of the week's rise came on Thursday, when the 2-year jumped 10 basis points and the 10-year 9; over the week the 2-year rose 7 basis points and the 10-year 10. AP said yields held relatively steady on Friday. Trading Economics puts the odds of another quarter-point Fed {{rate-hike|hike}} in January at about 83%.",
+    "The Bank of Japan raised its key rate by a quarter point to 1.5% in a 7-2 vote, its highest since April 1995 and its third hike this year, Trading Economics said, adding that the move matched market expectations. On Thursday the Bank of England held its rate at 4% in a 5-4 vote, when markets had priced about a 74% chance of a hike, and Investrade noted that since December 9 the Fed has raised its rate to 4.25% (the top of its range) and the European Central Bank to 2.75%."
+   ]
+  },
+  {
+   "kicker": "Anthropic",
+   "title": "Anthropic tops $2 trillion on its last day outside the Nasdaq-100",
+   "paragraphs": [
+    "Anthropic rose 12.78% to a record $155.07, trading between $136.09 and $155.99, Stock Analysis showed, and its market value rose above $2 trillion. Swingfolio linked the jump to its last session before joining the {{nasdaq-100|Nasdaq-100}}, which happens before Monday's open ({{index-inclusion|index inclusion}}); Investrade said GM, Hilton, Kimberly-Clark and MDLN join with it, while Alnylam, CoreWeave, DexCom, Old Dominion and Microchip leave. The stock rose 27.5% over the week and has more than doubled from its November 25 low of $73.85, Swingfolio and Stock Analysis show. It now trades above the $148.57 average 12-month {{price-target|price target}} of 45 analysts that Stock Analysis lists."
+   ]
+  },
+  {
+   "kicker": "Market plumbing",
+   "title": "A record options expiry and big fund inflows",
+   "paragraphs": [
+    "Friday was a {{triple-witching|triple-witching}} day, when index futures, index options and stock options expire together, Swingfolio said, and Investrade called it the largest options expiration ever, with about $7.6 trillion of contracts in notional value; the S&P and Nasdaq-100 rebalances were also done at Friday's close, Investrade said. The {{vix|VIX}} fell 14.67% to 17.39, Yahoo Finance showed, its lowest close since at least November 30 on Yahoo's table.",
+    "Investrade relayed strategists' notes that help explain the rebound. Bank of America said its global breadth rule flashed a contrarian buy signal on Tuesday, with 91% of the world's stock markets trading below both their 50-day and 200-day {{moving-average|moving averages}}. Wells Fargo said S&P 500 funds took in $70 billion through Wednesday, the most since June, including $45 billion on Wednesday alone, while {{systematic-funds|trend-following funds}} were still selling."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold, oil & crypto",
+   "title": "Gold falls for a second week; oil keeps a weekly gain",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose 0.36% to 106.43, Swingfolio said. The euro fell to 1.0683 dollars and the dollar rose 0.20 yen to 161.66 yen, Investrade said, so the yen weakened even on the day Japan raised rates. February gold fell $56.70, or 1.52%, to settle at $3,677.90, its second straight weekly fall, and March silver fell 1.33% to $43.14; Investrade blamed hawkish Fed signals and the stronger dollar, since gold pays no interest.",
+    "WTI crude slipped $0.26 to settle at $81.25 and Brent rose $0.36 to $90.02, Investrade said, after giving up earlier gains. Both still rose on the week, Brent about 6% and WTI about 5%, as escalating attacks on shipping in the Middle East revived worries about supply from the region, with no sign of progress in US-Iran talks to end the war, Investrade said. Natural gas fell 1% to $3.571 and lost 10% on the week. {{bitcoin|Bitcoin}} traded at $45,562, down 0.79% over 24 hours, Swingfolio said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Micron beat forecasts for earnings and revenue and guided above the average forecast",
+    "asset": "Micron and other memory stocks",
+    "expected": "Rise. Better-than-expected profits and a higher outlook should raise what investors will pay for the shares.",
+    "actual": "Micron fell 6.22% to $806.37, Sandisk 4.38% and Western Digital 3.93%.",
+    "why": "Investrade said Micron's warning of near-term NAND demand weakness hit the shares after a roughly 45% run into the report, and Swingfolio said some analysts had expected guidance above $70 billion, not about $68 billion.",
+    "puzzle": true
+   },
+   {
+    "driver": "The Bank of Japan raised its rate to 1.5%, the highest since 1995",
+    "asset": "The yen",
+    "expected": "Rise. Higher Japanese rates make yen savings pay more, which attracts money into the currency.",
+    "actual": "The dollar rose 0.20 yen to 161.66 yen, so the yen weakened.",
+    "why": "Trading Economics said the hike matched market expectations, so it was already {{priced-in|priced in}}. The sources read do not explain why the yen fell rather than holding steady.",
+    "puzzle": true
+   },
+   {
+    "driver": "Hawkish Fed signals and a stronger dollar",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so expected rate hikes make it less attractive, and a stronger dollar makes it dearer for foreign buyers.",
+    "actual": "February gold fell 1.52% to settle at $3,677.90, its second straight weekly fall.",
+    "why": "The link held. Investrade blamed hawkish Fed signals and dollar strength.",
+    "puzzle": false
+   },
+   {
+    "driver": "Stocks rose broadly, with 204 of 250 large stocks higher",
+    "asset": "The VIX",
+    "expected": "Fall. When stocks rise steadily, investors pay less for options that protect against a drop, so expected volatility falls.",
+    "actual": "The VIX fell 14.67% to 17.39.",
+    "why": "The link held, on a {{triple-witching|triple-witching}} day when index futures and options expired, Swingfolio said; the sources read do not measure how much the expiry itself moved the VIX.",
+    "puzzle": false
+   },
+   {
+    "driver": "Escalating attacks on shipping in the Middle East",
+    "asset": "Crude oil",
+    "expected": "Rise. A threat to supply from a big producing region makes each barrel scarcer.",
+    "actual": "Brent rose about 6% and WTI about 5% on the week, though WTI slipped $0.26 on Friday.",
+    "why": "The link held over the week, Investrade said; resilient Gulf exports and expectations of a global oversupply next year had pressured prices in recent days.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "Besides LIS Technologies and a blank-check company on Wednesday, Stock Analysis lists only two $10 listings this week, both on Friday: Laris Growth Acquisition, a blank-check company raising $150 million, and Fairmount Biotech Opportunities Corp. It shows no IPOs scheduled for next week. IPO watch follows LIS, which more than doubled this week, and Anthropic on the eve of its Nasdaq-100 entry.",
+  "items": [
+   {
+    "company": "LIS Technologies Inc.",
+    "ticker": "LIS",
+    "exchange": "Nasdaq",
+    "priced": "2026-12-15",
+    "price": "$6.00",
+    "range": "$5.00\u2013$7.00",
+    "vsRange": "within",
+    "raised": "$18.6 million, before the underwriters' option",
+    "about": "LIS Technologies, based in Oak Ridge, Tennessee, is an early-stage company developing a laser-based way to enrich uranium, called CRISLA, to make fuel for commercial nuclear reactors and for newer designs such as small modular reactors, IPOScoop's summary of its prospectus says. It has had no revenue since it was founded in 2021, lost $30.52 million in the 12 months to July 31, 2026 and has 29 employees. It still needs a Nuclear Regulatory Commission licence before it can build and run a commercial plant.",
+    "pricing": "It sold 3.1 million shares at $6, the midpoint of its $5 to $7 {{ipo-price-range|range}}, raising $18.6 million, IPOScoop and the company said; it had raised the share count from 2.83 million while keeping the range ({{upsized-offering|upsized}}). At $6 the company was valued at about $449 million, IPOScoop says. A midpoint price means demand matched expectations, neither strong enough to raise the price nor weak enough to cut it. The banks, led by Titan Partners, have a 30-day {{underwriters-option|option}} on up to 465,000 more shares.",
+    "proceeds": "All the shares were new, so the money goes to the company, before underwriting fees and costs; the deal closed on Thursday, December 17, the company said. It plans to use the net proceeds to advance its laser enrichment technology, expand marketing and business development, and for working capital and general corporate purposes ({{use-of-proceeds|use of proceeds}}).",
+    "performance": "It first traded at $6.50 on Wednesday, December 16, TheFly reported on Stock Analysis, and closed Thursday at $9.03. On Friday it opened at $9.72, traded between $9.50 and $15.00 and closed at $13.98, up 54.82% on the day and 133% above the IPO price, Stock Analysis shows, on about 1.55 million shares, half the number sold in the IPO. That values the company at about $1.05 billion. The sources read do not explain Friday's jump; Stock Analysis lists a Schwab Network interview with its chief executive.",
+    "take": "The deal now looks underpriced for the company: it sold shares at $6 that changed hands near $14 three days later, so buyers, not LIS, captured that gain. But the jump came with no new business news in the sources read, on a {{public-float|float}} of only 3.1 million of about 74.8 million shares, which lets modest buying move the price a lot. The company has no revenue and needs a licence, so its value now rests on hopes for its technology. Watch whether the banks use their option and how the stock trades once excitement fades."
+   },
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00\u2013$78.00",
+    "vsRange": "above",
+    "raised": "about $81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models and the Claude Code coding agent; it has about 5,300 employees, Stock Analysis says. Stock Analysis puts its revenue over the last 12 months at $35.28 billion and its net loss at $120.90 billion.",
+    "pricing": "It sold 980 million shares at $83, above its $70 to $78 {{ipo-price-range|range}}, raising about $81.34 billion, Anthropic's release and Massive say. Pricing above the range means orders far exceeded the shares on offer, so the company could ask more. The banks had a 30-day {{underwriters-option|option}} on up to 147 million more shares.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose money goes to them, not the company, Anthropic's release says ({{secondary-shares|secondary shares}}). The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It closed its first day, November 19, at $97.17, then fell as low as $73.85 on November 25, below the IPO price, Stock Analysis and Swingfolio show. On Friday it rose 12.78% to a record $155.07, 86.83% above the IPO price, after rising 4.64% on Thursday, Stock Analysis shows, and gained 27.5% over the week. Swingfolio linked Friday's jump to its last session before joining the Nasdaq-100 ({{index-inclusion|index inclusion}}).",
+    "take": "With buyers up about 87%, the deal now looks priced well below what the market will pay, generous to IPO buyers and costly to the company, which could have raised more. The week's run has a mechanical cause, index funds buying ahead of the Nasdaq-100 entry, so some of that demand ends once the change takes effect on Monday. The stock now sits above analysts' average target, while the company still reports a large loss and faces state lawsuits over its models. Watch how it trades after Monday's index change."
+   }
+  ],
+  "pipeline": [
+   "Laris Growth Acquisition, a blank-check company, set a $150 million Nasdaq deal of 15 million shares at $10 for Friday, Stock Analysis shows.",
+   "Stock Analysis shows no IPOs scheduled for next week, the Christmas week."
+  ]
+ },
+ "headlines": [
+  "Nike fell 6.65% to $31.75 after second-quarter revenue fell 11% to $11.0 billion and Greater China sales fell 29%, Swingfolio said; Investrade said its turnaround has taken longer than many investors expected.",
+  "Progress Software fell 21.74% to $29.16 after putting fourth-quarter revenue at about $288 million, below its $297 million to $305 million guidance, Swingfolio said.",
+  "Darden rose 5.99% to a record $245.37 on second-quarter sales up 6% and an exclusive Uber Eats delivery deal for Olive Garden, and Carnival rose 6.51% after record 2026 revenue and a 33% dividend increase, Swingfolio said.",
+  "Novo Nordisk fell 4.28% even after the FDA approved Glemway, its weekly obesity shot combining semaglutide with cagrilintide, Swingfolio said.",
+  "Cannabis stocks fell sharply after a report that a Drug Enforcement Administration judge recommended against moving marijuana to a less restricted schedule, Investrade said."
+ ],
+ "watch": {
+  "when": "Mon, Dec. 21 to Fri, Dec. 25",
+  "title": "A short week with PCE inflation, GDP and the Nasdaq-100 changes",
+  "text": "Before Monday's open, Anthropic, GM, Hilton and Kimberly-Clark join the Nasdaq-100, Swingfolio said. The Conference Board's consumer confidence index comes on Tuesday. On Wednesday, November {{pce-inflation|PCE inflation}}, the Fed's preferred gauge, arrives with the third estimate of third-quarter GDP and durable goods orders; Swingfolio, citing FXStreet, said the consensus for core PCE is a 0.2% monthly rise, and Trading Economics said annual headline PCE inflation is expected at 3.7%. Jobless claims come on Thursday, when stocks close early at 1:00 p.m. ET for Christmas Eve, and US markets are closed on Friday for Christmas."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Friday 12/18/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 18 Dec 2026: S&P 500 +1.46%, ANT +12.78%",
+   "url": "https://swingfolio.com/daily/us/2026-12-18/afternoon"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 17 Dec 2026: S&P 500 +3.19%, NVDA +11.75%",
+   "url": "https://swingfolio.com/daily/us/2026-12-17/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 18, 2026",
+   "url": "https://investrade.com/market-review-december-18-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Stock Market",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10-Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Japan Interest Rate",
+   "url": "https://tradingeconomics.com/japan/interest-rate"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NIKE, Inc. (NKE) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nke/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CrowdStrike Holdings (CRWD) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/crwd/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "LIS Technologies via Stock Analysis",
+   "title": "LIS Technologies Announces Closing of its Initial Public Offering",
+   "url": "https://stockanalysis.com/news/pr/373328-lis-technologies-announces-closing-of-its-initial-public-offering/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Micron beat earnings and revenue forecasts after Thursday's close, then fell 6.22% on Friday. Which explanation do the sources give?",
+   "options": [
+    "Its revenue missed forecasts and it cut back its share buyback plan",
+    "Higher Treasury yields hit memory makers harder than other chipmakers",
+    "Its warning on NAND demand, after a big run-up, outweighed the beat",
+    "Traders sold it to buy Anthropic before Anthropic joined the Nasdaq-100"
+   ],
+   "answer": 2,
+   "explain": "A beat usually lifts a stock, but Micron warned of near-term weakness in {{nand-flash|NAND}} demand, and the shares had risen about 45% into the report. Some analysts had also expected guidance above $70 billion, not about $68 billion. Other memory makers fell too."
+  },
+  {
+   "q": "The Bank of Japan raised its rate to 1.5%, the highest since 1995, yet the dollar rose against the yen. What reason does Trading Economics give?",
+   "options": [
+    "The hike matched what markets expected, so it was already priced in",
+    "Higher Japanese rates make the yen less attractive to hold as savings",
+    "Two dissenting votes made traders expect a rate cut early next year",
+    "The Bank of Japan sold yen to stop its currency from rising too fast"
+   ],
+   "answer": 0,
+   "explain": "A rate hike usually lifts a currency because savings in it pay more. But Trading Economics said this hike matched market expectations, so it was already {{priced-in|priced in}}; the sources read do not say why the yen actually fell."
+  },
+  {
+   "q": "Final December data showed consumers expect 3.5% inflation over the next year, down from 3.7%. Why does the Fed care about this figure?",
+   "options": [
+    "Lower expected inflation means the Fed must raise its rate to keep up",
+    "Consumer surveys set the inflation target that the Fed aims to hit",
+    "The Fed uses survey results to decide how many Treasuries to buy",
+    "Expected inflation feeds into the wages and prices people ask for"
+   ],
+   "answer": 3,
+   "explain": "{{inflation-expectations|Inflation expectations}} can become self-fulfilling: if people expect prices to keep rising, they push for higher pay and firms raise prices. A fall from 3.7% to 3.5%, alongside {{consumer-sentiment|sentiment}} rising to 56.4, is a small helpful sign for a Fed that is still raising rates."
+  },
+  {
+   "type": "short",
+   "q": "Anthropic rose 12.78% on its last day before joining the Nasdaq-100. Why can joining a big index push a stock up before the change takes effect?",
+   "model": "Funds that track the {{nasdaq-100|Nasdaq-100}} must buy the shares of every new member when the change takes effect, before Monday's open ({{index-inclusion|index inclusion}}). Traders know that demand is coming and buy ahead of it, which pushes the price up. Because that buying is mechanical rather than based on news, some of the support can fade once the change is done.",
+   "points": [
+    "Index funds must buy the shares of new members",
+    "Traders buy ahead of that known demand",
+    "The demand is mechanical, so it can fade after the change"
+   ]
+  }
+ ]
+}
