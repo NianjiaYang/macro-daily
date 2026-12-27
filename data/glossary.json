@@ -2643,6 +2643,94 @@
         "gdp",
         "dollar-index"
       ]
+    },
+    "santa-claus-rally": {
+      "term": "Santa Claus rally",
+      "category": "Market behavior",
+      "firstSeen": "2026-12-24",
+      "definition": "The tendency of US stocks to rise over seven trading sessions: the last five trading days of December and the first two of January. It is measured from the close before the window starts to the close of the second trading day of January.",
+      "why": "The 2026 window opened on Christmas Eve, when the S&P 500 rose 0.71%. Since about 1950 the index has averaged a gain of roughly 1.2% to 1.3% in the window and risen about 76% to 80% of the time, Investrade said, but it fell in each of the previous three years.",
+      "chain": [
+        "Holiday trading is thin and many large investors are away.",
+        "Year-end bonuses, fresh January money and optimism tend to favor buyers.",
+        "Stocks have often risen in the seven-day window.",
+        "A loss in the window is sometimes read as a warning sign for the new year, though the pattern is not reliable."
+      ],
+      "related": [
+        "market-breadth"
+      ]
+    },
+    "trade-truce": {
+      "term": "Trade truce",
+      "category": "Policy",
+      "firstSeen": "2026-12-24",
+      "definition": "An agreement between two countries to pause or roll back trade penalties, such as tariffs and export curbs, for a set period while they keep negotiating. It is not a full trade deal and can lapse when it expires.",
+      "why": "On December 23, 2026 the US and China extended their truce, the Busan agreement, by six months to July 10, 2027: Beijing keeps its rare-earth export controls suspended and Washington keeps reduced tariffs on Chinese goods, while chip export controls stay outside the deal.",
+      "chain": [
+        "The two countries agree to pause new trade penalties.",
+        "Companies face less risk of sudden tariff costs or supply cuts.",
+        "Expected profits become more predictable.",
+        "Stocks, especially those of companies that trade with the other country, tend to rise."
+      ],
+      "related": [
+        "tariff",
+        "export-controls",
+        "rare-earths"
+      ]
+    },
+    "rare-earths": {
+      "term": "Rare earths",
+      "category": "Commodities",
+      "firstSeen": "2026-12-24",
+      "definition": "A group of metals used in magnets, motors, electronics and weapons. China is the dominant supplier, especially of processed rare earths, which gives it leverage when it restricts exports.",
+      "why": "The extended US-China truce keeps China's rare-earth export curbs suspended. Investrade said US rare-earth miners kept falling after the extension, since steady Chinese supply weakens the case for US alternatives.",
+      "chain": [
+        "China restricts rare-earth exports.",
+        "Buyers elsewhere fear shortages and prices rise.",
+        "US and other non-Chinese producers look more valuable and their shares rise.",
+        "When the curbs are suspended, that scarcity premium shrinks."
+      ],
+      "related": [
+        "trade-truce",
+        "export-controls",
+        "tariff"
+      ]
+    },
+    "durable-goods": {
+      "term": "Durable goods orders",
+      "category": "Economic data",
+      "firstSeen": "2026-12-24",
+      "definition": "A monthly Census Bureau report on new orders placed with US factories for long-lasting goods, such as machinery, computers, aircraft and cars. Aircraft orders make the headline number swing a lot.",
+      "why": "November durable goods orders fell 1.6%, against an expected 0.7% fall, Investrade said, one of several releases in Christmas week pointing to a slowing economy.",
+      "chain": [
+        "Businesses order fewer long-lasting goods.",
+        "Factories expect less work and may slow hiring and investment.",
+        "Economists cut their growth forecasts.",
+        "Weaker growth can ease pressure on the Fed to raise rates."
+      ],
+      "related": [
+        "gdp",
+        "capital-expenditure",
+        "industrial-production"
+      ]
+    },
+    "new-home-sales": {
+      "term": "New home sales",
+      "category": "Economic data",
+      "firstSeen": "2026-12-24",
+      "definition": "A monthly Census Bureau count of newly built single-family homes sold, reported as an annual rate. It counts a sale when the contract is signed, so it reacts quickly to changes in mortgage rates and buyer demand.",
+      "why": "New home sales fell to an annual rate of 562,000 in November 2026, the lowest since September 2022 and well below the 650,000 expected, Investrade said.",
+      "chain": [
+        "Mortgage rates rise or buyers lose confidence.",
+        "Fewer people sign contracts for new homes.",
+        "Builders cut construction and buy fewer materials.",
+        "Housing weakness slows the wider economy, which can ease the case for more rate hikes."
+      ],
+      "related": [
+        "existing-home-sales",
+        "mortgage-rate",
+        "nahb-index"
+      ]
     }
   }
 }

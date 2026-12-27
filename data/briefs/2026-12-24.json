@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-24",
+ "weekday": "Thursday",
+ "title": "Stocks climb into Christmas for a second weekly gain as the US-China truce is extended and chip stocks slip on the export bill",
+ "oneLiner": "In a shortened Christmas Eve session the S&P 500 rose 0.71% to 7,430.93, its highest close since November 13, the Dow 0.86% and the Nasdaq 0.63%, giving the S&P 500 a 1.78% weekly gain and its first back-to-back weekly rise since the end of September. Gains were broad ({{market-breadth|market breadth}}: 444 of 503 index members rose) after Washington and Beijing extended their {{trade-truce|trade truce}} to July 10, 2027, but chip stocks fell 0.90% after President Trump said he will sign a bill tightening AI chip {{export-controls|export controls}}. The {{vix|VIX}} fell 5.48% to 14.82. Treasury yields barely moved (2-year 4.85%, \u22121 bp; 10-year 5.04%, +1 bp) even after Wednesday's {{core-inflation|core}} {{pce-inflation|PCE inflation}} reached a three-year high of 3.4%; gold rose 0.78% as the dollar slipped, and bitcoin jumped about 6% toward $50,000.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "+0.86%",
+   "note": "50,539.15; +432.69 points",
+   "dir": "up"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0.71%",
+   "note": "7,430.93; +1.8% on the week",
+   "dir": "up",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+0.63%",
+   "note": "25,187.15; +1.2% on the week",
+   "dir": "up"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "+0.47%",
+   "note": "2,701.40",
+   "dir": "up",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "\u22120.90%",
+   "note": "9,743.25; \u22124.43% on the week",
+   "dir": "down",
+   "term": "export-controls"
+  },
+  {
+   "label": "Nvidia",
+   "value": "+0.72%",
+   "note": "$141.83",
+   "dir": "up",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Microsoft",
+   "value": "+1.40%",
+   "note": "$466.63",
+   "dir": "up",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Anthropic",
+   "value": "+2.71%",
+   "note": "$157.05; record intraday high",
+   "dir": "up",
+   "term": "nasdaq-100"
+  },
+  {
+   "label": "Generac",
+   "value": "+6.41%",
+   "note": "$239.55; best in the S&P 500",
+   "dir": "up"
+  },
+  {
+   "label": "VIX",
+   "value": "14.82",
+   "note": "\u22125.48%",
+   "dir": "down",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.04%",
+   "note": "+1 bp; +6 bp on the week",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.85%",
+   "note": "\u22121 bp; +4 bp on the week",
+   "dir": "down",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$80.93",
+   "note": "\u22120.44% at settlement",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,646.70",
+   "note": "+0.78% at settlement",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$49,745",
+   "note": "+6.2%",
+   "dir": "up",
+   "term": "bitcoin"
+  },
+  {
+   "label": "Dollar index",
+   "value": "106.06",
+   "note": "\u22120.28%",
+   "dir": "down",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A quiet half-day lifts the S&P 500 to its best close since mid-November",
+   "paragraphs": [
+    "The S&P 500 rose 52.49 points, or 0.71%, to 7,430.93, the Dow rose 432.69 points, or 0.86%, to 50,539.15, and the Nasdaq composite rose 158.19 points, or 0.63%, to 25,187.15, AP and Swingfolio said. The Russell 2000 index of {{small-cap|small-cap}} stocks rose 12.62 points, or 0.47%, to 2,701.40. Stocks closed early, at 1:00 p.m. ET, and US markets were shut on Friday for Christmas. It was the S&P 500's highest close since November 13, Swingfolio said, citing CNBC, and AP said the index is back within 5% of its all-time high. Only 10.42 billion shares changed hands, against a 20-day average of 18.6 billion, Swingfolio said, citing Reuters; such thin holiday trading means fewer buyers and sellers, so prices can move on less news.",
+    "The gain was broad ({{market-breadth|market breadth}}): 444 of 503 S&P 500 members rose and all 11 sector funds gained, led by communication services (+1.21%), real estate (+1.19%) and financials (+1.04%), while technology rose least (+0.45%), Swingfolio said. The biggest tech stocks did the most work: Microsoft rose 1.40% to $466.63, Apple 0.95% and Alphabet 1.21%, and Swingfolio estimated that five of them added about 27 of the index's 71 basis points. For the week the S&P 500 rose 1.8%, the Dow 1.9%, the Nasdaq 1.2% and the Russell 2000 0.5%, AP said, and for 2026 so far the S&P 500 is up 8.6%, the Nasdaq 8.4%, the Dow 5.2% and the Russell 2000 8.8%. Investrade said it was the S&P 500's first run of two weekly gains in a row since the end of September."
+   ]
+  },
+  {
+   "kicker": "Trade & chips",
+   "title": "A longer truce with China, but tighter chip export rules",
+   "paragraphs": [
+    "Late on Wednesday, Treasury Secretary Bessent and Trade Representative Greer said the US and China had extended their {{trade-truce|trade truce}}, the Busan agreement, by six months to July 10, 2027, from January 10, and stocks added to their gains into that close, Swingfolio said, citing CNBC. Under the extension Beijing keeps suspending its export controls on {{rare-earths|rare earths}} and Washington keeps its reduced {{tariff|tariffs}} on Chinese goods, Trading Economics said, but chip export controls are not part of the deal. That lowers the risk of new tariffs, which would raise costs for US companies, and helps explain why the gains were so broad.",
+    "Chip export rules moved the other way. On Monday the House passed the Export Controls Modernization Act 331-0, Investrade said; it bans sales of the most powerful AI chips to China and other restricted countries and makes the government tell Congress at least 15 days before approving sales of other advanced AI chips ({{export-controls|export controls}}). Trump questioned the bill on Wednesday, Swingfolio said, then told NBC News on Thursday that he will sign it. Chip stocks hit their session lows on that report and then pared most of their losses, Swingfolio said, citing Yahoo Finance: the PHLX Semiconductor Index fell 0.90% to 9,743.25, leaving it down 4.43% on the week by Yahoo Finance's figures, with Marvell down 2.41%, Micron 1.41% and AMD 1.34%. Nvidia still rose 0.72% to $141.83, Stock Analysis shows, though it slipped about 0.7% after the close, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "A week of hot inflation, weak housing and a slump in confidence",
+   "paragraphs": [
+    "Thursday brought no major data, but the week's releases framed it. On Wednesday the {{pce-inflation|PCE price index}}, the Fed's preferred inflation gauge, rose 3.8% from a year earlier in November, unchanged from October and above the 3.7% forecast, and {{core-inflation|core PCE}}, which leaves out food and energy, rose to 3.4% from 3.3%, Investrade said; Trading Economics called that the highest core reading in three years. Third-quarter {{gdp|GDP}} growth was confirmed at an annual 4.3%, Swingfolio said, citing the Bureau of Economic Analysis, while {{durable-goods|durable goods orders}} fell 1.6% against an expected 0.7% fall, Investrade said.",
+    "Other data pointed to a slowing economy. {{new-home-sales|New home sales}} fell to an annual rate of 562,000 in November, the lowest since September 2022 and well below the 650,000 expected, and the Atlanta Fed's {{gdpnow|GDPNow}} estimate of current-quarter growth slowed to 0.78% from 1.47%, Investrade said. On Tuesday the Conference Board's {{consumer-confidence|consumer confidence}} index fell 10.2 points to 92.2, far below forecasts of about 102 and its largest drop since April 2020, Investrade said. The job market stayed tight: {{jobless-claims|initial jobless claims}}, released a day early on Wednesday, held at 181,000, below the 190,000 expected, and {{continuing-claims|continuing claims}} fell to 1.652 million, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Rates & the Fed",
+   "title": "Yields hold near 5% as a January hike looks likely",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} slipped 1 {{basis-point|basis point}} to 4.85%, the 10-year {{treasury-yield|Treasury yield}} rose 1 basis point to 5.04% and the 30-year 1 basis point to 5.43%. Over the week the 2-year rose 4 basis points and the 10-year 6. AP said yields held relatively steady on Thursday after a dip in oil prices. (Swingfolio and Yahoo Finance quoted the 10-year at 5.03%; this brief uses the official close.)",
+    "Markets put about an 85% chance on another quarter-point Fed {{rate-hike|rate hike}} at the January 27 meeting, Investrade and Trading Economics said, up from 83% before the jobless claims data, Trading Economics said. Investrade said investors appear to have brushed off, or already {{priced-in|priced in}}, a likely January hike. Weak housing data and the slower GDPNow estimate eased fears of further hikes on Wednesday, Investrade said, since a cooling economy gives the Fed less reason to keep tightening."
+   ]
+  },
+  {
+   "kicker": "Sentiment",
+   "title": "The Santa Claus rally window opens on a good note",
+   "paragraphs": [
+    "Thursday was the first day of the {{santa-claus-rally|Santa Claus rally}} window, the last five trading days of December plus the first two of January, Investrade said. Since about 1950 the S&P 500 has averaged a gain of roughly 1.2% to 1.3% over those seven sessions and risen about 76% to 80% of the time, Investrade said, but it fell in that window in each of the last three years (\u22120.11%, \u22120.53% and \u22120.88%). The window closes on January 5, Swingfolio said.",
+    "Small investors have turned more hopeful. In the American Association of Individual Investors' weekly survey, bulls rose to 41.5% from 39.2% and bears fell to 33.2% from 40.2%, so the gap between them swung to +8.3 points from \u22121, Investrade said. The Fear & Greed Index rose to 54 (neutral), from 37 (fear) a week earlier and 10 (extreme fear) a month ago. The {{vix|VIX}} fell 5.48% to 14.82, Yahoo Finance shows, its lowest close since at least mid-November on Yahoo's table; Swingfolio, citing Reuters, said it touched its lowest level in more than two months during the session."
+   ]
+  },
+  {
+   "kicker": "Movers",
+   "title": "Grid equipment, a drone contract and crypto stocks lead the gainers",
+   "paragraphs": [
+    "Generac rose 6.41% to $239.55, the S&P 500's biggest gain, after Piper Sandler said a proposed Energy Department rule on foreign-made grid equipment was milder than feared, avoiding blanket bans, Swingfolio and Investrade said. Ondas rose 10.00% to $5.17 after its DZYNE unit won a US Army counter-drone contract worth up to $500 million, Investrade said. Agility Robotics rebounded 22.83% to $17.86 after two days of selling, Swingfolio said.",
+    "{{bitcoin|Bitcoin}} rose 6.2% to $49,745 and ether 5% to $1,580, Investrade said, as the coin climbed toward $50,000 in thin holiday trading. Crypto-linked stocks followed: Strategy rose 7.31% to $65.90, Galaxy Digital 8.85% and the bitcoin miner IREN 8.62%, Swingfolio said. Benzinga, cited by Swingfolio, said {{short-selling|short sellers}} bought back bitcoin before about $10 billion of options expired on Christmas Day."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold & oil",
+   "title": "Gold rises for a second day as the dollar slips; oil edges lower",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} fell 0.28% to 106.06, Swingfolio said, but Investrade noted it is up about 8% in 2026, thanks to a {{hawkish|hawkish}} Fed, resilient growth and foreign money flowing into US stocks and bonds. February gold rose $28.10, or 0.78%, to settle at $3,646.70, its second daily gain, Investrade said; Trading Economics tied the rise to the weaker dollar, but gold is still near the 15-month lows it touched in November and has fallen more than 35% from its late-January record of nearly $5,595.",
+    "WTI crude fell 0.44% to settle at $80.93 and Brent rose 0.17% to $90.80 after attacks on two tankers off Oman, Swingfolio said. Trading Economics said oil was held back by Trump's comment that there were no immediate plans for more military action against Iran and by a surprise 828,000-barrel rise in US {{crude-inventories|crude inventories}}, and put oil's weekly fall at around 0.7%. It added that crude is still on track for an annual gain of more than 40%, its biggest since 2021, because of supply disruptions from the US-Iran conflict."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Trump said he will sign the bill tightening AI chip export controls",
+    "asset": "Chip stocks",
+    "expected": "Fall. Stricter limits on sales to China cut the revenue chipmakers can expect.",
+    "actual": "The PHLX Semiconductor Index fell 0.90%; Marvell fell 2.41% and AMD 1.34%, though Nvidia rose 0.72%.",
+    "why": "The link held. Chip stocks hit their session lows after NBC News reported Trump's plan, then pared most of the losses, Swingfolio said, citing Yahoo Finance.",
+    "puzzle": false
+   },
+   {
+    "driver": "Bitcoin jumped about 6% toward $50,000",
+    "asset": "Crypto-linked stocks",
+    "expected": "Rise. Companies that hold or mine bitcoin earn more, or hold more valuable assets, when its price rises.",
+    "actual": "Strategy rose 7.31%, Galaxy Digital 8.85% and IREN 8.62%.",
+    "why": "The link held. Swingfolio tied Galaxy's and IREN's gains directly to the coin's rise.",
+    "puzzle": false
+   },
+   {
+    "driver": "Core PCE inflation hit a three-year high and January hike odds rose to about 85%",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher expected rates make it less attractive than bonds or cash.",
+    "actual": "February gold rose 0.78% to settle at $3,646.70, a second daily gain.",
+    "why": "Trading Economics said the dollar weakened (the dollar index fell 0.28%), which makes gold cheaper for buyers using other currencies; gold remains near its November lows.",
+    "puzzle": true
+   },
+   {
+    "driver": "Hotter inflation, likely January hike and a 10-year yield up 6 basis points on the week",
+    "asset": "US stocks",
+    "expected": "Fall. Higher rates make future profits worth less today and make bonds a stronger rival to stocks.",
+    "actual": "The S&P 500 rose 1.8% on the week to its highest close since November 13.",
+    "why": "Investrade said investors appear to have already priced in a January hike, and weak housing data and a slower GDPNow estimate eased fears of more hikes; the extended US-China truce also lowered tariff risk.",
+    "puzzle": true
+   },
+   {
+    "driver": "The US-China truce keeps Beijing's rare-earth export curbs suspended",
+    "asset": "US rare-earth miners",
+    "expected": "Fall. If Chinese supply keeps flowing, US producers lose some of the scarcity that lifted their shares.",
+    "actual": "Investrade said US rare-earth miners, including MP Materials, kept falling; USA Rare Earth rose 4.73%.",
+    "why": "The link held for the group. The Motley Fool, cited by Swingfolio, said the chip export bill raises the chance that Beijing answers with new rare-earth curbs, which may explain USA Rare Earth's gain.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "No US IPO priced in Christmas week: the most recent listings on Stock Analysis are two $10 deals on December 18, and its calendar shows no upcoming IPOs. IPO watch follows LIS Technologies, which jumped on news from its regulator, Anthropic, which hit a record intraday high, and Windward Bio, a healthcare deal last covered on December 7.",
+  "items": [
+   {
+    "company": "LIS Technologies Inc.",
+    "ticker": "LIS",
+    "exchange": "Nasdaq",
+    "priced": "2026-12-15",
+    "price": "$6.00",
+    "range": "$5.00\u2013$7.00",
+    "vsRange": "within",
+    "raised": "$18.6 million, before the underwriters' option",
+    "about": "LIS Technologies, based in Oak Ridge, Tennessee, is an early-stage company developing a laser-based way to enrich uranium, called CRISLA, to make fuel for commercial nuclear reactors and newer designs such as small modular reactors, its prospectus says (via IPOScoop). It has had no revenue since inception and lost $30.52 million in the 12 months to July 31, 2026, IPOScoop says; Stock Analysis lists 29 employees. It needs a Nuclear Regulatory Commission licence before it can build and run a commercial enrichment plant.",
+    "pricing": "It sold 3.1 million shares at $6, the midpoint of its $5 to $7 {{ipo-price-range|range}}, raising $18.6 million, IPOScoop said, after raising the share count from 2.83 million while keeping the range ({{upsized-offering|upsized}}). A midpoint price means demand roughly matched expectations: strong enough to sell more shares, but not strong enough to lift the price above the range.",
+    "proceeds": "IPOScoop says it sold the number of shares in its prospectus, but the prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run, so how the money will be spent is not described here. With no revenue, the company relies on money raised from investors to fund its licensing and development work.",
+    "performance": "It first traded at $6.50 on December 16, TheFly reported on Stock Analysis, and has traded as high as $16.85 since. It closed Wednesday at $7.85, well below that high, then rose 25.16% on Thursday to $9.83, trading between $7.91 and $9.97 on 443,968 shares, Stock Analysis shows. That is 63.8% above the IPO price and values the company at about $735 million. The jump came the day LIS said the NRC granted a temporary exemption that lets it file the environmental part of its licence application before the rest, which the company expects will shorten its licensing timeline.",
+    "take": "The NRC news is real but procedural: the company itself calls it a procedural step, and a licence still needs a full safety review and a hearing. A swing from $16.85 to $7.85 and back toward $10 within days shows how a {{public-float|float}} of only 3.1 million shares lets modest buying or selling move the price a lot. At $6 the IPO still looks cheap for buyers, but the stock is trading on licensing headlines, not revenue. Watch when the environmental report is filed and how the shares behave once holiday trading thickens."
+   },
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00\u2013$78.00",
+    "vsRange": "above",
+    "raised": "about $81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. Since December 21 it has been a member of the {{nasdaq-100|Nasdaq-100}}, joining with GM, Hilton and Kimberly-Clark, Swingfolio said.",
+    "pricing": "It sold 980 million shares at $83, above its $70 to $78 {{ipo-price-range|range}}, raising about $81.34 billion, Anthropic's release and Massive say. Pricing above the range means orders far exceeded the shares on offer, so the company could ask more. The banks had a 30-day {{underwriters-option|option}} on up to 147 million more shares.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were sold by existing holders, whose money goes to them, not the company, Anthropic's release says ({{secondary-shares|secondary shares}}). The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "Its first week in the Nasdaq-100 was a round trip. It fell 4.24% to $148.50 on Monday, its first day in the index, and 7.17% to $137.85 on Tuesday, then rose 10.92% to $152.91 on Wednesday and 2.71% to $157.05 on Thursday, Stock Analysis shows, ending the week up about 1.3%. Thursday's high of $161.87 was its highest price since listing, Swingfolio said, citing Reuters. The close is 89.22% above the IPO price, Massive shows.",
+    "take": "With the stock near double the IPO price, the deal still looks priced well below what the market would pay, a gift to IPO buyers. The mechanical support from index funds has now passed, yet the stock held up, which suggests demand beyond {{index-inclusion|index inclusion}}; the 11% two-day drop shows how sensitive it is to chip export news. Up to 303 million more shares become eligible for sale on January 5, Swingfolio said, citing Yahoo Finance, so watch that {{lock-up|lock-up}} expiry for extra selling."
+   },
+   {
+    "company": "Windward Bio Group AG",
+    "ticker": "WWB",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-12",
+    "price": "$17.00",
+    "range": "$16.00\u2013$18.00",
+    "vsRange": "within",
+    "raised": "$175 million, before any underwriters' option",
+    "about": "Windward Bio is a clinical-stage biotech developing ultra-long-acting antibody medicines for respiratory and skin diseases, Stock Analysis says. Its lead drug, WIN378, which blocks an immune signal called TSLP, has completed a Phase I study, and WIN027, which targets both TSLP and IL-13, is in Phase I ({{clinical-trial-phases|trial phases}}). It has no revenue, lost $68.21 million over the last 12 months and has 33 employees, Stock Analysis shows.",
+    "pricing": "It sold 10.29 million shares at $17, the middle of its $16 to $18 {{ipo-price-range|range}}, raising $175 million, Massive says. Pricing in the middle of the range means demand matched what the company and its banks expected, neither strong enough to raise the price nor weak enough to cut it.",
+    "proceeds": "The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run. As a company with no revenue, it depends on money raised from investors to pay for its trials.",
+    "performance": "Its first trade was 7.94% above the IPO price and its last trade on day one 73.59% above, Massive shows. It closed at $30.45 on Friday, December 18, then fell 5.19% on Monday and 6.27% on Tuesday before rising 0.22% on Wednesday and 3.10% on Thursday to $27.96, Stock Analysis shows, down about 8% on the week but 64.47% above the IPO price. The sources read do not explain this week's moves.",
+    "take": "A midpoint price followed by a first-day jump of more than 70% means the shares were priced cheaply for buyers; the company left money on the table. The stock has held most of that gain for six weeks, but it trades only thinly, which makes its price jumpy. Its value rests on early-stage trial results for two drugs, so the next data release is the main risk and the main catalyst. Watch the end of the {{lock-up|lock-up}}, when insiders can first sell."
+   }
+  ],
+  "pipeline": [
+   "Stock Analysis's IPO calendar shows no upcoming US IPOs."
+  ]
+ },
+ "headlines": [
+  "Costco said it is lowering prices after receiving $489 million in tariff refunds, which followed the Supreme Court's ruling striking down Trump's tariffs, Investrade said.",
+  "Imperial Brands said it would be \"minded to recommend\" a joint takeover offer of \u00a330.06 billion ($38.37 billion) from Altria and Japan Tobacco, and the deadline for a firm offer was extended to January 15, Investrade said.",
+  "XPLR Infrastructure's units nearly doubled after it agreed to be bought by an Ares fund for $11.00 a unit in cash, with NextEra keeping about 30% of the operating partnership, Investrade said.",
+  "Robinhood disclosed a pay package for its chief executive, Vlad Tenev, that could be worth more than $17 billion if the stock rises more than tenfold, among other goals, Investrade said.",
+  "Goldman Sachs agreed to buy a controlling stake in South Korea's Tmap Mobility for about $449 million, Investrade said."
+ ],
+ "watch": {
+  "when": "Mon, Dec. 28 to Fri, Jan. 1",
+  "title": "Another short week, with Fed minutes and New Year's Day",
+  "text": "The Dallas Fed's manufacturing survey comes on Monday, after November's advance goods trade figures, and S&P Case-Shiller home prices for October come on Tuesday, Swingfolio said. On Wednesday the Chicago PMI is due along with the {{fomc-minutes|minutes}} of the Fed's December meeting, which may show how many officials back more hikes. Jobless claims come on Thursday, when bond markets close early at 2:00 p.m., and US markets are closed on Friday for New Year's Day. Further ahead, up to 303 million more Anthropic shares can be sold from January 5, the December jobs report comes on January 8, and the Fed meets on January 27, Swingfolio said."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Thursday 12/24/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 24 Dec 2026: S&P 500 +0.71%, AGLT +22.83%",
+   "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 23 Dec 2026: S&P 500 +0.82%, ANT +10.92%",
+   "url": "https://swingfolio.com/daily/us/2026-12-23/afternoon"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 21 Dec 2026: S&P 500 +0.66%, GM +7.44%",
+   "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 24, 2026",
+   "url": "https://investrade.com/market-review-december-24-2026/"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 23, 2026",
+   "url": "https://investrade.com/market-review-december-23-2026/"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 22, 2026",
+   "url": "https://investrade.com/market-review-december-22-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Stock Market",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Marvell Technology (MRVL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mrvl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Generac Holdings (GNRC) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/gnrc/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Ondas Holdings (ONDS) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/onds/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Strategy (MSTR) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mstr/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "LIS Technologies via Stock Analysis",
+   "title": "LIS Technologies Inc. Receives Exemption Grant from the U.S. Nuclear Regulatory Commission",
+   "url": "https://stockanalysis.com/news/pr/377634-lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-licensing/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Massive",
+   "title": "Windward Bio Group IPO (WWB): price, date and first-day trading",
+   "url": "https://massive.com/quote/wwb/ipo"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Windward Bio Group (WWB) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/wwb/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Windward Bio Group (WWB) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/wwb/history/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "President Trump said he will sign a bill tightening AI chip export controls, and the chip index fell 0.90%. Why would such a law weigh on US chipmakers' shares?",
+   "options": [
+    "It raises US import tariffs on the chips these companies buy abroad",
+    "It limits sales to China, so the revenue investors expect shrinks",
+    "It lets Chinese chipmakers sell cheaper chips freely in the US",
+    "It forces US chipmakers to cut the prices they charge at home"
+   ],
+   "answer": 1,
+   "explain": "{{export-controls|Export controls}} restrict what can be sold abroad. The bill bans sales of the most powerful AI chips to China and adds a 15-day notice rule for other advanced chips, so chipmakers expect fewer sales. Chip stocks hit their lows on the report, then pared most of the losses."
+  },
+  {
+   "q": "Markets priced about an 85% chance of a January Fed hike, yet gold rose 0.78% on Thursday. What reason does Trading Economics give?",
+   "options": [
+    "Treasury yields fell sharply, which made holding gold cheaper",
+    "Investors fled stocks for safety as volatility jumped sharply",
+    "The dollar weakened, which makes gold cheaper for foreign buyers",
+    "The Fed signalled it would pause its hikes after January's meeting"
+   ],
+   "answer": 2,
+   "explain": "Higher expected rates usually hurt gold, which pays no interest. But the {{dollar-index|dollar index}} fell 0.28%, and gold is priced in dollars, so a weaker dollar makes it cheaper for buyers using other currencies. Yields barely moved and the VIX fell, which rules out the other options."
+  },
+  {
+   "q": "Thursday opened the Santa Claus rally window. What period does that window cover?",
+   "options": [
+    "Every trading day of December, from the first to the last",
+    "The first five trading days of January, after New Year's Day",
+    "The last five trading days of December and first two of January",
+    "Only the trading days between Christmas Day and New Year's Day"
+   ],
+   "answer": 2,
+   "explain": "The {{santa-claus-rally|Santa Claus rally}} window is seven sessions: the last five trading days of December plus the first two of January. Since about 1950 the S&P 500 has risen in it about 76% to 80% of the time, Investrade said, but it fell in each of the last three years."
+  },
+  {
+   "type": "short",
+   "q": "Core PCE inflation hit a three-year high of 3.4% and markets put about an 85% chance on a January hike, yet the S&P 500 rose 1.8% on the week. Why didn't the hot inflation data sink stocks?",
+   "model": "Investrade said investors appear to have already {{priced-in|priced in}} a likely January {{rate-hike|hike}}, so data confirming it was not a surprise. Weak data the same day, with {{new-home-sales|new home sales}} at their lowest since September 2022 and the {{gdpnow|GDPNow}} estimate slowing to 0.78%, eased fears of hikes beyond January. The extended US-China {{trade-truce|trade truce}} also lowered the risk of new tariffs.",
+   "points": [
+    "A January hike was already priced in",
+    "Weak housing and growth data eased fears of more hikes",
+    "The trade truce extension lowered tariff risk"
+   ]
+  }
+ ]
+}
