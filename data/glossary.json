@@ -2802,6 +2802,79 @@
         "bid-to-cover",
         "treasury-yield"
       ]
+    },
+    "death-cross": {
+      "term": "Death cross",
+      "category": "Market behavior",
+      "firstSeen": "2026-12-29",
+      "definition": "A chart pattern in which the 50-day moving average of a price falls below its 200-day moving average. It shows that recent prices have been weaker than the longer trend.",
+      "why": "On December 29, 2026, the S&P 500's 50-day average stood at 7,394, below its 200-day average of 7,399. It was the first death cross since April 2025, Swingfolio said, citing TheStreet Pro.",
+      "chain": [
+        "Traders average past prices to see the trend without the daily noise.",
+        "The 50-day average reacts faster to new prices than the 200-day average.",
+        "After weeks of weak prices, the faster average can drop below the slower one.",
+        "Some traders sell on the signal, but it only describes the past and does not predict the future."
+      ],
+      "related": [
+        "moving-average",
+        "market-correction",
+        "bear-market"
+      ]
+    },
+    "term-premium": {
+      "term": "Term premium",
+      "category": "Rates",
+      "firstSeen": "2026-12-29",
+      "definition": "The extra yield investors ask for to hold a long-term bond instead of a series of short-term ones. It pays them for risks that grow with time, such as surprise inflation or heavy government borrowing.",
+      "why": "On December 29, 2026, the 10-year Treasury yield rose 3 basis points to 5.07% while the 2-year stayed at 4.85%. Trading Economics cited worries about inflation, government finances and coming debt sales, which are the kinds of risk a term premium covers.",
+      "chain": [
+        "A long-term yield has two parts: the average short-term rate expected over the bond's life, and the term premium.",
+        "The first part depends mostly on the Fed.",
+        "The second part rises when investors worry about inflation or about too much government debt.",
+        "So long-term yields can climb even when expectations for the Fed do not change.",
+        "Higher long-term yields feed into mortgages and company borrowing costs."
+      ],
+      "related": [
+        "treasury-yield",
+        "yield-curve",
+        "curve-steepening"
+      ]
+    },
+    "home-price-index": {
+      "term": "Home price index (Case-Shiller)",
+      "category": "Economic data",
+      "firstSeen": "2026-12-29",
+      "definition": "A measure of how much US home prices change over time. The S&P Cotality Case-Shiller index follows repeat sales of the same homes, so a change in the mix of homes sold does not distort it.",
+      "why": "The national index rose 1.9% in the 12 months to October 2026, down from 2.1% in September. Inflation was 3.7%, so home values fell after inflation for the 17th month in a row.",
+      "chain": [
+        "The index compares what the same home sold for at different times.",
+        "Prices depend on how many buyers can afford a home, and mortgage rates are a big part of that.",
+        "When mortgage rates rise, buyers can borrow less and prices grow more slowly.",
+        "If prices rise more slowly than inflation, homes lose value in real terms.",
+        "The data arrive with a lag, so they describe the market of a couple of months ago."
+      ],
+      "related": [
+        "mortgage-rate",
+        "existing-home-sales",
+        "new-home-sales"
+      ]
+    },
+    "perpetual-futures": {
+      "term": "Perpetual futures",
+      "category": "Market structure",
+      "firstSeen": "2026-12-29",
+      "definition": "A contract that lets traders bet on a price rising or falling without owning the asset, and that never expires. An ordinary futures contract ends on a set date. They are common in crypto trading.",
+      "why": "On December 29, 2026, a federal judge temporarily blocked US regulators' approval of perpetual futures on single stocks held by Coinbase, Kalshi and Bitnomial. Coinbase fell 1.71% and Robinhood 2.38%.",
+      "chain": [
+        "A normal futures contract has an end date, which pulls its price toward the asset's price.",
+        "A perpetual contract has no end date, so small regular payments between buyers and sellers keep its price in line.",
+        "Traders usually put down only part of the value, so gains and losses are magnified.",
+        "Exchanges earn fees on the trading, so a ban or a court order can hurt their shares."
+      ],
+      "related": [
+        "bitcoin",
+        "crypto-liquidation"
+      ]
     }
   }
 }

@@ -1,0 +1,598 @@
+{
+ "date": "2026-12-29",
+ "weekday": "Tuesday",
+ "title": "Long-term yields climb after a weak Treasury auction, and chip stocks and Alphabet pull the market down again",
+ "oneLiner": "The S&P 500 fell 0.34% to 7,393.40, the Nasdaq 0.61% and the Dow 0.05%. Chip stocks lost 1.94% and Alphabet 1.59%, after Google said a hacker had copied code from two of its Gemini AI models. The 10-year {{treasury-yield|Treasury yield}} rose 3 {{basis-point|basis points}} to 5.07% on a day of weak demand at a $44 billion {{treasury-auction|auction}} of 7-year notes, while the 2-year held at 4.85%. The {{dollar-index|dollar}} rose 0.35% and gold fell 1.08%. US oil fell 1.20% despite new attacks on tankers, yet energy was the best sector. Cybersecurity stocks and Moderna, up 6.89% on a court win, bucked the trend.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.05%",
+   "note": "50,455.94; −25.98 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−0.34%",
+   "note": "7,393.40",
+   "dir": "down",
+   "term": "death-cross"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−0.61%",
+   "note": "24,936.33",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−0.22%",
+   "note": "2,686.33",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−1.94%",
+   "note": "9,634.80",
+   "dir": "down",
+   "term": "export-controls"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−1.23%",
+   "note": "$140.11",
+   "dir": "down",
+   "term": "export-controls"
+  },
+  {
+   "label": "Micron",
+   "value": "−4.54%",
+   "note": "$712.35; biggest S&P 500 loss",
+   "dir": "down",
+   "term": "export-controls"
+  },
+  {
+   "label": "Alphabet",
+   "value": "−1.59%",
+   "note": "$285.55",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Anthropic",
+   "value": "−2.48%",
+   "note": "$150.34",
+   "dir": "down",
+   "term": "lock-up"
+  },
+  {
+   "label": "Moderna",
+   "value": "+6.89%",
+   "note": "$251.00; biggest S&P 500 gain",
+   "dir": "up",
+   "term": "idiosyncratic-risk"
+  },
+  {
+   "label": "VIX",
+   "value": "15.55",
+   "note": "+0.78%",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.07%",
+   "note": "+3 bp",
+   "dir": "up",
+   "term": "term-premium"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.85%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$78.93",
+   "note": "−1.20% at settlement",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,564.20",
+   "note": "−1.08% at settlement",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Dollar index",
+   "value": "106.78",
+   "note": "+0.35%",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A handful of chip and tech giants do most of the damage",
+   "paragraphs": [
+    "The S&P 500 fell 25.57 points, or 0.34%, to 7,393.40, the Nasdaq composite fell 154.30 points, or 0.61%, to 24,936.33, and the Dow slipped 25.98 points, or 0.05%, to 50,455.94, AP and Swingfolio said. The Russell 2000 index of {{small-cap|small-cap}} stocks fell 0.22% to 2,686.33. For 2026 the S&P 500 is still up 8%, AP said.",
+    "Chipmakers took about 22 {{basis-point|basis points}} off the S&P 500, close to two-thirds of its 34-basis-point fall, and Alphabet, Meta, Microsoft, Tesla and Apple took about 14 more, Swingfolio said. {{market-breadth|Market breadth}} was weaker than on Monday, with 207 members up and 292 down. Communication services was the weakest sector (−0.84%) and energy the strongest (+1.30%), by Swingfolio's count of sector funds.",
+    "One chart signal drew attention. The S&P 500's 50-day {{moving-average|moving average}} (7,394) slipped below its 200-day average (7,399), a pattern traders call a {{death-cross|death cross}}, for the first time since April 2025, Swingfolio said, citing TheStreet Pro. It shows that recent prices have been weaker than the longer trend. It describes the past and does not predict what comes next."
+   ]
+  },
+  {
+   "kicker": "Rates & the Fed",
+   "title": "Long-term yields rise while the 2-year stands still",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the 10-year yield rose 3 basis points to 5.07% and the 30-year 2 basis points to 5.46%, while the {{two-year-yield|2-year yield}} stayed at 4.85%. The 10-year had touched about 5.10% during the day, its highest in nearly four weeks, AP said. The gap between the 10-year and the 2-year widened to 0.22 percentage point from 0.19, a small {{curve-steepening|steepening}}.",
+    "That pattern is a clue. The 2-year mostly follows what traders expect from the Fed, and it did not move. The 10-year also includes a {{term-premium|term premium}}, the extra pay investors want for lending for a long time. Trading Economics said investors worried that tensions with Iran and Cuba could fuel inflation and strain government finances, and that heavy government borrowing lies ahead. Both make long-term lending riskier.",
+    "The Treasury's {{treasury-auction|auction}} of $44 billion of 7-year notes showed the same reluctance. The notes sold at 4.985%, 1.5 basis points above the level just before the sale, a sizeable {{auction-tail|tail}}, and the {{bid-to-cover|bid-to-cover ratio}} was 2.30, against a recent average of 2.47, Helious said. Swingfolio, citing TheStreet Pro, called that ratio the lowest since December 2021. Traders put the chance of a January {{rate-hike|rate hike}} at about 85%, Xinhua said, citing CME Group data."
+   ]
+  },
+  {
+   "kicker": "AI & cybersecurity",
+   "title": "A theft of Gemini code hits Alphabet and lifts security stocks",
+   "paragraphs": [
+    "Alphabet said a hacker used an employee's credentials to enter a cloud testing environment on December 24 and 25 and stole code from two Gemini 4 models, called Hydrogen and Carbon, CBS News said. The company said there was no sign of tampering with the models or of access to customer data. Its shares fell 1.59% to $285.55. The code is valuable because it is what Google spends heavily to build.",
+    "Cybersecurity stocks rose because each serious breach gives companies a reason to spend more on protection. Okta gained 4.99%, Fortinet 2.57% and Palo Alto Networks 1.52%, Swingfolio said, which also cited a state of emergency in Wyoming over cyberattacks.",
+    "Trading Economics said investors also worried that the US could take a stricter approach to AI developers. The chief executives of Anthropic, OpenAI, Alphabet, Meta and SpaceX are due to testify to a House committee on February 9, Investrade and Stock Analysis said. Anthropic fell 2.48% to $150.34."
+   ]
+  },
+  {
+   "kicker": "Trade & chips",
+   "title": "Chip stocks give back Monday's rebound and more",
+   "paragraphs": [
+    "The PHLX Semiconductor Index fell 1.94% to 9,634.80, erasing Monday's 0.84% gain. Micron fell 4.54% to $712.35, the biggest loss in the S&P 500, Broadcom 1.52% and Nvidia 1.23%, Swingfolio said. AP said chip shares have lost ground ahead of a law, due to take effect on Friday, that further restricts China's access to advanced US chips and chipmaking equipment ({{export-controls|export controls}}). Fewer sales to China would mean less revenue.",
+    "{{rare-earths|Rare-earth}} miners rose again. USA Rare Earth gained 5.00% to $7.24 and MP Materials 1.62% to $42.77, Stock Analysis shows. Investrade gave three reasons: possible Chinese export limits, a Pentagon ban on rare-earth magnets from China and three other countries that starts on January 1, and the US attack on Cuba. Each could push buyers toward US suppliers."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "Home prices rise more slowly than inflation",
+   "paragraphs": [
+    "US home prices rose 1.9% in the 12 months to October, down from 2.1% in September, the S&P Cotality Case-Shiller {{home-price-index|home price index}} shows. Consumer inflation was 3.7%, so home values fell in real terms, meaning after inflation, for the 17th month in a row. {{mortgage-rate|Mortgage rates}} help explain the slowdown: the 30-year rate was 7.2% at the end of October, more than a full percentage point higher than a year earlier, which cuts what buyers can afford.",
+    "The country is not moving together. Chicago prices rose 6.5% while Seattle's fell 2.8%, S&P said. Separately, a Dallas Fed survey of Texas service companies showed general business activity at −3.5 in December, down from −2.1, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold & oil",
+   "title": "The dollar rises, gold falls, and oil ignores the tankers",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose 0.35% to 106.78, Swingfolio said. Trading Economics called it the highest in 22 months and pointed to {{safe-haven|safe-haven}} demand and higher US yields. Those same two forces hurt gold, which pays no interest and is priced in dollars: February futures fell $38.90, or 1.08%, to settle at $3,564.20, Investrade said. {{bitcoin|Bitcoin}} lost about 1%, Swingfolio said.",
+    "{{wti|WTI crude}} fell 1.20% to settle at $78.93 and {{brent|Brent}} 0.87% to $89.37. Two tankers were struck on Monday near Oman, Reuters said, and President Trump is still weighing combat operations in Iran, Investrade said, citing Axios. Trading Economics said expectations that regional supplies will recover, and that the world will have {{oil-surplus|surplus oil}} next year, kept prices in check."
+   ]
+  },
+  {
+   "kicker": "Movers",
+   "title": "Moderna wins in court, and IonQ earns an index spot",
+   "paragraphs": [
+    "Moderna rose 6.89% to $251.00, the biggest gain in the S&P 500. A federal appeals court ruled that a law protecting government contractors shields it from patent claims over its COVID-19 vaccine, which spares it a further payment of up to $1.3 billion, Moderna said. That is {{idiosyncratic-risk|company-specific}} news, which is why the stock could jump on a down day.",
+    "IonQ, a quantum computing company, rose 8.39% to $32.05 because it will join the S&P MidCap 400 index on January 4. This is {{index-inclusion|index inclusion}}: funds that copy the index have to buy the shares. Coinbase fell 1.71% and Robinhood 2.38% after a judge halted US approval of {{perpetual-futures|perpetual futures}} on single stocks, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Sentiment",
+   "title": "The Santa Claus rally is fading",
+   "paragraphs": [
+    "The {{santa-claus-rally|Santa Claus rally}} window opened on Christmas Eve. After two days of losses the Nasdaq has given up all its gains since last Wednesday's close, though the S&P 500 and the Dow are still slightly ahead, CNBC said. The {{vix|VIX}} rose only 0.78% to 15.55 and the Fear & Greed Index stood at 52, a neutral reading, Investrade said. Investors were selling some expensive stocks, not rushing for protection."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "A $44 billion sale of 7-year Treasury notes drew weak demand",
+    "asset": "Long-term Treasury yields",
+    "expected": "Rise. When fewer buyers want government debt, the Treasury has to pay more to sell it.",
+    "actual": "The 10-year yield rose 3 basis points to 5.07% and the 30-year 2 to 5.46%.",
+    "why": "The link held, but the auction was not the only cause. Yields had already climbed earlier in the day, and Trading Economics also cited worries about inflation, government finances and coming debt sales.",
+    "puzzle": false
+   },
+   {
+    "driver": "Long-term yields and the dollar both rose",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher yields make it less attractive, and a stronger dollar makes it dearer for foreign buyers.",
+    "actual": "February gold fell 1.08% to settle at $3,564.20.",
+    "why": "The link held. Investrade blamed the jump in Treasury yields and the stronger dollar.",
+    "puzzle": false
+   },
+   {
+    "driver": "Google said a hacker stole code from two of its AI models",
+    "asset": "Cybersecurity stocks",
+    "expected": "Rise. A breach at a big company reminds others to spend more on protection.",
+    "actual": "Okta rose 4.99%, Fortinet 2.57% and Palo Alto Networks 1.52%.",
+    "why": "The link held. Swingfolio tied the gains to the Google breach and to Wyoming's state of emergency over cyberattacks.",
+    "puzzle": false
+   },
+   {
+    "driver": "Two tankers were struck near the Strait of Hormuz, and Trump was reported to be weighing action in Iran",
+    "asset": "Oil",
+    "expected": "Rise. A threat to a major shipping route can cut supply, so buyers pay extra for safety.",
+    "actual": "WTI fell 1.20% to $78.93 and Brent 0.87% to $89.37.",
+    "why": "Trading Economics said expectations of recovering regional supplies and a global surplus next year limited prices. Threats matter less when traders expect plenty of oil.",
+    "puzzle": true
+   },
+   {
+    "driver": "Oil prices fell",
+    "asset": "Energy stocks",
+    "expected": "Fall. Oil producers earn less for each barrel when the price drops.",
+    "actual": "Energy was the best sector, up 1.30%, and Exxon Mobil rose 0.89%.",
+    "why": "The sources read only partly explain this. Refiners such as Valero, which buy crude and sell fuel, rose about 3%, and Investrade said Devon rose on talk that it may be open to a deal.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The US {{ipo|IPO}} market is quiet for the holidays: Stock Analysis lists no new listing since December 18 and none scheduled for this week or next. Today follows two deals with fresh news, LIS Technologies and Anthropic, and two others: Modern Mining, which jumped 15.56%, and the biotech Windward Bio.",
+  "items": [
+   {
+    "company": "LIS Technologies Inc.",
+    "ticker": "LIS",
+    "exchange": "Nasdaq",
+    "priced": "2026-12-15",
+    "price": "$6.00",
+    "range": "$5.00–$7.00",
+    "vsRange": "within",
+    "raised": "$18.6 million, before the underwriters' option",
+    "about": "LIS Technologies, based in Oak Ridge, Tennessee, is developing a laser-based way to enrich uranium for nuclear reactor fuel, called CRISLA. It has had no revenue since inception, IPOScoop says, and Stock Analysis shows a loss of $32.98 million over the last 12 months and 29 employees. It needs a license from the Nuclear Regulatory Commission before it can build and run a commercial plant.",
+    "pricing": "It sold 3.1 million shares at $6, the midpoint of its $5 to $7 {{ipo-price-range|range}}, raising $18.6 million, IPOScoop says. It had raised the share count from 2.83 million but kept the range ({{upsized-offering|upsized}}). A midpoint price means demand was about what the banks expected: enough to sell more shares, not enough to charge more for each.",
+    "proceeds": "Its registration statement estimated that it would keep about $16.4 million after costs at $6 a share. The {{use-of-proceeds|use of proceeds}} are research and development, including laser design, site studies and testing, then marketing and business development, and working capital.",
+    "performance": "It opened at $6.50 on December 16, TheFly reported on Stock Analysis, and has traded as high as $16.85. On Tuesday it slipped from $10.03 to $9.94, 65.67% above the IPO price, Stock Analysis shows. The fall came despite good news: the Department of Energy chose it for a voucher to study a new use for uranium cylinders with Oak Ridge National Laboratory. The sources read do not explain the muted reaction.",
+    "take": "A government voucher is a useful endorsement, but it brings no sales, and the shares barely moved. That suggests much of the optimism is already in the price. At about $744 million, the company is worth roughly 40 times what it raised, with no revenue and no license. It raised less than one year's losses, so it will probably need to sell more shares, which would dilute today's holders. Watch for the environmental report it plans to file with the regulator."
+   },
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "about $81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. It is a public benefit corporation, a company with a stated social mission alongside profit. Revenue was $4.59 billion in 2025 and it lost $41.97 billion, Stock Analysis shows. (This brief is written with the help of a Claude model.)",
+    "pricing": "It sold 980 million shares at $83, $5 above the top of its $70 to $78 {{ipo-price-range|range}}, after planning to sell 825 million, IPOScoop says. Pricing above the range while also selling more shares signals very strong demand. The banks then used their full {{underwriters-option|option}}, taking the total to 1.127 billion shares, according to the company filing quoted by Massive.",
+    "proceeds": "Of the first 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were {{secondary-shares|secondary shares}} sold by existing holders, whose money does not go to the company, its release says. The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It closed its first day, November 19, at $96.86, up 16.70%, Massive shows. On Tuesday it fell 2.48% to $150.34, its second drop in a row, after trading between $149.21 and $159.54, Stock Analysis shows. That is 81.13% above the IPO price. Trading Economics linked the day's weakness to worries about stricter US rules for AI developers. Investrade also cited a report in The Information that some customers are weighing a switch to rivals after new limits on using Claude for AI research.",
+    "take": "Buyers in this IPO have done very well, which suggests the company could have charged more. The new worries are about rules and customers rather than technology, and they are harder to measure. The swing of more than $10 within Tuesday's session shows how unsure investors are. Watch the {{lock-up|lock-up}} releases: Stock Analysis lists 303 million shares becoming free to sell on January 5 and 354 million on January 19. The February 9 hearing is the next test on regulation."
+   },
+   {
+    "company": "Modern Mining Technology Corp.",
+    "ticker": "MDRN",
+    "exchange": "NYSE American",
+    "priced": "2026-11-12",
+    "price": "$4.25",
+    "range": "fixed price",
+    "vsRange": "none",
+    "raised": "$39,999,997 (about $40 million)",
+    "about": "Modern Mining recovers gold, silver, copper and other metals from electronic waste using a water-based process. It is registered in Vancouver and runs a pilot plant in Greenville, North Carolina. Its March offering circular reported no revenue for 2023, 2024 or the first nine months of 2025. Stock Analysis shows a loss of $30.81 million over the last 12 months.",
+    "pricing": "This was a {{regulation-a|Regulation A+}} offering, a lighter-paperwork route for small companies, sold at one fixed price of $4.25. It sold 9,411,764 shares, its closing release says. Without a {{ipo-price-range|range}}, there was no signal of demand until trading began.",
+    "proceeds": "The March circular, written for a maximum raise of $30 million, planned {{use-of-proceeds|use of proceeds}} led by about $11.7 million for equipment and plant, with $3.9 million for marketing, $2.35 million to repay debt and $1.3 million for research. The final raise was larger, and the closing release gives no breakdown.",
+    "performance": "It first traded 41.18% above the offering price but closed its first day at $4.10, Massive shows. On Tuesday it jumped 15.56% to $3.12, its fifth gain in a row, Stock Analysis shows. It closed at $2.26 on December 21, so it has risen about 38% since, but it is still 26.59% below the offering price. The sources read do not explain Tuesday's jump.",
+    "take": "A 15.56% jump sounds impressive until you see that only 75,517 shares changed hands. With so little trading, a few buyers can move the price a long way, and a few sellers can move it back. The fixed $4.25 price still looks too high, so early buyers carry most of the loss. The business case rests on a plant that does not exist yet. Watch the plant permits and whether trading volume grows along with the price."
+   },
+   {
+    "company": "Windward Bio Group AG",
+    "ticker": "WWB",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-12",
+    "price": "$17.00",
+    "range": "$16.00–$18.00",
+    "vsRange": "within",
+    "raised": "$175 million, before the underwriters' option",
+    "about": "Windward Bio, based in Basel, Switzerland, develops long-acting antibody drugs for asthma, the lung disease COPD and eczema. Its lead drug, WIN378, is designed to be taken twice a year and is in a Phase 2/3 trial in severe asthma ({{clinical-trial-phases|trial phases}}), Renaissance Capital says. It lost $42.6 million in the first half of 2026, its final prospectus says.",
+    "pricing": "It sold 10,294,117 shares at $17, the midpoint of its $16 to $18 {{ipo-price-range|range}}, its prospectus and Renaissance Capital show. The drugmaker Sanofi bought another $50 million of shares and warrants at the same price in a {{concurrent-private-placement|concurrent private placement}}. With the {{underwriters-option|underwriters' option}} used in full, the total came to about $251.2 million, the company said.",
+    "proceeds": "The prospectus says the new money, together with existing cash, will pay for drug trials: about $217.5 million to $227.5 million for WIN378 in asthma and COPD, and $80 million to $85 million for its second drug, WIN027. The rest goes to early research and general costs ({{use-of-proceeds|use of proceeds}}). The company sold all the shares, so no money went to existing holders.",
+    "performance": "It closed its first day at $29.51, 73.59% above the IPO price, Massive shows. On Tuesday it rose 0.67% to $28.58, 68.12% above the IPO price, Stock Analysis shows, on only 22,620 shares traded. It has now gained four days in a row. The sources read do not explain the moves.",
+    "take": "The shares were priced too low for the company: buyers were willing to pay far more on day one. Sanofi's $50 million is a stronger signal than the price range, because a large drugmaker can judge the science. The stock has held most of its first-day gain, but its value depends on trial results, with Phase 2 asthma data expected in the first half of 2027. Watch that release and the end of the 180-day {{lock-up|lock-up}}."
+   }
+  ],
+  "pipeline": [
+   "Stock Analysis's IPO calendar shows no IPOs scheduled for this week or next."
+  ]
+ },
+ "headlines": [
+  "Johnson & Johnson is going ahead with a $5.5 billion settlement of claims over its talc products, accepted by more than 66,500 claimants, Investrade said.",
+  "TSMC plans to raise prices for its advanced chipmaking by 5% to 10% next year, according to Taiwan's Economic Daily News, Investrade said.",
+  "Google expects to match Nvidia's chip production volumes in 2027, Reuters reported, according to Investrade.",
+  "Asian chip stocks rebounded: South Korea's Kospi rose 1.93% and Japan's Nikkei 225 1.35% on Tuesday, CNBC said.",
+  "US crude inventories rose by 8.5 million barrels last week, by the American Petroleum Institute's estimate, Trading Economics said."
+ ],
+ "watch": {
+  "when": "Wed, Dec. 30 to Tue, Jan. 5",
+  "title": "The Fed minutes, then a long weekend",
+  "text": "On Wednesday the Chicago PMI, which was 57.4 in November, comes at 9:45 a.m. ET and the {{fomc-minutes|minutes}} of the Fed's December meeting at 2:00 p.m. ET. Officials' median forecast is for two more hikes in 2027, but eight of 19 expect three, CNBC said, so the minutes may show how strong that group's case is. Weekly {{jobless-claims|jobless claims}} follow on Thursday, with 190,000 expected after 181,000 the week before. US markets are closed on Friday for New Year's Day, when AP says the chip export law takes effect. On Tuesday, January 5, more Anthropic shares become free to sell. Also watch for any response from Beijing."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "TreasuryDirect",
+   "title": "Auctioned securities: 7-year notes, December 29, 2026",
+   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&days=4"
+  },
+  {
+   "name": "S&P Dow Jones Indices",
+   "title": "S&P Cotality Case-Shiller Index Reports Annual Gain in October 2026",
+   "url": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Tuesday 12/29/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
+  },
+  {
+   "name": "AP via CP24",
+   "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+   "url": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+  },
+  {
+   "name": "CNBC",
+   "title": "Stock market news for Dec. 29, 2026",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "CNBC",
+   "title": "Stock market live updates for Dec. 30, 2026 (Tuesday evening)",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 29 Dec 2026: S&P 500 -0.34%, IONQ +8.39%",
+   "url": "https://swingfolio.com/daily/us/2026-12-29/afternoon"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 29, 2026",
+   "url": "https://investrade.com/market-review-december-29-2026/"
+  },
+  {
+   "name": "Xinhua",
+   "title": "U.S. stocks extend losses as chip shares slide",
+   "url": "https://english.news.cn/20261230/9d1256900ed5450a988110b0e333472c/c.html"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10 Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Stock Market Index",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Helious",
+   "title": "7-Year Note auction, Dec 29, 2026: weak",
+   "url": "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak"
+  },
+  {
+   "name": "Reuters via Yahoo Finance",
+   "title": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
+   "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
+  },
+  {
+   "name": "CBS News",
+   "title": "Hacker stole code from 2 of Google's Gemini AI models",
+   "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+  },
+  {
+   "name": "Moderna via Morningstar",
+   "title": "Moderna Prevails in Federal Circuit Appeal in Arbutus/Genevant Patent Litigation",
+   "url": "https://www.morningstar.com/news/accesswire/1566328msn/moderna-prevails-in-federal-circuit-appeal-in-arbutusgenevant-patent-litigation"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Alphabet (GOOGL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/googl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Moderna (MRNA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mrna/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IonQ (IONQ) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ionq/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "USA Rare Earth (USAR) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/usar/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "MP Materials (MP) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mp/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mdrn/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Windward Bio Group (WWB) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/wwb/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Lockups",
+   "url": "https://stockanalysis.com/ipos/lockups/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/mdrn/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "Anthropic IPO profile",
+   "url": "https://www.iposcoop.com/ipo/anthropic/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "LIS Technologies Inc. registration statement (S-1/A, Amendment No. 2), November 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining Announces Closing of its US$40 Million Reg A Initial Public Offering (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001898722/000121390026121834/ea031280901ex99-1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining preliminary offering circular (1-A/A), March 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026022118/ea0274087-1aa2_modern.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Modern Mining Technology IPO (MDRN): price, date and first-day trading",
+   "url": "https://massive.com/quote/mdrn/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Windward Bio Group AG final prospectus (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002145089/000119312526461203/d111653d424b4.htm"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "Swiss biotech Windward Bio Group prices US IPO at $17, the midpoint of the range",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122699/swiss-biotech-windward-bio-group-prices-us-ipo-at-17-the-midpoint"
+  },
+  {
+   "name": "Stock Analysis (GlobeNewswire release)",
+   "title": "Windward Bio Announces Closing of $251.2 Million Initial Public Offering and Concurrent Private Placement",
+   "url": "https://stockanalysis.com/news/pr/3760-windward-bio-announces-closing-of-251-2-million-initial-public-offering-and-concurrent-private-placement-including-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+  },
+  {
+   "name": "Massive",
+   "title": "Windward Bio Group IPO (WWB): price, date and first-day trading",
+   "url": "https://massive.com/quote/wwb/ipo"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "On Tuesday the 10-year Treasury yield rose 3 basis points while the 2-year did not move. What does that pattern suggest?",
+   "options": [
+    "Traders sharply raised their bets on a January rate hike by the Fed",
+    "Investors rushed into long-term bonds because they wanted safety",
+    "Investors wanted more pay for the risks of lending for a long time",
+    "The Fed raised its target range again and moved long-term yields up"
+   ],
+   "answer": 2,
+   "explain": "The {{two-year-yield|2-year yield}} mostly follows expected Fed policy, so a flat 2-year suggests those expectations barely changed. The 10-year also includes a {{term-premium|term premium}}, which grows when investors worry about inflation and government debt. Buying long-term bonds for safety would have pushed the 10-year yield down."
+  },
+  {
+   "q": "The 7-year note auction had a 1.5 basis point tail and a bid-to-cover ratio of 2.30, below its 2.47 average. How should you read this?",
+   "options": [
+    "Demand was weak, so the Treasury paid a higher yield than traders expected",
+    "Demand was strong, so the Treasury paid a lower yield than expected",
+    "Demand was weak, so the Treasury had to cancel part of the note sale",
+    "Demand was strong, so buyers bid for more notes than usual at the sale"
+   ],
+   "answer": 0,
+   "explain": "An {{auction-tail|auction tail}} means the notes sold at a higher yield than the market showed just before the sale. A {{bid-to-cover|bid-to-cover ratio}} below average means fewer bids for each dollar of notes. Both point to weak demand. The full $44 billion was still sold."
+  },
+  {
+   "q": "The S&P 500's 50-day average fell below its 200-day average, a \"death cross\". What does this tell you?",
+   "options": [
+    "The index has fallen by at least 20% from its most recent record high",
+    "More than half of the index's stocks fell for 50 trading days in a row",
+    "The index is certain to keep falling over the next 200 trading days",
+    "Recent prices have been weaker, on average, than the longer-term trend"
+   ],
+   "answer": 3,
+   "explain": "A {{death-cross|death cross}} compares two {{moving-average|moving averages}}, so it only summarizes past prices. It is not a forecast. A 20% fall from a high is the definition of a {{bear-market|bear market}}, a different idea."
+  },
+  {
+   "type": "short",
+   "q": "Tankers were attacked near the Strait of Hormuz, yet oil fell 1.20% on Tuesday. What explains why the attacks did not lift the price?",
+   "model": "Attacks on shipping normally add a {{risk-premium|risk premium}} to oil because supply could be cut. But traders expect supplies from the region to recover and the world to have an {{oil-surplus|oil surplus}} next year, Trading Economics said. When plenty of oil is expected, a threat to supply is worth less, so the price can fall even on alarming news.",
+   "points": [
+    "Attacks would normally raise oil because they threaten supply",
+    "Expected recovery in supply and a surplus next year outweighed that threat"
+   ]
+  }
+ ]
+}
