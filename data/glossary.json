@@ -2731,6 +2731,77 @@
         "mortgage-rate",
         "nahb-index"
       ]
+    },
+    "geopolitical-risk": {
+      "term": "Geopolitical risk",
+      "category": "Risk",
+      "firstSeen": "2026-12-28",
+      "definition": "The chance that wars, military strikes, sanctions or political conflict between countries will hurt economies and markets.",
+      "why": "On December 28, 2026, the VIX rose as high as 17.29 after the US struck military targets in Cuba, then closed at 15.43 as fears of a wider conflict eased.",
+      "chain": [
+        "A conflict starts or grows, and nobody knows how far it will go.",
+        "Investors sell riskier assets and buy protection or safe havens.",
+        "If supply routes or trade look threatened, prices such as oil can jump.",
+        "If the conflict stays contained, much of the move often reverses."
+      ],
+      "related": [
+        "safe-haven",
+        "vix",
+        "risk-premium"
+      ]
+    },
+    "natural-gas": {
+      "term": "Natural gas futures",
+      "category": "Commodities",
+      "firstSeen": "2026-12-28",
+      "definition": "Contracts to buy or sell natural gas at a set price in a future month, quoted in dollars per million British thermal units, a measure of heat. Gas heats homes and fuels power plants, so prices react strongly to weather forecasts.",
+      "why": "February natural gas fell 11.33% to $2.77 on December 28, 2026, after forecasters predicted a warm start to January.",
+      "chain": [
+        "Forecasters predict warmer winter weather.",
+        "Homes and offices are expected to burn less gas for heating.",
+        "Traders expect more gas left over and bid less for it.",
+        "Shares of gas producers fall because they will earn less for each unit sold."
+      ],
+      "related": [
+        "wti",
+        "brent"
+      ]
+    },
+    "dallas-fed-survey": {
+      "term": "Dallas Fed manufacturing survey",
+      "category": "Economic data",
+      "firstSeen": "2026-12-28",
+      "definition": "A monthly survey of Texas manufacturers by the Federal Reserve Bank of Dallas. Each index is the share of firms reporting an increase minus the share reporting a decrease, so a number above zero means growth.",
+      "why": "In December 2026 its production index jumped 16 points to 20.2 while its general business activity index fell to −1.9, so output grew even as firms felt worse about business.",
+      "chain": [
+        "The Dallas Fed asks Texas factories whether output, orders, jobs and prices rose or fell.",
+        "It subtracts the share reporting a decrease from the share reporting an increase.",
+        "The production index tracks what factories made; the general activity index tracks how they see business overall.",
+        "When the two disagree, read both before judging the economy."
+      ],
+      "related": [
+        "empire-state-survey",
+        "philly-fed-index",
+        "pmi"
+      ]
+    },
+    "auction-tail": {
+      "term": "Auction tail",
+      "category": "Rates",
+      "firstSeen": "2026-12-28",
+      "definition": "The gap between the yield a Treasury auction ends at and the yield the new note was trading at just before bidding closed. A large tail means buyers demanded extra yield, a sign of weak demand.",
+      "why": "The $69 billion 2-year note auction on December 28, 2026, ended at 4.864%, only 0.4 basis point above the 4.860% seen just before the sale, so the result was close to what traders expected.",
+      "chain": [
+        "Before an auction, traders already quote a yield for the note about to be sold.",
+        "The auction sets the actual yield from the bids received.",
+        "If the actual yield is higher, the auction has a tail.",
+        "A big tail signals weak demand and can push yields up across the bond market."
+      ],
+      "related": [
+        "treasury-auction",
+        "bid-to-cover",
+        "treasury-yield"
+      ]
     }
   }
 }

@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-26T21:47-06:00",
+ "updated": "2026-12-28T18:21-06:00",
  "problems": [
-  "treasury: STALE (Latest official close is 2026-12-24; the 2026-12-25 close was not yet published when this ran (or the bond market was closed))",
   "hy-oas: skipped (no FRED key)"
  ],
  "series": [
@@ -18,10 +17,6 @@
    "source": "New York Fed",
    "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
    "history": [
-    [
-     "2025-12-22",
-     3.64
-    ],
     [
      "2025-12-23",
      3.64
@@ -1029,10 +1024,14 @@
     [
      "2026-12-23",
      4.14
+    ],
+    [
+     "2026-12-24",
+     4.14
     ]
    ],
    "value": 4.14,
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "change": 0.0,
    "stale": false
   },
@@ -1043,17 +1042,13 @@
    "decimals": 2,
    "changeUnit": "bp",
    "changeOver": "1 day",
-   "note": "Latest official close is 2026-12-24; the 2026-12-25 close was not yet published when this ran (or the bond market was closed)",
+   "note": "",
    "about": "Tracks where markets expect the Fed's rate to be over the next two years.",
    "term": "two-year-yield",
    "fetchedFrom": "CSV",
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-22",
-     3.44
-    ],
     [
      "2025-12-23",
      3.48
@@ -2061,11 +2056,15 @@
     [
      "2026-12-24",
      4.85
+    ],
+    [
+     "2026-12-28",
+     4.85
     ]
    ],
    "value": 4.85,
-   "asOf": "2026-12-24",
-   "change": -0.01,
+   "asOf": "2026-12-28",
+   "change": 0.0,
    "stale": false
   },
   {
@@ -2075,17 +2074,13 @@
    "decimals": 2,
    "changeUnit": "bp",
    "changeOver": "1 day",
-   "note": "Latest official close is 2026-12-24; the 2026-12-25 close was not yet published when this ran (or the bond market was closed)",
+   "note": "",
    "about": "The benchmark long-term rate. Mortgage and corporate borrowing costs follow it.",
    "term": "treasury-yield",
    "fetchedFrom": "CSV",
    "source": "U.S. Treasury",
    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
    "history": [
-    [
-     "2025-12-22",
-     4.17
-    ],
     [
      "2025-12-23",
      4.18
@@ -3093,11 +3088,15 @@
     [
      "2026-12-24",
      5.04
+    ],
+    [
+     "2026-12-28",
+     5.04
     ]
    ],
    "value": 5.04,
-   "asOf": "2026-12-24",
-   "change": 0.01,
+   "asOf": "2026-12-28",
+   "change": 0.0,
    "stale": false
   },
   {

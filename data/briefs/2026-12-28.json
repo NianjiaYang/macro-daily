@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-28",
+ "weekday": "Monday",
+ "title": "Stocks slip after the US strikes Cuba and new AI chip export curbs head into law, but chip stocks end higher",
+ "oneLiner": "The S&P 500 fell 0.16% to 7,418.97, the Dow 0.11% and the Nasdaq 0.38% as traders returned from Christmas to a US strike on Cuba and President Trump's decision to let a bill tightening AI chip {{export-controls|export controls}} become law. The biggest tech stocks did the damage, while the chip index recovered from an early loss to end up 0.84%. {{rare-earths|Rare-earth}} miner USA Rare Earth jumped 13.13% on reports that Beijing may retaliate. The {{dollar-index|dollar}} rose 0.33% as a {{safe-haven|safe haven}}, but gold fell 1.20% and US oil 1.29%, and {{natural-gas|natural gas}} sank about 11% on warm-weather forecasts. {{treasury-yield|Treasury yields}} held still (2-year 4.85%, 10-year 5.04%, both unchanged), and November's goods {{trade-deficit|trade deficit}} hit a record $162.7 billion.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "\u22120.11%",
+   "note": "50,481.92; \u221257.23 points",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500",
+   "value": "\u22120.16%",
+   "note": "7,418.97; low of 7,379.10",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "\u22120.38%",
+   "note": "25,090.63",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "\u22120.34%",
+   "note": "2,692.19",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "+0.84%",
+   "note": "9,825.07; down as much as 1.8% early",
+   "dir": "up",
+   "term": "export-controls"
+  },
+  {
+   "label": "Nvidia",
+   "value": "+0.01%",
+   "note": "$141.85",
+   "dir": "flat",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Tesla",
+   "value": "\u22121.95%",
+   "note": "$385.83",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Anthropic",
+   "value": "\u22121.84%",
+   "note": "$154.16",
+   "dir": "down",
+   "term": "nasdaq-100"
+  },
+  {
+   "label": "USA Rare Earth",
+   "value": "+13.13%",
+   "note": "$6.90",
+   "dir": "up",
+   "term": "rare-earths"
+  },
+  {
+   "label": "VIX",
+   "value": "15.43",
+   "note": "+4.12%; high of 17.29",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.04%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.85%",
+   "note": "unchanged",
+   "dir": "flat",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$79.89",
+   "note": "\u22121.29% at settlement",
+   "dir": "down",
+   "term": "wti"
+  },
+  {
+   "label": "Natural gas",
+   "value": "$2.77",
+   "note": "\u221211.33% at settlement (February)",
+   "dir": "down",
+   "term": "natural-gas"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,603.10",
+   "note": "\u22121.20% at settlement",
+   "dir": "down",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Dollar index",
+   "value": "106.42",
+   "note": "+0.33%",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "Big Tech drags the index lower on an evenly split day",
+   "paragraphs": [
+    "The S&P 500 fell 11.96 points, or 0.16%, to 7,418.97, the Dow fell 57.23 points, or 0.11%, to 50,481.92, and the Nasdaq composite fell 96.52 points, or 0.38%, to 25,090.63, AP and Swingfolio said. The Russell 2000 index of {{small-cap|small-cap}} stocks fell 9.20 points, or 0.34%, to 2,692.19. The S&P 500 was down as much as 0.70% at its low of 7,379.10, then recovered 40 points by the close, Swingfolio said. For 2026 so far it is up 8.4%, the Nasdaq 8%, the Dow 5% and the Russell 2000 8.5%, AP said.",
+    "This was not a broad sell-off. {{market-breadth|Market breadth}} was nearly even, with 248 S&P 500 members up and 254 down, Swingfolio said. The index fell because its largest members did: Apple (\u22120.55%), Microsoft (\u22120.62%), Alphabet (\u22120.94%), Meta (\u22121.06%) and Tesla (\u22121.95%) together took about 20 {{basis-point|basis points}} off it, more than the whole 16-basis-point decline. That is {{cap-weighting|cap weighting}} at work: the bigger the company, the more its stock moves the index. Communication services was the weakest sector (\u22120.87%) and energy the strongest (+0.35%), followed by consumer staples (+0.31%), which CNBC said traders bought for relative safety."
+   ]
+  },
+  {
+   "kicker": "Geopolitics",
+   "title": "A US strike on Cuba lifts the VIX, but only for a few hours",
+   "paragraphs": [
+    "US F-35 jets struck a military facility and a naval shipyard in Havana overnight, targeting Cuba's drone and missile program, CNBC said. This is {{geopolitical-risk|geopolitical risk}}: investors cannot know whether a conflict will grow, so they first sell stocks and buy protection. The {{vix|VIX}} jumped as high as 17.29, then settled back to 15.43, up 4.12% on the day, Swingfolio said. Trump said on Monday that he did not expect a Cuban response, Trading Economics said, which fits the calmer afternoon.",
+    "The lasting damage was narrow. Cruise lines that sail the Caribbean fell, with Norwegian down 2.98%, Royal Caribbean 2.30% and Carnival 1.93%, Swingfolio said, while defense contractors rose, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Trade & chips",
+   "title": "Trump lets the chip export bill become law, and Beijing may answer with rare earths",
+   "paragraphs": [
+    "On Sunday Trump said he would neither sign nor block the Export Controls Modernization Act, after saying on Thursday that he would sign it, Swingfolio said. A bill the president leaves unsigned can still become law, and Yahoo Finance, cited by Swingfolio, gave January 2 as the date. Trump wrote that the law \"does serious damage to our relationship with China,\" CNBC said. The PHLX Semiconductor Index fell as much as 1.8% in the morning, then closed up 0.84% at 9,825.07, Swingfolio said. The group was split: chip-equipment maker Lam Research rose 3.84% and Broadcom 1.44%, Nvidia was flat at $141.85, and Micron fell 1.81% after the Pentagon said it was removing its Chinese rival CXMT from a list of Chinese military companies.",
+    "{{rare-earths|Rare-earth}} miners rose on reports that Beijing may respond by limiting exports of the metals, which are used in electronics and weapons. USA Rare Earth gained 13.13% to $6.90 and MP Materials 1.28% to $42.09, Stock Analysis shows. If Chinese supply shrinks, US producers can charge more. Beijing had announced no such measure as of Monday morning, Swingfolio said.",
+    "AI stocks had a separate worry. OpenAI's fourth-quarter results fell short of its internal targets, the Financial Times reported, according to Investrade and Swingfolio. Oracle, which Swingfolio said has a $300 billion contract with OpenAI, fell 1.94%, and the chipmaker Cerebras, which got 34% of its third-quarter revenue from OpenAI, fell 5.15%."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "A record goods trade gap and a mixed report from Texas factories",
+   "paragraphs": [
+    "The US goods {{trade-deficit|trade deficit}} widened to $162.7 billion in November from $149.7 billion in October, the Census Bureau said. Exports fell $6.6 billion to $210.9 billion and imports rose $6.5 billion to $373.6 billion. Swingfolio called the gap a record and said imports of AI hardware rose, citing TheStreet Pro; forecasts had been about $146 billion to $147 billion. Imports are subtracted when {{gdp|GDP}} is calculated, so a wider gap can weigh on measured growth.",
+    "The {{dallas-fed-survey|Dallas Fed manufacturing survey}} sent two messages. Its production index jumped 16 points to 20.2, a sign that factories made more, but its general business activity index fell to \u22121.9 from 6.8, the Dallas Fed and Investrade said, against a forecast of +5. Texas manufacturers reported higher output and new orders while feeling worse about business overall; in their comments, some pointed to tariffs, the recent elections and rising interest rates."
+   ]
+  },
+  {
+   "kicker": "Rates & the Fed",
+   "title": "Yields stay put as a January hike looks more likely",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} held at 4.85% and the 10-year at 5.04%, and the 30-year rose 1 basis point to 5.44%. The odds of a January {{rate-hike|rate hike}} rose to 88%, a new high, Investrade said; Trading Economics put them at over 80%. Trump renewed his calls for lower rates on Sunday night and called the Fed the country's \"biggest and most dangerous enemy,\" CNBC said.",
+    "The Treasury sold $69 billion of 2-year notes at a yield of 4.864%, the highest since May 2024, Swingfolio said. The {{bid-to-cover|bid-to-cover ratio}} was 2.47, TreasuryDirect shows, below the recent average of 2.63, Helious said. The {{auction-tail|tail}} was only 0.4 basis point, so buyers wanted almost no extra yield. A $70 billion {{treasury-auction|auction}} of 5-year notes drew 4.888% and a ratio of 2.26, TreasuryDirect shows."
+   ]
+  },
+  {
+   "kicker": "Dollar, gold & oil",
+   "title": "The dollar, not gold, is the safe haven; natural gas sinks",
+   "paragraphs": [
+    "The {{dollar-index|dollar index}} rose 0.33% to 106.42, Swingfolio said, as investors turned to the US currency for safety, CNBC said. Gold did not get the same help: February futures fell $43.60, or 1.20%, to settle at $3,603.10, and Investrade blamed the stronger dollar and expectations of a January Fed hike. {{bitcoin|Bitcoin}} fell about 2%, Swingfolio said, after Coinbase disclosed on Friday that hackers had stolen corporate funds. Coinbase fell 3.58% and Strategy 3.49%.",
+    "{{wti|WTI crude}} rose briefly on the Cuba news, then fell 1.29% to settle at $79.89, and {{brent|Brent}} fell 0.7% to $90.15. Investrade said Trump's remark that the US was not fighting Iran, only waiting, weighed on prices, and that another tanker strike in the Strait of Hormuz failed to lift them. {{natural-gas|Natural gas}} for February fell 11.33% to $2.77, Investrade said, after the National Weather Service forecast a warm start to January. Gas producers fell with it: Expand Energy lost 4.39% and EQT 3.61%, Swingfolio said."
+   ]
+  },
+  {
+   "kicker": "Movers",
+   "title": "Dollar Tree leads the S&P 500; Moderna gives back a little",
+   "paragraphs": [
+    "Dollar Tree rose 4.26% to $153.58, the S&P 500's biggest gain, after a weekend report that the Gates Foundation Trust had opened a stake in the third quarter, Swingfolio said, citing Investing.com. New Fortress Energy rose 26.65% to $5.56 after its offshore gas-export unit restarted production, the Motley Fool said.",
+    "Moderna fell 6.39%, a small step back after a gain of about 680% this year, Swingfolio said. CNBC said investors were trimming positions to close out the year, a form of {{profit-taking|profit-taking}}. Agility Robotics fell 11.20% to $15.86, giving back part of Thursday's 22.83% jump."
+   ]
+  },
+  {
+   "kicker": "Sentiment",
+   "title": "The Santa Claus rally is still alive, barely",
+   "paragraphs": [
+    "The S&P 500 is up 0.55% since the {{santa-claus-rally|Santa Claus rally}} window opened on December 24, Swingfolio said; the window closes on January 5. The index has gained more than 1% on average over those seven sessions since 1950, but the rally failed to appear in each of the last three years, CNBC said. The Fear & Greed Index slipped to 51 (neutral) from 54, Investrade said."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "Reports said Beijing may answer the chip export law with rare-earth curbs",
+    "asset": "US rare-earth miners",
+    "expected": "Rise. If China sells less, buyers need other suppliers, and US producers can charge more.",
+    "actual": "USA Rare Earth rose 13.13% and MP Materials 1.28%.",
+    "why": "The link held. The Motley Fool said rare-earth producers gained as Wall Street weighed possible action by the Chinese government.",
+    "puzzle": false
+   },
+   {
+    "driver": "Forecasters predicted a warm start to January",
+    "asset": "Natural gas and gas producers",
+    "expected": "Fall. Warm weather cuts heating demand, so gas is worth less and producers earn less.",
+    "actual": "February natural gas fell 11.33% to $2.77; Expand Energy fell 4.39% and EQT 3.61%.",
+    "why": "The link held. CNBC also cited high US production and possible disruption to gas exports from the Gulf because of the restrictions around Cuba, which would leave more gas at home.",
+    "puzzle": false
+   },
+   {
+    "driver": "The US struck military targets in Cuba",
+    "asset": "Gold",
+    "expected": "Rise. Gold is a classic safe haven that investors buy when conflict breaks out.",
+    "actual": "February gold fell 1.20% to settle at $3,603.10.",
+    "why": "Investors chose the dollar instead. Investrade said the stronger dollar and expectations of a January Fed hike weighed on gold, which pays no interest.",
+    "puzzle": true
+   },
+   {
+    "driver": "The US struck Cuba, and another tanker was hit in the Strait of Hormuz",
+    "asset": "Oil",
+    "expected": "Rise. Conflict near shipping routes can interrupt supply, so buyers pay extra for safety.",
+    "actual": "WTI rose briefly, then settled down 1.29% at $79.89; Brent fell 0.7%.",
+    "why": "Investrade said the strikes had little lasting impact and that Trump's comment that the US is not fighting Iran weighed on prices; Trading Economics also pointed to the stronger dollar.",
+    "puzzle": true
+   },
+   {
+    "driver": "Trump said he would let the AI chip export bill become law",
+    "asset": "Chip stocks",
+    "expected": "Fall. Tighter limits on sales to China cut the revenue chipmakers can expect.",
+    "actual": "The PHLX Semiconductor Index fell as much as 1.8%, then closed up 0.84%.",
+    "why": "The link held only in the morning. The bill had already passed Congress and chip stocks had already dropped last week, but the sources read do not explain Monday's rebound.",
+    "puzzle": true
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The US {{ipo|IPO}} market is shut for the holidays: no company has priced since the last brief, and Stock Analysis's calendar shows none scheduled this week or next. The two newest listings, both from December 18, are blank-check companies, which have no business of their own. Today follows LIS Technologies and Anthropic, and returns to vVARDIS (healthcare) and Modern Mining (industrial recycling), last covered on December 9.",
+  "items": [
+   {
+    "company": "LIS Technologies Inc.",
+    "ticker": "LIS",
+    "exchange": "Nasdaq",
+    "priced": "2026-12-15",
+    "price": "$6.00",
+    "range": "$5.00\u2013$7.00",
+    "vsRange": "within",
+    "raised": "$18.6 million, before the underwriters' option",
+    "about": "LIS Technologies, based in Oak Ridge, Tennessee, is an early-stage company developing a laser-based way to enrich uranium, called CRISLA, for use as nuclear reactor fuel. It has had no revenue since inception and lost $30.52 million in the 12 months to July 31, 2026, IPOScoop says. It still needs a licence from the Nuclear Regulatory Commission before it can build and run a commercial plant.",
+    "pricing": "It sold 3.1 million shares at $6, the midpoint of its $5 to $7 {{ipo-price-range|range}}, for $18.6 million, IPOScoop says. It had raised the share count from 2.83 million while keeping the range ({{upsized-offering|upsized}}). A midpoint price means demand matched expectations: enough to sell more shares, not enough to charge more for each.",
+    "proceeds": "Its registration statement estimates that the company would keep about $16.4 million after costs at $6 a share. The {{use-of-proceeds|use of proceeds}} are research and development, including site work and testing, then marketing and business development, and working capital.",
+    "performance": "It first traded at $6.50 on December 16, TheFly reported on Stock Analysis, and has been as high as $16.85. On Monday it rose about 2% to $10.03, after trading between $9.50 and $10.85, Stock Analysis shows. That is 67.17% above the IPO price and values the company at about $750 million. The sources read give no new reason for Monday's rise; last Thursday's jump followed a regulatory exemption that lets it file its environmental report early.",
+    "take": "Holding above $10 after last week's jump suggests buyers took the licensing news seriously, but the exemption changes the order of the paperwork, not the odds of approval. A value of about $750 million for a company with no revenue is a bet on a licence it has not yet won. The deal raised less than one year's losses, so more share sales, which would dilute today's holders, look likely. Watch for the filing of the environmental report and any new fundraising."
+   },
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00\u2013$78.00",
+    "vsRange": "above",
+    "raised": "about $81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. It is a public benefit corporation, a company with a stated social mission alongside profit. (This brief is written with the help of a Claude model.)",
+    "pricing": "It sold 980 million shares at $83, above its $70 to $78 {{ipo-price-range|range}}, raising about $81.34 billion, Massive says. Pricing above the range means orders far exceeded the shares on offer. The banks then used their full {{underwriters-option|option}}, taking the total to 1.127 billion shares, according to the company filing quoted by Massive.",
+    "proceeds": "Of the first 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were {{secondary-shares|secondary shares}} sold by existing holders, whose money does not go to the company, its release says. The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It opened 34.34% above the IPO price on November 19 and ended that day up 16.70%, Massive shows. On Monday it fell 1.84% to $154.16, Stock Analysis shows, its first drop after two days of gains, leaving it 85.74% above the IPO price. The sources read do not tie Monday's fall to company news; AI stocks were weak after the report on OpenAI's missed targets. Wells Fargo named it one of its top software picks for 2027, Investrade said.",
+    "take": "A rival missing its targets can be read two ways: Anthropic may be winning customers, or demand for AI may be growing more slowly than hoped. Monday's modest fall suggests investors have not decided. At nearly double the IPO price, the shares were clearly sold cheaply, but that also leaves less room for disappointment. Watch the {{lock-up|lock-up}} releases, which let early holders sell more stock, and OpenAI's own plans for a 2027 IPO, which would compete for the same investors' money."
+   },
+   {
+    "company": "vVARDIS Holding AG",
+    "ticker": "VVVV",
+    "exchange": "NYSE",
+    "priced": "2026-11-12",
+    "price": "$18.00",
+    "range": "$21.00\u2013$24.00",
+    "vsRange": "below",
+    "raised": "$175.0 million, before the underwriters' option",
+    "about": "vVARDIS is a Swiss dental medtech company based in Zug. Its main product, Curodont, treats early-stage cavities without drilling and is sold mostly to US dental offices. Revenue was $30.2 million in 2025, up 148.5%, and $28.6 million in the first half of 2026, up 214.2%, but it lost $27.8 million in that half, its final prospectus says.",
+    "pricing": "It priced at $18, below its $21 to $24 {{ipo-price-range|range}}, and sold 9,722,223 shares. Pricing below the range means buyers would not pay what the company and its banks had hoped, so the company had to cut the price to get the deal done.",
+    "proceeds": "All the shares were sold by the company, which received $162.75 million after the banks' fees and before other expenses. The {{use-of-proceeds|use of proceeds}} are general corporate purposes, including working capital, operating expenses and capital spending, the prospectus says. Its co-founders keep 86.9% of the votes through {{dual-class-shares|a second share class}}.",
+    "performance": "It first traded at $14.00, 22.22% below the IPO price, and closed its first day at $16.50, Massive shows: a {{broken-ipo|broken IPO}}. Last week it rose 9.55% on Monday to $17.90, then fell 6.82% on Tuesday. This Monday it rose 0.90% to $16.81, Stock Analysis shows, 6.61% below the IPO price. The sources read do not explain these moves.",
+    "take": "Six weeks on, the stock still cannot hold $18, so even the reduced price looks a little high. Fast sales growth is the attraction; the weak spots are losses almost as large as revenue, heavy reliance on one product, and founders whom outside shareholders cannot outvote. For buyers, the cut in price offered some protection but not enough. Watch the first full-year results as a public company for signs that losses are shrinking as sales grow."
+   },
+   {
+    "company": "Modern Mining Technology Corp.",
+    "ticker": "MDRN",
+    "exchange": "NYSE American",
+    "priced": "2026-11-12",
+    "price": "$4.25",
+    "range": "fixed price",
+    "vsRange": "none",
+    "raised": "$39,999,997 (about $40 million)",
+    "about": "Modern Mining recovers gold, silver, copper and other metals from electronic waste with a water-based chemical process. Its head office is in Vancouver and its operations are in Greenville, North Carolina. Its March offering circular reported no revenue for 2023 or 2024, and Stock Analysis lists 3 employees.",
+    "pricing": "This was a {{regulation-a|Regulation A+}} offering, a lighter-paperwork route for small companies, sold at one fixed price of $4.25 instead of a {{ipo-price-range|range}}. It sold 9,411,764 shares, its closing release says. With no range to compare against, the first real test of demand was the opening trade.",
+    "proceeds": "The release does not break down the spending. The March circular, written for a maximum raise of $30 million, planned {{use-of-proceeds|use of proceeds}} led by $11.7 million for equipment and plant, with $3.9 million for marketing, $2.35 million to repay debt and $1.3 million for research. In November the company said the money supports an 18-month build-out of its first commercial plant.",
+    "performance": "It first traded at $6.00, 41.18% above the offering price, but closed the first day at $4.10, Massive shows. It closed at $2.26 last Monday and has risen in all four sessions since, adding 0.37% this Monday to $2.70, Stock Analysis shows. That is still 36.47% below the offering price. The sources read do not explain the rebound; on December 16 the company said it had started seeking permits for the plant.",
+    "take": "The rebound is encouraging but thin: only 43,078 shares changed hands on Monday, so a few buyers can move the price. The fixed price proved far too high for buyers, a common risk when no {{ipo-price-range|price range}} is tested with big investors first. Permits are a real step, yet the company still has to build a plant and show it can sell metal at a profit. Watch the permits, building costs and whether $40 million is enough."
+   }
+  ],
+  "pipeline": [
+   "Stock Analysis's IPO calendar shows no IPOs scheduled for this week or next.",
+   "OpenAI plans an IPO in 2027; its missed targets raised doubts about a valuation of more than $1 trillion, the Financial Times reported, according to Investrade."
+  ]
+ },
+ "headlines": [
+  "Singapore charged Megaspeed, a former Nvidia customer, with conspiring to transfer 576 servers worth $161.84 million that prosecutors allege were proceeds of fraud, CNBC said.",
+  "Trump could raise tariffs on Canadian vehicles and auto parts to 50% on January 1, Investrade said.",
+  "Johnson & Johnson completed its purchase of Ollin Biosciences, which adds to its eye-disease drug pipeline, Investrade said.",
+  "AMC said a record of more than 6.2 million people visited its theaters from December 24 to 27, CNBC said.",
+  "South Korea's KOSPI index fell 2.05% on Monday, the largest loss among Asia's main indexes, as SK Hynix and Samsung Electronics dropped, Swingfolio said."
+ ],
+ "watch": {
+  "when": "Tue, Dec. 29 to Tue, Jan. 5",
+  "title": "Fed minutes are the main event of a short week",
+  "text": "S&P Case-Shiller home prices for October and a $44 billion auction of 7-year notes come on Tuesday. On Wednesday the Chicago PMI, which was 57.4 in November, is followed at 2:00 p.m. ET by the {{fomc-minutes|minutes}} of the Fed's December meeting, which may show how many officials back a January hike. Weekly {{jobless-claims|jobless claims}} come on Thursday, after 181,000 the week before, and US markets are closed on Friday for New Year's Day. The Santa Claus rally window closes on Tuesday, January 5, Swingfolio said. Also watch for any rare-earth measure from Beijing."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "TreasuryDirect",
+   "title": "Auctioned securities: 2-year and 5-year notes, December 28, 2026",
+   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&days=4"
+  },
+  {
+   "name": "U.S. Census Bureau",
+   "title": "Advance Economic Indicators Report, November 2026",
+   "url": "https://www.census.gov/econ/indicators/current/index.html"
+  },
+  {
+   "name": "Federal Reserve Bank of Dallas",
+   "title": "Texas Manufacturing Outlook Survey, December 2026",
+   "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Monday 12/28/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12282026-nid28122026/"
+  },
+  {
+   "name": "CNBC",
+   "title": "Stock market news for Dec. 28, 2026",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 28 Dec 2026: S&P 500 -0.16%, USAR +13.13%",
+   "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Pre-Market 28 December 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-28/morning"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 28, 2026",
+   "url": "https://investrade.com/market-review-december-28-2026/"
+  },
+  {
+   "name": "The Motley Fool",
+   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10 Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Helious",
+   "title": "2-Year Note Auction, Dec 28, 2026: 4.864% High, In Line",
+   "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line"
+  },
+  {
+   "name": "GoldSilver",
+   "title": "Two-Year Treasury Auction Yield Rose to 4.864%",
+   "url": "https://goldsilver.com/industry-news/goldsilver-news/two-year-treasury-auction-yield-bullion/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Tesla (TSLA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/tsla/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "USA Rare Earth (USAR) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/usar/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "MP Materials (MP) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mp/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "vVARDIS Holding AG (VVVV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/vvvv/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mdrn/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "LIS Technologies (LIS) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/lis/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/mdrn/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "LIS Technologies IPO profile",
+   "url": "https://www.iposcoop.com/ipo/lis-technologies/"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "LIS Technologies Inc. registration statement (S-1/A, Amendment No. 2), November 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "vVARDIS Holding AG final prospectus (424B4), November 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043938/ny20076472x18_424b4.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "vVARDIS Holding IPO (VVVV): price, date and first-day trading",
+   "url": "https://massive.com/quote/vvvv/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining Announces Closing of its US$40 Million Reg A Initial Public Offering (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001898722/000121390026121834/ea031280901ex99-1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining preliminary offering circular (1-A/A), March 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026022118/ea0274087-1aa2_modern.htm"
+  },
+  {
+   "name": "Massive",
+   "title": "Modern Mining Technology IPO (MDRN): price, date and first-day trading",
+   "url": "https://massive.com/quote/mdrn/ipo"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "On Monday 248 S&P 500 stocks rose and 254 fell, nearly an even split, yet the index lost 0.16%. What explains the decline?",
+   "options": [
+    "The index gives every stock equal weight, so six extra losers decided it",
+    "The largest companies fell, and their size gives them the most weight",
+    "Small-cap stocks fell harder, and the index counts them more heavily",
+    "Energy and consumer staples fell, and they are the largest sectors"
+   ],
+   "answer": 1,
+   "explain": "The S&P 500 uses {{cap-weighting|cap weighting}}. Apple, Microsoft, Alphabet, Meta and Tesla together took about 20 basis points off it, more than the whole 16-basis-point fall, even though {{market-breadth|market breadth}} was nearly even. Energy and staples were the two strongest sectors."
+  },
+  {
+   "q": "Why would reports that Beijing may restrict rare-earth exports lift the shares of a US miner such as USA Rare Earth?",
+   "options": [
+    "Less Chinese supply would let US producers sell at higher prices",
+    "Chinese buyers would need to import more of the metals from the US",
+    "The export curbs would lower the cost of mining the metals in the US",
+    "US chipmakers would stop using the metals and sell their stockpiles"
+   ],
+   "answer": 0,
+   "explain": "If China sells fewer {{rare-earths|rare earths}} abroad, buyers must turn to other producers, who can charge more. USA Rare Earth rose 13.13% on the reports, though Beijing had not announced any measure."
+  },
+  {
+   "q": "Natural gas fell about 11% on Monday. Which chain of reasoning fits what the sources said?",
+   "options": [
+    "The Cuba strike cut gas supply, so traders sold ahead of shortages",
+    "A January rate hike became likely, so gas storage grew cheaper",
+    "The dollar weakened, so gas became costlier for foreign buyers",
+    "A warm January was forecast, so expected heating demand dropped"
+   ],
+   "answer": 3,
+   "explain": "{{natural-gas|Natural gas}} prices depend heavily on the weather because gas heats homes. The National Weather Service forecast a warm start to January, so traders expected less demand. A supply cut would raise prices, not lower them, and the dollar rose on Monday."
+  },
+  {
+   "type": "short",
+   "q": "The US struck Cuba overnight, yet gold, a classic safe haven, fell 1.20% on Monday. What explains why gold did not benefit?",
+   "model": "Investors looking for safety bought the {{dollar-index|dollar}} instead, and it rose 0.33%. Gold is priced in dollars, so a stronger dollar makes it more expensive for buyers using other currencies. The odds of a January {{rate-hike|rate hike}} also rose to 88%, and higher rates hurt gold because it pays no interest. So a {{safe-haven|safe haven}} does not rise in every crisis.",
+   "points": [
+    "Investors chose the dollar as the safe haven, and a stronger dollar weighs on gold",
+    "Higher odds of a Fed hike hurt gold because it pays no interest"
+   ]
+  }
+ ]
+}
