@@ -2875,6 +2875,81 @@
         "bitcoin",
         "crypto-liquidation"
       ]
+    },
+    "neutral-rate": {
+      "term": "Neutral rate",
+      "category": "Fed",
+      "firstSeen": "2026-12-30",
+      "definition": "The interest rate that neither speeds up nor slows down the economy. It cannot be measured directly, so Fed officials estimate it. Rates above it restrain the economy; rates below it support it.",
+      "why": "Minutes published on December 30, 2026 showed that several Fed officials had raised their estimates of the neutral rate because of strong investment demand and productivity growth, and thought a higher policy rate would be needed as a result.",
+      "chain": [
+        "The Fed wants its rate above neutral when inflation is too high, so that borrowing and spending slow.",
+        "If companies want to invest more, for example in data centers, the economy can bear higher rates before it slows.",
+        "So estimates of the neutral rate go up.",
+        "The same Fed rate is then less of a brake than it seemed.",
+        "Officials who see it this way favor more {{rate-hike|rate hikes}}."
+      ],
+      "related": [
+        "rate-hike",
+        "fomc-minutes",
+        "real-interest-rate"
+      ]
+    },
+    "circular-financing": {
+      "term": "Circular financing",
+      "category": "Companies",
+      "firstSeen": "2026-12-30",
+      "definition": "A deal in which a supplier lends to or invests in a customer, who uses the money to buy the supplier's own products. The cash goes out as financing and comes back as sales.",
+      "why": "On December 30, 2026, reports that Broadcom would lend Oracle up to $15.7 billion to buy custom AI chips added to worries that chipmakers are helping to pay for demand for their own products.",
+      "chain": [
+        "A customer wants expensive equipment but does not want to pay for all of it up front.",
+        "The supplier lends the money, and the customer buys the supplier's product.",
+        "The supplier reports a sale, so its revenue grows.",
+        "Investors cannot easily tell how much demand would exist without the loan.",
+        "If the customer cannot repay, the supplier loses future sales and the loan at the same time."
+      ],
+      "related": [
+        "capital-expenditure",
+        "neocloud",
+        "credit-spread"
+      ]
+    },
+    "model-distillation": {
+      "term": "Distillation (AI)",
+      "category": "Companies",
+      "firstSeen": "2026-12-30",
+      "definition": "Training one AI model on the answers of another, so that the new model picks up some of the older one's abilities. Many AI companies' terms of service forbid rivals from doing this.",
+      "why": "On December 30, 2026, SpaceX shares fell 2.27% after The New York Times reported that its engineers had used Anthropic's Claude models to train the Grok chatbot. Elon Musk disputed the report.",
+      "chain": [
+        "Building a leading AI model costs a great deal of money and computing power.",
+        "A rival can ask that model many questions and collect the answers.",
+        "Training on those answers can be a shortcut to similar abilities.",
+        "That weakens the lead the first company paid for.",
+        "So AI companies limit access and write bans into their terms, and disputes can affect share prices."
+      ],
+      "related": [
+        "capital-expenditure",
+        "idiosyncratic-risk"
+      ]
+    },
+    "chicago-pmi": {
+      "term": "Chicago PMI",
+      "category": "Economic data",
+      "firstSeen": "2026-12-30",
+      "definition": "A monthly survey of companies in the Chicago region, also called the Chicago Business Barometer. Above 50 means business activity is growing; below 50 means it is shrinking.",
+      "why": "The index fell to 53.9 in December 2026 from 57.4 in November, below the roughly 56 economists expected. Activity was still growing, but more slowly.",
+      "chain": [
+        "Companies report whether orders, production, jobs and other measures rose or fell during the month.",
+        "The answers are combined into one number, with 50 as the dividing line.",
+        "Investors read it as an early hint about the wider US economy.",
+        "A weak reading suggests slower growth, which can lower expectations for {{rate-hike|rate hikes}}.",
+        "One region and one month can mislead, so traders wait for national surveys to confirm it."
+      ],
+      "related": [
+        "pmi",
+        "empire-state-survey",
+        "philly-fed-index"
+      ]
     }
   }
 }
