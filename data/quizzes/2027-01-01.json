@@ -1,0 +1,129 @@
+{
+ "week": "2027-01-01",
+ "range": "Dec. 28–31, 2026",
+ "title": "Cuba, Iran and a 5.2% yield: 2026 ends with four straight losses",
+ "questions": [
+  {
+   "kind": "term",
+   "q": "In December the Dallas Fed's production index jumped to 20.2 while its general business activity index fell to −1.9. How can both be true?",
+   "options": [
+    "Factories made more goods, but firms felt worse about business overall",
+    "Factories made fewer goods, but firms expected a strong new year",
+    "Production counts the whole country, while activity counts only Texas",
+    "Production is measured in dollars, while activity is measured in jobs"
+   ],
+   "answer": 0,
+   "explain": "The {{dallas-fed-survey|Dallas Fed survey}} asks Texas manufacturers several separate questions. The production index tracks output; the general activity index tracks how they see business overall. In their comments, some firms pointed to tariffs, the recent elections and rising interest rates.",
+   "days": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "The Case-Shiller index showed US home prices up 1.9% over the year to October, while consumer inflation was 3.7%. What does that mean for home values?",
+   "options": [
+    "They fell in dollars but held their value after inflation",
+    "They rose both in dollars and after allowing for inflation",
+    "They rose in dollars but lost value after inflation",
+    "They fell by 1.9% once mortgage costs are included"
+   ],
+   "answer": 2,
+   "explain": "The {{home-price-index|home price index}} rose, so a typical home sold for more dollars. But other prices rose faster, so those dollars buy less. Home values fell in real terms for the 17th month in a row.",
+   "days": [
+    "2026-12-29"
+   ]
+  },
+  {
+   "kind": "term",
+   "q": "The New York Times reported that SpaceX engineers had used Anthropic's Claude models to train Grok. Why would an AI company want to stop rivals from doing this?",
+   "options": [
+    "It makes the original model slower for the customers who pay for it",
+    "It lets a rival gain similar abilities without paying the full cost",
+    "It gives the rival a legal claim to part of the company's revenue",
+    "It forces the company to publish the code behind its best models"
+   ],
+   "answer": 1,
+   "explain": "Training one model on the answers of another is called {{model-distillation|distillation}}. It can be a shortcut to abilities that cost the first company a great deal to build, which weakens its lead. Elon Musk disputed the report.",
+   "days": [
+    "2026-12-30"
+   ]
+  },
+  {
+   "kind": "term",
+   "type": "short",
+   "q": "CNBC noted that thin holiday trading can amplify market moves, such as Thursday's 15 basis point jump in the 2-year yield. Why does thin trading have that effect?",
+   "model": "When many traders are away, fewer buy and sell orders are waiting, so {{market-liquidity|liquidity}} is low. A large order or a headline quickly uses up the orders near the current price. The price then has to move further to find the next buyer or seller.",
+   "points": [
+    "Fewer buyers and sellers are in the market",
+    "So the price must move further before it finds someone to trade with"
+   ],
+   "days": [
+    "2026-12-31"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "On Tuesday oil fell 1.20% even though tankers had been attacked. On Thursday it rose 5.91%. What had changed?",
+   "options": [
+    "The expected oil surplus for 2027 had turned into a forecast shortage",
+    "US crude stocks had fallen sharply, which left less oil in storage",
+    "The dollar had weakened, which made oil cheaper for foreign buyers",
+    "A report said the US was seriously considering major strikes on Iran"
+   ],
+   "answer": 3,
+   "explain": "On Tuesday, expectations of recovering supply and a {{oil-surplus|surplus}} outweighed the attacks. Possible US action in Iran had been reported before, but the report late on Wednesday described major strikes as a serious option, which raised the risk of lost supply ({{geopolitical-risk|geopolitical risk}}). The surplus forecast had not gone away, US crude stocks had risen, and the dollar had strengthened.",
+   "days": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "The 2-year yield slipped on Wednesday after hawkish Fed minutes, then jumped 15 basis points on Thursday with no Fed news. What is the best lesson?",
+   "options": [
+    "Yields react to new information, and the minutes held little of it",
+    "Yields follow the stock market, which fell only on the second day",
+    "Yields react to Fed statements a day late, once traders read them",
+    "Yields follow the dollar, which fell on Wednesday and rose Thursday"
+   ],
+   "answer": 0,
+   "explain": "The minutes matched what traders already expected, so they were {{priced-in|priced in}}. The Iran report and the copper tariff were new, and both raised fears of inflation. Stocks fell and the dollar rose on both days, so neither can explain the difference.",
+   "days": [
+    "2026-12-30",
+    "2026-12-31"
+   ]
+  },
+  {
+   "kind": "connect",
+   "q": "Okta rose on Tuesday and Wednesday after the Google breach, then fell 2.00% on Thursday, when a breach at Datadog was reported. Which explanation fits the briefs?",
+   "options": [
+    "Investors decided that breaches reduce spending on security software",
+    "Investors sold some shares to lock in gains after a strong run",
+    "Investors learned that the Google breach had been a false report",
+    "Investors moved from security shares into airline and cruise shares"
+   ],
+   "answer": 1,
+   "explain": "CNBC described Thursday's drop as {{profit-taking|profit-taking}}: Okta had reached a 52-week high the day before. The reason for the rally had not gone away, since another breach was reported that same day. Airlines and cruise lines fell on Thursday too.",
+   "days": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ]
+  },
+  {
+   "kind": "connect",
+   "type": "short",
+   "q": "On Tuesday the 10-year yield rose 3 basis points while the 2-year did not move. On Thursday both rose 15. What does the difference suggest about what worried investors on each day?",
+   "model": "The 2-year yield mostly follows what traders expect from the Fed, so on Tuesday, when it stood still, expectations for the Fed had not changed. Investors wanted more pay for lending for a long time, a higher {{term-premium|term premium}}, as the weak 7-year auction also showed. On Thursday dearer oil raised fears of inflation and more {{rate-hike|rate hikes}}, which lifted short-term and long-term yields together.",
+   "points": [
+    "Tuesday: only long-term yields rose, which points to the term premium and not the Fed",
+    "Thursday: both rose, because oil raised fears of inflation and more Fed hikes"
+   ],
+   "days": [
+    "2026-12-29",
+    "2026-12-31"
+   ]
+  }
+ ]
+}

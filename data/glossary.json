@@ -2950,6 +2950,79 @@
         "empire-state-survey",
         "philly-fed-index"
       ]
+    },
+    "section-232": {
+      "term": "Section 232",
+      "category": "Government & policy",
+      "firstSeen": "2026-12-31",
+      "definition": "Part of a 1962 US trade law that lets the president put tariffs on imports judged to threaten national security. It does not need a new vote in Congress.",
+      "why": "On December 31, 2026, markets reacted to a Section 232 order that puts a 15% tariff on refined copper from January 1, 2027, and 30% from January 1, 2028. Freeport-McMoRan rose 12.53%.",
+      "chain": [
+        "The Commerce Department studies whether imports of a product threaten national security.",
+        "If it says they do, the president can set a {{tariff|tariff}} on that product.",
+        "Imports become dearer, so prices inside the country rise.",
+        "Domestic producers gain, while companies that use the product pay more.",
+        "Some of that cost can reach shoppers and add to inflation."
+      ],
+      "related": [
+        "tariff",
+        "copper-futures",
+        "cost-pass-through"
+      ]
+    },
+    "copper-futures": {
+      "term": "Copper futures",
+      "category": "Commodities",
+      "firstSeen": "2026-12-31",
+      "definition": "Contracts to buy or sell copper at a set price in a future month. US prices are quoted in dollars per pound, London prices in dollars per metric ton. Copper is used in wiring, buildings, power grids and data centers.",
+      "why": "US copper rose about 10% to around $6.02 a pound on December 31, 2026, after a 15% tariff on refined copper was announced. London copper was up much less, because the tariff only applies to metal entering the US.",
+      "chain": [
+        "Factories, builders and power companies all need copper.",
+        "When the economy grows, they buy more and the price tends to rise, so traders watch copper as a clue about growth.",
+        "Supply news and tariffs can move the price as well.",
+        "So before reading a copper jump as good news for growth, check what caused it."
+      ],
+      "related": [
+        "section-232",
+        "tariff",
+        "wti"
+      ]
+    },
+    "tax-loss-selling": {
+      "term": "Tax-loss selling",
+      "category": "Market behavior",
+      "firstSeen": "2026-12-31",
+      "definition": "Selling investments that have lost money before the year ends, so that the loss can be used to lower the tax owed on gains.",
+      "why": "On December 31, 2026, Investrade named tax-loss selling in technology and chip stocks as one of the reasons the S&P 500 fell for a fourth day.",
+      "chain": [
+        "An investor has gains on some stocks and losses on others.",
+        "Selling the losers turns paper losses into real ones, which can offset the gains for tax.",
+        "Many investors do this late in December.",
+        "Stocks that are already down for the year come under extra pressure.",
+        "The pressure comes from the calendar, so it says little about the companies themselves."
+      ],
+      "related": [
+        "profit-taking",
+        "santa-claus-rally"
+      ]
+    },
+    "market-liquidity": {
+      "term": "Liquidity",
+      "category": "Market structure",
+      "firstSeen": "2026-12-31",
+      "definition": "How easily something can be bought or sold without moving its price much. A market with many buyers and sellers is liquid; one with few is thin.",
+      "why": "On December 31, 2026, the 2-year Treasury yield rose 15 basis points to 4.98%. CNBC noted that thin holiday trading can amplify such moves.",
+      "chain": [
+        "Around holidays many traders are away.",
+        "Fewer orders are waiting on each side of the market.",
+        "A single large order, or one headline, then uses up the orders near the current price.",
+        "So the price has to move further to find the next buyer or seller.",
+        "Some of the move can reverse when normal trading returns."
+      ],
+      "related": [
+        "public-float",
+        "vix"
+      ]
     }
   }
 }

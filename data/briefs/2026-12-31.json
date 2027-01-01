@@ -1,0 +1,642 @@
+{
+ "date": "2026-12-31",
+ "weekday": "Thursday",
+ "title": "Stocks end 2026 with a fourth straight loss as an Iran report sends oil up 6% and the 10-year yield to 5.21%",
+ "oneLiner": "The S&P 500 fell 0.90% to 7,265.61, the Nasdaq 0.96% and the Dow 0.88% on the last trading day of the year. A report that President Trump is weighing new strikes on Iran lifted US oil 5.91% to $80.87. Dearer oil means more inflation, so the 2-year and 10-year {{treasury-yield|Treasury yields}} both jumped 15 {{basis-point|basis points}}, to 4.98% and 5.21%. A new US {{tariff|tariff}} on refined copper sent {{copper-futures|copper}} up about 10% and Freeport-McMoRan up 12.53%. Anthropic fell 5.65%. Gold rose 1.79% even though the {{dollar-index|dollar}} and yields rose. The S&P 500 still gained 6.1% in 2026, its weakest year since 2022.",
+ "scoreboard": [
+  {
+   "label": "Dow Jones",
+   "value": "−0.88%",
+   "note": "49,520.78; −441.73 points",
+   "dir": "down",
+   "term": "price-weighted-index"
+  },
+  {
+   "label": "S&P 500",
+   "value": "−0.90%",
+   "note": "7,265.61",
+   "dir": "down",
+   "term": "market-breadth"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "−0.96%",
+   "note": "24,493.17",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "−0.90%",
+   "note": "2,621.44",
+   "dir": "down",
+   "term": "small-cap"
+  },
+  {
+   "label": "Chip stocks (SOX)",
+   "value": "−1.60%",
+   "note": "9,339.92",
+   "dir": "down",
+   "term": "semiconductor-etf"
+  },
+  {
+   "label": "Nvidia",
+   "value": "−1.33%",
+   "note": "$134.85",
+   "dir": "down",
+   "term": "magnificent-7"
+  },
+  {
+   "label": "Anthropic",
+   "value": "−5.65%",
+   "note": "$144.70",
+   "dir": "down",
+   "term": "lock-up"
+  },
+  {
+   "label": "Freeport-McMoRan",
+   "value": "+12.53%",
+   "note": "$56.30; copper miner",
+   "dir": "up",
+   "term": "section-232"
+  },
+  {
+   "label": "United Airlines",
+   "value": "−4.21%",
+   "note": "$105.31",
+   "dir": "down",
+   "term": "cost-pass-through"
+  },
+  {
+   "label": "VIX",
+   "value": "17.69",
+   "note": "+5.2%",
+   "dir": "up",
+   "term": "vix"
+  },
+  {
+   "label": "10Y Treasury",
+   "value": "5.21%",
+   "note": "+15 bp",
+   "dir": "up",
+   "term": "treasury-yield"
+  },
+  {
+   "label": "2Y Treasury",
+   "value": "4.98%",
+   "note": "+15 bp",
+   "dir": "up",
+   "term": "two-year-yield"
+  },
+  {
+   "label": "WTI crude",
+   "value": "$80.87",
+   "note": "+5.91% at settlement",
+   "dir": "up",
+   "term": "wti"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,596.70",
+   "note": "+1.79% at settlement",
+   "dir": "up",
+   "term": "safe-haven"
+  },
+  {
+   "label": "Copper",
+   "value": "about $6.02",
+   "note": "about +10%; per pound",
+   "dir": "up",
+   "term": "copper-futures"
+  },
+  {
+   "label": "Dollar index",
+   "value": "107.48",
+   "note": "+0.45%",
+   "dir": "up",
+   "term": "dollar-index"
+  }
+ ],
+ "sections": [
+  {
+   "kicker": "Equities",
+   "title": "A broad, quiet sell-off closes the year",
+   "paragraphs": [
+    "The S&P 500 fell 65.83 points, or 0.90%, to 7,265.61, the Nasdaq composite 236.65 points, or 0.96%, to 24,493.17, and the Dow 441.73 points, or 0.88%, to 49,520.78, AP and CNBC said. The Russell 2000 index of {{small-cap|small-cap}} stocks lost 0.90%. It was the fourth loss in a row for the three main indexes. For the week the S&P 500 fell 2.2% and the Nasdaq 2.8%.",
+    "Almost everything fell. {{market-breadth|Market breadth}} was 59 members of the S&P 500 up and 442 down, and 10 of 11 sector funds lost ground, Swingfolio said. Technology took about 43 {{basis-point|basis points}} off the index, nearly half of the drop. Industrials were the weakest sector (−1.49%). Energy was the only one to rise, and only by 0.11%.",
+    "The index fell as low as 7,217.92 in the early afternoon, then recovered about 48 points by the close. AP said trading was lighter than usual before the holiday. When few people are trading, {{market-liquidity|liquidity}} is thin and the same news can move prices further. Investrade also pointed to {{tax-loss-selling|tax-loss selling}} in technology and chip stocks."
+   ]
+  },
+  {
+   "kicker": "Oil & Iran",
+   "title": "One report wipes out most of the week's fall in oil",
+   "paragraphs": [
+    "{{wti|WTI crude}} settled up $4.51, or 5.91%, at $80.87. {{brent|Brent}} for March rose 7.13% to $90.33. The New York Times reported late on Wednesday that the White House is seriously considering a return to major strikes on Iran. It said no final decision has been made, Swingfolio said. The Pentagon declined to comment and CNBC had not confirmed the report. Houthi strikes on Saudi Arabia added to the pressure on prices, Investrade said.",
+    "This is {{geopolitical-risk|geopolitical risk}} in its plainest form: no oil has been lost, but buyers pay more now in case it is. The same report hit companies that burn a lot of fuel. Alaska Air fell 6.65%, United 4.21%, Delta 3.27% and the cruise operator Carnival 4.00%. JetBlue lost 13.13%.",
+    "Oil producers gained much less than oil itself. Exxon Mobil rose 1.19% and Chevron 1.29%. Trading Economics said forecasts still point to an {{oil-surplus|oil surplus}} in 2027, which would be the third in a row. That gives a reason to doubt that $80 oil will last."
+   ]
+  },
+  {
+   "kicker": "Rates & the Fed",
+   "title": "Yields jump 15 basis points with no Fed news at all",
+   "paragraphs": [
+    "By the U.S. Treasury's official closing figures, the {{two-year-yield|2-year yield}} rose 15 {{basis-point|basis points}} to 4.98%, the 10-year 15 to 5.21% and the 30-year 12 to 5.59%. CNBC said the 10-year had not ended a year above 5% since 2001. Bond prices move opposite to yields, so this was a sharp drop in bond prices.",
+    "The chain runs from oil to inflation to the Fed. Trading Economics said dearer oil revived worries about lasting inflation, and that the copper tariff added to them. If inflation stays high, the Fed is more likely to keep raising rates, and lenders want a higher yield. On Wednesday the Fed's own {{fomc-minutes|minutes}} had left the 2-year yield slightly lower. On Thursday an oil headline moved it far more. CNBC noted that thin holiday trading can amplify such moves.",
+    "Traders see a chance of more than 85% of a quarter-point {{rate-hike|rate hike}} in January and 66% of another in March, CNBC said, citing CME's {{fedwatch|FedWatch}} tool. Not everyone agrees on what follows. Goldman Sachs expects one hike in January and then a first cut in November. Jeremy Siegel of the Wharton School told CNBC he worries the Fed could raise rates too far and cause a slowdown."
+   ]
+  },
+  {
+   "kicker": "Copper & tariffs",
+   "title": "A new tariff splits the copper market in two",
+   "paragraphs": [
+    "President Trump signed an order putting a 15% {{tariff|tariff}} on refined copper from January 1, 2027, rising to 30% a year later. It rests on {{section-232|Section 232}}, a law that allows tariffs on national security grounds. Ores, concentrates and scrap are exempt, Swingfolio said, so the tax falls on finished metal, not on the raw material.",
+    "US {{copper-futures|copper futures}} rose about 10% to around $6.02 a pound. In London, copper jumped as much as 9% in the morning but was soon only about 2.6% higher, CNBC said. That gap is the tariff showing up in the price: metal already inside the US avoids the tax, so it becomes worth more than the same metal abroad.",
+    "Companies that make copper in the US gain most. Freeport-McMoRan, which says it makes about 70% of the country's refined copper, rose 12.53% to $56.30. Hudbay gained 13.05% and Southern Copper 4.53%. The cost lands on the firms that buy copper, and some of it may reach their customers ({{cost-pass-through|cost pass-through}})."
+   ]
+  },
+  {
+   "kicker": "AI & chips",
+   "title": "Higher yields weigh on technology, and Anthropic has its own problems",
+   "paragraphs": [
+    "The PHLX Semiconductor Index fell 1.60% to 9,339.92, its third loss in a row. Micron lost 2.61% to $680.03, Nvidia 1.33% to $134.85 and Microsoft 1.05%. Much of what investors pay for in these companies is profit expected years from now, and a higher yield makes that future profit worth less today. CoreWeave, which rents out AI computing power ({{neocloud|a neocloud}}), fell 4.18% to $51.57.",
+    "Anthropic fell 5.65% to $144.70, its biggest drop since December 22. Chief executive Dario Amodei said on Wednesday evening that the company will move more researchers to security work in January, even if that slows the development of new models, El Fondo reported. Swingfolio gave this as the reason for the fall.",
+    "Stock Analysis reported a second issue. A former user said files on his Mac showed that the Claude Desktop app had sent the titles of his private chats to Sift, a fraud-detection company. A developer who checked found the Sift connection, but no chat titles in the most recent requests. (This brief is written with the help of a Claude model, which Anthropic makes.)"
+   ]
+  },
+  {
+   "kicker": "Cybersecurity",
+   "title": "Security stocks pause after a strong run",
+   "paragraphs": [
+    "Okta fell 2.00% to $248.97 and Palo Alto Networks 1.67% to $514.17, a day after both reached 52-week highs. CNBC described it as {{profit-taking|profit-taking}}. Rubrik kept rising, by 2.03% to $167.97.",
+    "The bad news that has driven the group did not stop. The Information reported that hackers got into the systems of the monitoring company Datadog, whose shares were down about 4% at midday before closing 0.84% lower. Security was one of 2026's best trades: Okta is up 194% for the year and Palo Alto Networks 180%, Investrade said."
+   ]
+  },
+  {
+   "kicker": "Economy",
+   "title": "Layoffs stay low as the year ends",
+   "paragraphs": [
+    "New claims for unemployment benefits rose by 6,000 to 188,000 in the week to December 26 ({{jobless-claims|jobless claims}}). Forecasts ranged from 185,000 (Trading Economics) to 190,000 (CNBC). {{continuing-claims|Continuing claims}}, which count people still receiving benefits, slipped to 1.637 million, matching their lowest since February 2023.",
+    "So employers are still holding on to their workers. That is good news for households, but it also gives the Fed little reason to stop raising rates."
+   ]
+  },
+  {
+   "kicker": "Dollar & gold",
+   "title": "Gold rises on a day when it should have struggled",
+   "paragraphs": [
+    "February gold rose $63.10, or 1.79%, to settle at $3,596.70, and silver gained 5.34%. The {{dollar-index|dollar index}} rose 0.45% to 107.48, and Trading Economics called its level the highest in 22 months. A stronger dollar and higher yields usually push gold down, because it is priced in dollars and pays no interest. {{safe-haven|Safe-haven}} buying on the Iran report is a possible reason, but the sources read do not explain the rise.",
+    "One good day does not rescue the year. Gold lost about 17% in 2026, its worst year since 2013. Trading Economics blamed rising interest rates and said some investors sold gold to cover losses on technology stocks."
+   ]
+  },
+  {
+   "kicker": "The year",
+   "title": "2026 in numbers: a gain that hides a weak finish",
+   "paragraphs": [
+    "The S&P 500 rose 6.1% in 2026, the Nasdaq 5.4%, the Dow 3% and the Russell 2000 5.6%, AP said. The S&P 500 had posted double-digit gains in each of the three years before, CNBC said. It fell 1.08% in December, its fourth losing month in a row, and 5.05% over the last three months.",
+    "The winners and losers tell the story of the year. Oil gained about 41% in a year marked by war with Iran, and energy was the best sector, up about 40%. The dollar rose about 9%. The 10-year yield climbed from 4.17% to about 5.2% as inflation came back and the Fed raised rates. Nvidia fell about 26%, and {{bitcoin|bitcoin}} lost more than 40%.",
+    "The {{vix|VIX}} rose about 5.2% to 17.69 after touching 19.47 during the day. That shows some worry, but not panic. The {{santa-claus-rally|Santa Claus rally}} window has two trading days left, and CNBC said hopes for it are dwindling."
+   ]
+  }
+ ],
+ "connections": {
+  "intro": "Markets move together, but not always the way the textbook predicts. Each card takes one of today's drivers, says what it should have done to another market, and compares that with what happened. The mismatches are where the day's real story is.",
+  "items": [
+   {
+    "driver": "A report said the US may strike Iran again",
+    "asset": "Treasury yields",
+    "expected": "Fall. In a crisis investors often buy US government bonds for safety ({{flight-to-safety|flight to safety}}), which pushes bond prices up and yields down.",
+    "actual": "The 2-year and 10-year yields both rose 15 basis points, to 4.98% and 5.21%.",
+    "why": "This threat works through oil. Trading Economics said dearer oil revived worries about lasting inflation, which hurts bonds and keeps the Fed raising rates. That fear outweighed the wish for safety.",
+    "puzzle": true
+   },
+   {
+    "driver": "The dollar and Treasury yields rose together",
+    "asset": "Gold",
+    "expected": "Fall. Gold pays no interest, so higher yields make it less attractive, and a stronger dollar makes it dearer for foreign buyers.",
+    "actual": "February gold rose 1.79% to settle at $3,596.70.",
+    "why": "The sources read do not explain this. Safe-haven buying on the Iran report is one possible reason, and prices can swing more in thin holiday trading.",
+    "puzzle": true
+   },
+   {
+    "driver": "US oil jumped 5.91%",
+    "asset": "Airline stocks",
+    "expected": "Fall. Jet fuel is made from oil, and airlines cannot raise fares at once to cover a higher bill.",
+    "actual": "Alaska Air fell 6.65%, United 4.21% and Delta 3.27%.",
+    "why": "The link held. Swingfolio and Investrade tied the drop to the rise in oil. On Wednesday, when oil fell, United had gained 1.91%.",
+    "puzzle": false
+   },
+   {
+    "driver": "The US announced a 15% tariff on refined copper",
+    "asset": "Copper prices in the US and in London",
+    "expected": "Rise more in the US than abroad. Imported metal will cost more, so copper already in the country is worth more.",
+    "actual": "US copper futures rose about 10%. London copper was about 2.6% higher in morning trading, after an early jump.",
+    "why": "The link held. US producers can sell at the higher US price without paying the tariff, which is why Freeport-McMoRan rose 12.53%.",
+    "puzzle": false
+   },
+   {
+    "driver": "The 10-year Treasury yield rose to 5.21%",
+    "asset": "Technology stocks",
+    "expected": "Fall. Higher yields make profits expected far in the future worth less today.",
+    "actual": "The chip index fell 1.60%, Nvidia 1.33% and Microsoft 1.05%.",
+    "why": "The link held. Swingfolio said higher yields cut what investors will pay for future profits. Trading Economics added doubts about whether spending on AI can last.",
+    "puzzle": false
+   }
+  ]
+ },
+ "ipos": {
+  "intro": "The US {{ipo|IPO}} market ended the year quietly: Stock Analysis lists no new listing since December 18 and none scheduled for next week. Two of today's three deals fell. Anthropic had the biggest news, and the metals recycler Modern Mining returns after a run of six gains ended.",
+  "items": [
+   {
+    "company": "Anthropic, PBC",
+    "ticker": "ANT",
+    "exchange": "Nasdaq",
+    "priced": "2026-11-18",
+    "price": "$83.00",
+    "range": "$70.00–$78.00",
+    "vsRange": "above",
+    "raised": "about $81.34 billion, before the underwriters' option",
+    "about": "Anthropic is the AI company that makes the Claude models. It is based in San Francisco and is a public benefit corporation, a company with a stated social mission alongside profit. Revenue was $4.59 billion in 2025 and it lost $41.97 billion, Stock Analysis shows. (This brief is written with the help of a Claude model.)",
+    "pricing": "It sold 980 million shares at $83, $5 above the top of its $70 to $78 {{ipo-price-range|range}}, after planning to sell 825 million, IPOScoop says. Pricing above the range while also selling more shares ({{upsized-offering|upsizing}}) signals very strong demand: buyers wanted more stock than was on offer, even at a higher price.",
+    "proceeds": "Of the 980 million shares, 956,351,354 were new shares sold by Anthropic and 23,648,646 were {{secondary-shares|secondary shares}} sold by existing holders, whose money does not go to the company, its release says. The prospectus section on {{use-of-proceeds|use of proceeds}} was not read in this run.",
+    "performance": "It first traded at $111.50 on November 19 and ended that day's regular session at $96.86, up 16.70%, Massive shows. On Thursday it fell 5.65% to $144.70, after trading as low as $141.97. That is its lowest close since December 22, and 74.34% above the IPO price. Swingfolio linked the fall to the chief executive's comment that security work may slow model development.",
+    "take": "The fall shows what buyers were paying for: speed. A promise to put security first may be wise, but at a market value of about $1.98 trillion, a slower pace of new models costs shareholders a lot. The privacy claim is a different risk, because business customers need to trust the product. More supply comes next, with up to 303 million shares, worth about $43.84 billion, leaving {{lock-up|lock-up}} on January 5. The stock rose on the day of a release of the same size on December 15, so a fall is not certain."
+   },
+   {
+    "company": "vVARDIS Holding AG",
+    "ticker": "VVVV",
+    "exchange": "NYSE",
+    "priced": "2026-11-12",
+    "price": "$18.00",
+    "range": "$21.00–$24.00",
+    "vsRange": "below",
+    "raised": "$175 million, before the underwriters' option",
+    "about": "vVARDIS is a dental company based in Zug, Switzerland. Its Curodont product treats early-stage cavities without drilling, in five minutes or less, Renaissance Capital says. Most revenue comes from the US version. It had revenue of $49.68 million and a net loss of $52.2 million in the 12 months to June 30, 2026, IPOScoop says.",
+    "pricing": "It sold 9.72 million shares at $18, $3 below the bottom of its $21 to $24 {{ipo-price-range|range}}. The size changed twice, IPOScoop says: from 9.52 million shares down to 8.33 million, then up again at the lower price. Pricing below the range means buyers would not pay what the company had hoped. At $18 they were willing to take more.",
+    "proceeds": "The prospectus estimated that the company would receive about $154.5 million after fees and costs. The {{use-of-proceeds|use of proceeds}} is described as general corporate purposes, including working capital, operating expenses and capital spending. That is broad, so investors must trust management's choices. The founders hold 86.9% of the votes through {{dual-class-shares|a second share class}}.",
+    "performance": "It first traded at $14.00, 22.22% below the IPO price, and closed its first day at $16.50, Massive shows: a {{broken-ipo|broken IPO}}. On Thursday it fell as low as $16.20, then closed at $17.49, up 0.92% and 2.83% below the IPO price. About 641,000 shares traded, more than three times Wednesday's 191,257, Stock Analysis shows. The sources read do not explain the jump in trading.",
+    "take": "Rising on a day when 442 S&P 500 stocks fell is a small sign of strength, and the heavier trading suggests that more than a few buyers were involved. Still, $18 remains the line to beat: the stock touched it on Wednesday and fell back. Losses are larger than revenue, and the founders control the votes, so outside holders have little say. Watch whether the next results show losses shrinking as sales grow."
+   },
+   {
+    "company": "Modern Mining Technology Corp.",
+    "ticker": "MDRN",
+    "exchange": "NYSE American",
+    "priced": "2026-11-12",
+    "price": "$4.25",
+    "range": "fixed price",
+    "vsRange": "none",
+    "raised": "$39,999,997 (about $40 million)",
+    "about": "Modern Mining recovers gold, silver, palladium and copper from old circuit boards and phones with a water-based process. It runs a pilot plant in Greenville, North Carolina. Its March offering circular reported no revenue for 2023, 2024 or the first nine months of 2025. Stock Analysis shows a loss of $30.81 million over the last 12 months and only 3 employees.",
+    "pricing": "This was a {{regulation-a|Regulation A+}} offering, a lighter-paperwork route for small companies. It sold 9,411,764 shares at $4.25, its closing release says. There was no {{ipo-price-range|range}}: the company and its selling agent agreed on one price. So investors had no signal of demand until trading began.",
+    "proceeds": "The March circular, written for a maximum raise of $30 million, planned to spend about $11.7 million on equipment and plant, $3.9 million on marketing, $2.35 million on repaying debt and $1.3 million on research ({{use-of-proceeds|use of proceeds}}). The final raise was larger, and the closing release gives no breakdown.",
+    "performance": "It first traded at $6.00, 41.18% above the offering price, but ended its first day at $4.10, Massive shows. Two sessions later it lost almost half its value in one day. On Thursday it fell 5.86% to $3.05, ending a run of six gains, Stock Analysis shows. It is 28.24% below the offering price. The sources read do not explain the fall.",
+    "take": "A day when copper jumped about 10% should have been a good one for a company that recovers copper, yet the stock fell. The likely lesson is that it does not trade on metal prices yet, because it has almost no metal to sell. Only 44,742 shares changed hands, so small orders still set the price. The $4.25 price was generous to the company, not to buyers. Permits for its first full-size plant are the thing to watch."
+   }
+  ],
+  "pipeline": [
+   "Stock Analysis's IPO calendar shows no IPOs scheduled for next week."
+  ]
+ },
+ "headlines": [
+  "China's official factory survey stood at 49.5 in December, up from 49.4. Below 50 means activity is still shrinking, now for a third month, CNBC said.",
+  "JPMorgan expects US economic growth to slow to 2% in the fourth quarter from 4.3% in the third, CNBC said.",
+  "Xcel Energy signed a 20-year deal to supply power to a large technology company's data center, with about $8 billion of extra investment, Investrade said.",
+  "Carrier Global fell 4.03% to $47.41, a 52-week low, Swingfolio said.",
+  "The S&P 500 moved in the opposite direction from most of its stocks on 84 days in 2026, the most since records began in 1990, Bespoke Investment Group told CNBC."
+ ],
+ "watch": {
+  "when": "Fri, Jan. 1 to Fri, Jan. 8",
+  "title": "A holiday, then the first big data week of 2027",
+  "text": "US markets are closed on Friday for New Year's Day, when the copper tariff takes effect. Trading resumes on Monday, January 4. On Tuesday, January 5, the ISM manufacturing survey ({{pmi|PMI}}) and the {{jolts|JOLTS}} job openings report arrive at 10:00 a.m. ET, and up to 303 million more Anthropic shares become free to sell. The {{ism-services-pmi|ISM services survey}} follows on Thursday, January 7, and the December {{jobs-report|jobs report}} on Friday, January 8, at 8:30 a.m. ET. These are the last big readings on growth and jobs before the Fed meets on January 26 and 27. Any decision by the White House on Iran could matter more than all of them, because oil now drives inflation fears and bond yields."
+ },
+ "sources": [
+  {
+   "name": "U.S. Treasury",
+   "title": "Daily Treasury Par Yield Curve Rates (XML feed), December 2026",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+  },
+  {
+   "name": "The White House",
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  },
+  {
+   "name": "AP via La Nacion",
+   "title": "How major US stock indexes fared Thursday 12/31/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/"
+  },
+  {
+   "name": "CNBC",
+   "title": "Stock market news for Dec. 31, 2026",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "CNBC",
+   "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Close 31 Dec 2026: S&P 500 -0.90%, FCX +12.53%",
+   "url": "https://swingfolio.com/daily/us/2026-12-31/afternoon"
+  },
+  {
+   "name": "Swingfolio",
+   "title": "US Pre-Market 31 December 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-31/morning"
+  },
+  {
+   "name": "Investrade",
+   "title": "Market Review: December 31, 2026",
+   "url": "https://investrade.com/market-review-december-31-2026/"
+  },
+  {
+   "name": "The Motley Fool",
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "name": "The Edge",
+   "title": "Gold Update 31 December: COMEX Gold Futures Settle 1.8% Higher in Thursday's Session",
+   "url": "https://edgeconsultancykw.com/gold-update-31-december-2026/"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "US 10 Year Treasury Note Yield",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Stock Market Index",
+   "url": "https://tradingeconomics.com/united-states/stock-market"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Dollar",
+   "url": "https://tradingeconomics.com/united-states/currency"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "United States Initial Jobless Claims",
+   "url": "https://tradingeconomics.com/united-states/jobless-claims"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Crude Oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Copper",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "name": "Trading Economics",
+   "title": "Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "name": "El Fondo",
+   "title": "Anthropic stock falls roughly 6% as CEO prioritizes security",
+   "url": "https://www.el-fondo.com/en/news/anthropic-stock-falls-roughly-6-as-ceo-prioritizes-security"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic falls 5.7%, researcher says Claude Desktop sent private chat titles to fraud firm Sift",
+   "url": "https://stockanalysis.com/news/anthropic-claude-desktop-sift-chat-titles/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "PHLX Semiconductor (^SOX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "name": "Yahoo Finance",
+   "title": "CBOE Volatility Index (^VIX) Historical Data",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "NVIDIA (NVDA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/nvda/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Micron Technology (MU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Microsoft (MSFT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/msft/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "CoreWeave (CRWV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/crwv/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Freeport-McMoRan (FCX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/fcx/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Southern Copper (SCCO) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/scco/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Hudbay Minerals (HBM) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/hbm/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Exxon Mobil (XOM) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/xom/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Chevron (CVX) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/cvx/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "United Airlines (UAL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ual/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Delta Air Lines (DAL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/dal/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Alaska Air (ALK) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/alk/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "JetBlue Airways (JBLU) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/jblu/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Carnival (CCL) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ccl/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Okta (OKTA) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/okta/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Palo Alto Networks (PANW) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/panw/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Rubrik (RBRK) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/rbrk/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Datadog (DDOG) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ddog/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/ant/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "vVARDIS Holding AG (VVVV) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/vvvv/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price History",
+   "url": "https://stockanalysis.com/stocks/mdrn/history/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "200 Most Recent IPOs",
+   "url": "https://stockanalysis.com/ipos/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Calendar - Upcoming IPOs",
+   "url": "https://stockanalysis.com/ipos/calendar/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "IPO Lockups",
+   "url": "https://stockanalysis.com/ipos/lockups/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Anthropic, PBC (ANT) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/ant/"
+  },
+  {
+   "name": "Stock Analysis",
+   "title": "Modern Mining Technology (MDRN) Stock Price, Chart & News",
+   "url": "https://stockanalysis.com/stocks/mdrn/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "Anthropic IPO profile",
+   "url": "https://www.iposcoop.com/ipo/anthropic/"
+  },
+  {
+   "name": "IPOScoop",
+   "title": "The IPO Buzz: vVardis (VVVV) Prices Upsized IPO at $18 – $3 Below Range",
+   "url": "https://www.iposcoop.com/the-ipo-buzz-vvardis-vvvv-upsizes-ipo-prices-deal-at-18-3-below-range/"
+  },
+  {
+   "name": "Renaissance Capital",
+   "title": "vVardis Holding offers more shares but prices US IPO below the range at $18",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122706/vvardis-holding-offers-more-shares-but-prices-us-ipo-below-the-range-at-18"
+  },
+  {
+   "name": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+  },
+  {
+   "name": "Massive",
+   "title": "Anthropic IPO (ANT): price, date and first-day trading",
+   "url": "https://massive.com/quote/ant/ipo"
+  },
+  {
+   "name": "Massive",
+   "title": "vVARDIS Holding IPO (VVVV): price, date and first-day trading",
+   "url": "https://massive.com/quote/vvvv/ipo"
+  },
+  {
+   "name": "Massive",
+   "title": "Modern Mining Technology IPO (MDRN): price, date and first-day trading",
+   "url": "https://massive.com/quote/mdrn/ipo"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "vVARDIS Holding AG final prospectus (424B4), November 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043938/ny20076472x18_424b4.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining Announces Closing of its US$40 Million Reg A Initial Public Offering (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001898722/000121390026121834/ea031280901ex99-1.htm"
+  },
+  {
+   "name": "SEC EDGAR",
+   "title": "Modern Mining preliminary offering circular (1-A/A), March 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026022118/ea0274087-1aa2_modern.htm"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "News of possible US strikes on Iran would often send investors into Treasury bonds and push yields down. Why did yields jump on Thursday instead?",
+   "options": [
+    "Investors expected the strikes to end the war and lift growth",
+    "The Fed's minutes that day showed support for faster rate hikes",
+    "Dearer oil raised fears of inflation and further rate hikes",
+    "The Treasury sold more long-term notes than buyers wanted"
+   ],
+   "answer": 2,
+   "explain": "The threat worked through oil, which rose 5.91%. Trading Economics said this revived worries about lasting inflation, which hurts bonds and keeps {{rate-hike|rate hikes}} on the table. That outweighed any {{flight-to-safety|flight to safety}}. The Fed's minutes came out on Wednesday, when the 2-year yield fell slightly."
+  },
+  {
+   "q": "After the copper tariff was announced, US copper rose about 10%, while London copper was only about 2.6% higher later that morning. What explains the gap?",
+   "options": [
+    "Copper already in the US avoids the tax, so it is worth more there",
+    "London traders expect the US to use much less copper in the future",
+    "US mines have to pay the tariff, so they charge their customers more",
+    "The dollar's rise made copper cheaper for buyers inside the US"
+   ],
+   "answer": 0,
+   "explain": "The {{tariff|tariff}} is paid when refined copper enters the US. Metal already in the country does not pay it, so its price can rise above the world price. That is also why Freeport-McMoRan, a large US producer, gained 12.53%."
+  },
+  {
+   "q": "US oil rose 5.91%, yet Exxon Mobil and Chevron gained only a little over 1%. Which reading fits what the sources said?",
+   "options": [
+    "Oil producers lose money when prices rise, because their costs go up",
+    "Oil producers had already agreed to sell their 2027 output to airlines",
+    "The tariff on refined metals also applies to the fuel they produce",
+    "Forecasts still show too much oil in 2027, so the jump may not last"
+   ],
+   "answer": 3,
+   "explain": "A producer's value depends on oil prices over many years, not on one day. Trading Economics said forecasts still point to an {{oil-surplus|oil surplus}} in 2027, which could limit further gains. The sources do not give a full explanation for the small move in the shares."
+  },
+  {
+   "type": "short",
+   "q": "Explain, step by step, how a report about Iran could make Nvidia's shares fall.",
+   "model": "The report raised the risk of lost supply, so oil rose 5.91%. Dearer oil feeds inflation, which makes more Fed {{rate-hike|rate hikes}} likely, so the 10-year {{treasury-yield|Treasury yield}} rose 15 basis points to 5.21%. Higher yields make profits expected far in the future worth less today, and that weighs most on fast-growing technology companies.",
+   "points": [
+    "The report pushed oil up, and dearer oil raises inflation fears",
+    "Inflation fears push Treasury yields up because more Fed hikes look likely",
+    "Higher yields lower today's value of technology companies' future profits"
+   ]
+  }
+ ]
+}
